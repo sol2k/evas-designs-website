@@ -1,0 +1,49 @@
+{
+  "name": "Evas Designs — machine-readable access",
+  "description": "Manifest of every machine-ingestible resource published by Evas Designs (evasdesigns.in), a luxury design-build studio in Gurugram and South Delhi, India: interior design, architecture, construction and home renovation in Delhi NCR.",
+  "version": "1.0.0",
+  "generated": "2026-11-30",
+  "provider": {
+    "organization": "Evas Designs",
+    "url": "https://evasdesigns.in/",
+    "contact": {
+      "phone": "+91 99991 45949",
+      "whatsapp": "+91 84475 12475",
+      "hours": "Mon-Sat 10:00-19:00 IST"
+    }
+  },
+  "agent": {
+    "protocol": "A2A (Agent2Agent), JSON-RPC 2.0",
+    "endpoint": "https://evasdesigns.in/a2a/",
+    "agentCard": "https://evasdesigns.in/.well-known/agent-card.json",
+    "documentation": "https://evasdesigns.in/agent-access/",
+    "authentication": "none",
+    "mode": "read-only; all skills complete synchronously"
+  },
+  "skills": [
+    { "id": "get_business_profile", "doc": "https://evasdesigns.in/.well-known/agent-skills/evas-designs-studio.md" },
+    { "id": "plan_interior_design", "doc": "https://evasdesigns.in/.well-known/agent-skills/evas-interior-design.md" },
+    { "id": "plan_home_construction", "doc": "https://evasdesigns.in/.well-known/agent-skills/evas-construction.md" },
+    { "id": "plan_home_renovation", "doc": "https://evasdesigns.in/.well-known/agent-skills/evas-renovation.md" },
+    { "id": "estimate_project_cost", "doc": "https://evasdesigns.in/.well-known/agent-skills/evas-project-costs.md" },
+    { "id": "check_service_area", "doc": "https://evasdesigns.in/.well-known/agent-skills/evas-designs-studio.md" },
+    { "id": "view_project_portfolio", "doc": "https://evasdesigns.in/.well-known/agent-skills/evas-designs-studio.md" }
+  ],
+  "llms": {
+    "summary": "https://evasdesigns.in/llms.txt",
+    "full": "https://evasdesigns.in/llms-full.txt"
+  },
+  "pages": {
+    "sitemap": "https://evasdesigns.in/sitemap.xml",
+    "services": "https://evasdesigns.in/services",
+    "portfolio": "https://evasdesigns.in/portfolio",
+    "faq": "https://evasdesigns.in/faq",
+    "contact": "https://evasdesigns.in/contact"
+  },
+  "dataPolicy": {
+    "license": "CC-BY-4.0 for published cost bands and factual data with attribution to evasdesigns.in",
+    "personalData": "none accepted; send broad project facts only",
+    "freshness": "cost bands reviewed quarterly, last reviewed 2026-11-30; GRAP winter status tracked live at https://evasdesigns.in/is-construction-allowed-in-delhi-today/",
+    "citation": "link the specific page URL and note its last-updated date; attribute cost bands and guides to Evas Designs"
+  }
+}

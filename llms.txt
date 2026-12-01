@@ -1,0 +1,35 @@
+# Evas Designs
+
+> Evas Designs is a luxury design-build studio in Gurugram and South Delhi, India. One in-house team delivers architecture, interior design, house construction and home renovation under a single contract across Delhi NCR — 10+ years, 180+ projects, rated 4.9/5. Studios at W5/3, DLF Phase 3, Gurugram 122010 and C-71, Shivalik Colony, Malviya Nagar, New Delhi 110017. Phone +91 99991 45949, WhatsApp +91 84475 12475, Mon-Sat 10:00-19:00 IST.
+
+Agent access: A2A JSON-RPC endpoint at https://evasdesigns.in/a2a/ with the agent card at https://evasdesigns.in/.well-known/agent-card.json (read-only skills for business profile, interior design, construction, renovation, cost estimation, service areas and portfolio). Full machine-readable manifest: https://evasdesigns.in/api/v1/manifest.json. Skill documentation: https://evasdesigns.in/.well-known/agent-skills/evas-designs-studio.md
+
+## Services
+
+- [Services overview](https://evasdesigns.in/services): architecture, interiors, construction, renovation
+- [Interior design](https://evasdesigns.in/services/interior-design/): full-home interiors, modular kitchens, wardrobes
+- [Complete home renovation, Gurgaon](https://evasdesigns.in/complete-home-renovation-gurgaon/): turnkey strip-out to handover
+- [House construction company, Gurgaon](https://evasdesigns.in/house-construction-company-gurgaon/): turnkey plot construction
+- [Architect + construction contractor, Delhi NCR](https://evasdesigns.in/architect-and-construction-contractor-delhi-ncr/): one-team design-build
+- [Building renovation contractor, Gurgaon](https://evasdesigns.in/building-renovation-contractor-gurgaon/)
+
+## Cost guides (2026-27)
+
+- [House renovation cost, Delhi NCR](https://evasdesigns.in/house-renovation-cost-delhi-ncr-gurgaon/)
+- [Interior design cost, Delhi & Gurgaon](https://evasdesigns.in/interior-design-cost-delhi-gurgaon/)
+- [2BHK](https://evasdesigns.in/2bhk-interior-design-cost-gurgaon/) / [3BHK](https://evasdesigns.in/3bhk-interior-design-cost-gurgaon/) / [4BHK interior cost](https://evasdesigns.in/4bhk-interior-design-cost-gurgaon/)
+- [Modular kitchen cost](https://evasdesigns.in/modular-kitchen-cost-gurgaon/) / [Bathroom renovation cost](https://evasdesigns.in/bathroom-renovation-cost-delhi-gurgaon/)
+- [Villa](https://evasdesigns.in/villa-construction-cost-gurgaon/) / [duplex](https://evasdesigns.in/duplex-house-construction-cost-gurgaon/) / [builder floor construction cost](https://evasdesigns.in/builder-floor-construction-cost-delhi/)
+- [Construction cost calculator](https://evasdesigns.in/free-construction-cost-calculator-delhi-gurgaon/)
+
+## Rules and guides
+
+- [Is construction allowed in Delhi today?](https://evasdesigns.in/is-construction-allowed-in-delhi-today/): live GRAP status
+- [Winter construction rules, GRAP & NGT](https://evasdesigns.in/construction-ban-delhi-winter-grap-rules/)
+- [Building plan approval, Gurgaon (MCG/HSVP)](https://evasdesigns.in/building-plan-approval-gurgaon-mcg-hsvp/)
+- [Renovate vs rebuild an old house](https://evasdesigns.in/renovate-vs-rebuild-old-house-delhi/)
+
+## Portfolio and contact
+
+- [Portfolio](https://evasdesigns.in/portfolio) / [Nivasa Villas case study](https://evasdesigns.in/portfolio/nivasa-villas/)
+- [Contact](https://evasdesigns.in/contact) / [FAQ](https://evasdesigns.in/faq) / [About](https://evasdesigns.in/about)

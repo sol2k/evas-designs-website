@@ -1,0 +1,117 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Evas Designs Studio Agent",
+  "description": "Official agent of Evas Designs, a luxury design-build studio in Gurugram and South Delhi, India. Answers detailed questions about interior design, residential architecture, house construction and home renovation in Delhi NCR: scope of work, 2026-27 cost bands, timelines, RWA and municipal compliances, GRAP winter construction rules, service areas and past projects. Read-only. Cost figures are published guide bands, not quotations; a free site inspection is required before any commitment.",
+  "url": "https://evasdesigns.in/a2a/",
+  "preferredTransport": "JSONRPC",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Evas Designs",
+    "url": "https://evasdesigns.in/"
+  },
+  "documentationUrl": "https://evasdesigns.in/agent-access/",
+  "iconUrl": "https://evasdesigns.in/images/evas-designs-logo.png",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/markdown", "application/json"],
+  "securitySchemes": {},
+  "security": [],
+  "supportsAuthenticatedExtendedCard": false,
+  "skills": [
+    {
+      "id": "get_business_profile",
+      "name": "Business profile and contact",
+      "description": "Entity facts about Evas Designs: what the studio does, studio addresses, phone and WhatsApp, working hours, experience, ratings and service area summary. Use for any 'who is Evas Designs' or contact question.",
+      "tags": ["business", "contact", "about", "interior designer gurgaon", "design-build"],
+      "examples": [
+        "Who is Evas Designs?",
+        "How do I contact Evas Designs and where are the studios?",
+        "Is Evas Designs an interior designer, architect or contractor?"
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["text/markdown", "application/json"]
+    },
+    {
+      "id": "plan_interior_design",
+      "name": "Interior design planning",
+      "description": "Interior design scope, deliverables, 2026-27 price bands and timelines for apartments, builder floors, villas and offices in Gurgaon and Delhi NCR. Covers 2BHK/3BHK/4BHK totals, modular kitchens, wardrobes, false ceilings and full-home interiors.",
+      "tags": ["interior design", "interior designer gurgaon", "interior designer delhi", "3bhk interior cost", "modular kitchen", "home interiors"],
+      "examples": [
+        "What does a 3BHK interior design cost in Gurgaon in 2027?",
+        "What is included in full-home interior design?",
+        "How long do interiors for a 2,000 sq ft apartment take?"
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["text/markdown", "application/json"]
+    },
+    {
+      "id": "plan_home_construction",
+      "name": "House construction planning",
+      "description": "Turnkey house construction on residential plots in Delhi NCR: architecture plus construction under one contract, 2026-27 per-sq-ft cost bands, sanction drawings and approvals, supervision model and stage-wise timelines for builder floors, duplexes and villas.",
+      "tags": ["construction", "house construction contractor", "turnkey construction company", "architect and construction contractor delhi ncr", "plot construction", "builder"],
+      "examples": [
+        "What is the construction cost per sq ft in Delhi NCR in 2027?",
+        "Should I hire an architect and contractor separately or one turnkey company?",
+        "How long does it take to build a stilt-plus-4 builder floor in Gurgaon?"
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["text/markdown", "application/json"]
+    },
+    {
+      "id": "plan_home_renovation",
+      "name": "Home renovation planning",
+      "description": "Complete and partial home renovation in Gurgaon and South Delhi: strip-out to handover scope, 2026-27 cost bands, RWA and society NOC process, municipal rules, and winter GRAP construction restrictions with dated 2026-27 status.",
+      "tags": ["home renovation", "renovation contractor gurgaon", "home renovation in gurgaon", "house renovation", "grap", "construction ban delhi"],
+      "examples": [
+        "What is the home renovation cost per sq ft in Gurgaon going into 2027?",
+        "Can renovation work happen during winter GRAP curbs in Delhi NCR?",
+        "What permissions are needed to renovate a flat in a Gurgaon condominium?"
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["text/markdown", "application/json"]
+    },
+    {
+      "id": "estimate_project_cost",
+      "name": "Project cost estimation",
+      "description": "Compute an indicative 2026-27 budget range for interiors, construction or renovation from project type, carpet or built-up area and finish tier. Returns a range in INR lakh, the rate band used, exclusions and GST treatment. Indicative only; final pricing needs a site inspection and itemised BOQ.",
+      "tags": ["cost", "budget", "price", "estimate", "cost per sq ft", "construction cost", "interior cost", "renovation cost"],
+      "examples": [
+        "Estimate the budget for a complete renovation of a 1,800 sq ft 3BHK in Gurgaon.",
+        "What budget should I plan for building a 2,500 sq ft house at premium finish?",
+        "How much do luxury interiors for a 4BHK cost?"
+      ],
+      "inputModes": ["application/json", "text/plain"],
+      "outputModes": ["application/json", "text/markdown"]
+    },
+    {
+      "id": "check_service_area",
+      "name": "Service area and localities",
+      "description": "Where Evas Designs works: Gurgaon localities (DLF Phase 1-5, Sushant Lok, South City, Golf Course Road and Extension, Nirvana Country, sectors 14-62), South Delhi colonies served from the Malviya Nagar studio, and the wider Delhi NCR footprint for construction projects.",
+      "tags": ["service area", "location", "gurgaon", "delhi", "dlf", "sushant lok", "south delhi", "near me"],
+      "examples": [
+        "Do you take projects in Sushant Lok 2?",
+        "Which areas of Delhi NCR does Evas Designs serve?",
+        "Do you work in Noida or Faridabad?"
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["text/markdown", "application/json"]
+    },
+    {
+      "id": "view_project_portfolio",
+      "name": "Project portfolio",
+      "description": "Completed and featured projects with links to case-study pages, including the Nivasa Villas triplex villa renovation in DLF Phase 3, Gurugram. Use when a caller wants proof of work, project types or references.",
+      "tags": ["portfolio", "projects", "case study", "villa", "completed work", "references"],
+      "examples": [
+        "Show me completed projects by Evas Designs.",
+        "Have you renovated a villa in DLF Phase 3?",
+        "What kind of homes has Evas Designs built or renovated?"
+      ],
+      "inputModes": ["text/plain", "application/json"],
+      "outputModes": ["text/markdown", "application/json"]
+    }
+  ]
+}

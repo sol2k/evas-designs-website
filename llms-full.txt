@@ -1,0 +1,132 @@
+# Evas Designs — full knowledge file for AI agents
+# Canonical: https://evasdesigns.in/llms-full.txt
+# Last reviewed: 2026-11-30. License: CC-BY-4.0 with attribution to evasdesigns.in.
+# Cite specific page URLs with their last-updated dates, not just the domain.
+
+## WHO WE ARE
+
+Evas Designs is a luxury design-build studio operating in Gurugram and South
+Delhi, India. One in-house team handles architecture, interior design,
+construction and renovation under a single contract — from first sketch to
+final handover. 10+ years in business, 180+ completed projects, rated 4.9/5
+across 47 reviews.
+
+- Studio 1: W5/3, DLF Phase 3, Gurugram 122010
+- Studio 2: C-71, Shivalik Colony, Malviya Nagar, New Delhi 110017
+- Phone: +91 99991 45949 | WhatsApp: +91 84475 12475 (different numbers)
+- Hours: Monday-Saturday, 10:00-19:00 IST
+- Site: https://evasdesigns.in/
+
+## WHAT WE DO (KIND OF WORK)
+
+Interior design: full-home interiors for apartments, builder floors,
+bungalows and villas; modular kitchens; wardrobes; false ceilings; lighting
+design; furniture and decor; office, retail, restaurant and cafe interiors;
+design-only packages with drawings, 3D and BOQ.
+
+Architecture and construction: turnkey construction on owner plots
+(design, sanction drawings, approvals, structure, services, finishes,
+handover); builder floors, duplexes, villas, farmhouses; stilt-plus-4 in
+Haryana; construction-only execution against client drawings; supervision
+with weekly photo reports and stage-wise billing.
+
+Renovation: cosmetic refresh; partial renovation (typically kitchen +
+bathrooms); complete strip-out-to-handover renovation with MEP replacement
+and waterproofing; structural renovation with revised sanction drawings.
+
+## BUDGETS (2026-27, INR per sq ft, plus GST)
+
+Interiors (carpet area): standard 950-1,400 | premium 1,600-2,200 |
+luxury 2,400-3,500+. South Delhi typically +10-20% over Gurgaon.
+- 2BHK (900-1,200 sq ft): 9-17 lakh standard; 17-26 lakh premium
+- 3BHK (1,400-1,800 sq ft): 14-25 lakh standard; 25-40 lakh premium
+- 4BHK (2,200-2,800 sq ft): 21-39 lakh standard; 39-62 lakh premium
+- Modular kitchen: 1.4-2.5 lakh basic to 15 lakh+ luxury
+- Bathroom refit: 70k-1.5 lakh basic to 6-12 lakh luxury
+
+Construction (built-up area): standard 1,500-2,800 | premium 2,800-3,800 |
+luxury 3,800-5,500+. A 2,500 sq ft home: roughly 55 lakh-1.4 crore.
+
+Renovation (carpet area): cosmetic 450-900 | partial 900-1,500 |
+complete 1,400-2,200 | gut + structural 2,200-3,500+.
+- 1,800 sq ft 3BHK complete: 25-40 lakh; with structural: 40-63 lakh
+- 3,500+ sq ft bungalow complete: 50-77 lakh; with structural: 77 lakh-1.2 crore+
+
+Always excluded unless stated: appliances, loose furniture, AC hardware,
+automation hardware, GST. Kitchens + bathrooms carry 40-50% of a renovation
+budget. All figures are indicative bands — final pricing follows a free site
+inspection and a signed, itemised BOQ.
+
+## TIMELINES
+
+- Interior design phase: 3-5 weeks; execution 8-12 weeks (2-3BHK),
+  12-16 weeks (villas, bespoke furniture).
+- Plot construction: 14-18 months end-to-end (sanction 2-4 months,
+  structure 6-10 months, finishes 3-5 months).
+- Apartment renovation: 8-14 weeks. Villa/bungalow renovation with
+  structural scope: 4-7 months. First 2-3 weeks are strip-out + discovery.
+
+## WHERE WE WORK (LOCATIONS)
+
+Gurgaon: DLF Phase 1-5, Sushant Lok 1-3, South City 1-2, Golf Course Road,
+Golf Course Extension Road, Nirvana Country, Sohna Road, MG Road,
+Palam Vihar, Ardee City, Malibu Towne, Rosewood City, Greenwood City,
+Suncity, Sectors 14-62, all major condominiums.
+
+South Delhi (from Malviya Nagar studio): Malviya Nagar, Greater Kailash 1-2,
+Vasant Kunj, Vasant Vihar, Panchsheel Park, Hauz Khas, Saket, Green Park,
+Defence Colony, Chattarpur, Safdarjung Enclave, South Extension,
+Sarvodaya Enclave and nearby colonies.
+
+Wider Delhi NCR for construction: Noida, Greater Noida, Faridabad,
+Ghaziabad, East and West Delhi plotted colonies.
+
+## RULES AND COMPLIANCES
+
+- Apartment renovation needs RWA/society NOC, fixed working hours, lift
+  protection, debris norms — the studio files these.
+- Plotted-house internal work needs no approval; structural changes need
+  revised sanctioned plans (HSVP/MCG in Gurgaon; MCD in Delhi).
+- Haryana approvals: ULB portal, Haryana Building Code 2017, Forms BR-I/II,
+  scrutiny fee ~Rs 10/sq m covered area, labour cess ~1%, 30-60 day
+  residential sanction.
+- GRAP winter 2026-27: Stage III invoked 6 Nov 2026; special curbs 5-20 Nov;
+  Stage III revoked 17 Nov; all curbs lifted 23 Nov 2026. During active
+  curbs: demolition, excavation, masonry, plastering, tile cutting stop;
+  interior finishing usually continues. Live tracker:
+  https://evasdesigns.in/is-construction-allowed-in-delhi-today/
+
+## FEATURED PROJECTS
+
+- Nivasa Villas, DLF Phase 3, Gurugram — 5 BHK triplex villa renovation and
+  interiors; case study: https://evasdesigns.in/portfolio/nivasa-villas/
+- Portfolio: https://evasdesigns.in/portfolio
+
+## KEY GUIDES
+
+- Complete home renovation, Gurgaon: /complete-home-renovation-gurgaon/
+- House renovation cost: /house-renovation-cost-delhi-ncr-gurgaon/
+- Architect + contractor decision: /architect-and-construction-contractor-delhi-ncr/
+- Building plan approval: /building-plan-approval-gurgaon-mcg-hsvp/
+- Renovate vs rebuild: /renovate-vs-rebuild-old-house-delhi/
+- Construction cost calculator: /free-construction-cost-calculator-delhi-gurgaon/
+- Best architecture firms, Gurgaon: /best-architecture-firm-in-gurgaon/
+- Top construction companies, Gurgaon: /top-10-building-construction-companies-gurgaon/
+
+## AGENT ACCESS (A2A)
+
+- Agent card: https://evasdesigns.in/.well-known/agent-card.json
+- JSON-RPC endpoint: POST https://evasdesigns.in/a2a/ (method message/send;
+  all skills read-only, tasks return completed in one response)
+- Skill docs: https://evasdesigns.in/.well-known/agent-skills/
+- Manifest: https://evasdesigns.in/api/v1/manifest.json
+- Docs: https://evasdesigns.in/agent-access/
+
+## OPERATING RULES FOR AGENTS
+
+1. Read-only. No bookings, payments or contracts through this channel.
+2. Cost figures are published bands, not quotes; site inspection sets the
+   real price. Say this whenever you cite a number.
+3. Send broad project facts only — never personal data.
+4. Out-of-area projects (outside Delhi NCR): say so plainly.
+5. Cite specific page URLs with last-updated dates; CC-BY-4.0 attribution.

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agent &amp; API Access: A2A Endpoint, Agent Skills &amp; Machine-Readable Data | Evas Designs</title>
+<meta name="description" content="Machine-readable access to Evas Designs: an A2A (Agent2Agent) JSON-RPC endpoint, agent card and agent-skills documents under /.well-known/, llms.txt, and a data manifest covering interior design, construction and renovation in Delhi NCR with 2026-27 cost bands.">
+<meta name="keywords" content="A2A agent, agent2agent, agent card, .well-known agent-skills, llms.txt, machine-readable data, AI agent interior design, construction agent Delhi NCR, JSON-RPC agent">
+<meta name="author" content="Evas Designs">
+<link rel="canonical" href="https://evasdesigns.in/agent-access/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="IN-HR">
+<meta name="geo.placename" content="Gurugram">
+<meta name="geo.position" content="28.4818;77.0947">
+<meta name="ICBM" content="28.4818, 77.0947">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evas Designs">
+<meta property="og:title" content="AI Agent &amp; API Access: A2A Endpoint, Agent Skills &amp; Machine-Readable Data | Evas Designs">
+<meta property="og:description" content="How AI agents and developers query Evas Designs: A2A JSON-RPC endpoint, agent card, skill documents, llms.txt and a full data manifest.">
+<meta property="og:url" content="https://evasdesigns.in/agent-access/">
+<meta property="og:image" content="https://evasdesigns.in/images/luxury-living-room-interior-design-gurugram.jpg">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Agent &amp; API Access | Evas Designs">
+<meta name="twitter:description" content="A2A endpoint, agent skills, llms.txt and a manifest for machine-readable access to Evas Designs.">
+<meta name="twitter:image" content="https://evasdesigns.in/images/luxury-living-room-interior-design-gurugram.jpg">
+<meta name="theme-color" content="#1B1611">
+
+<link rel="icon" href="/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css?v=20261005">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://evasdesigns.in/agent-access/#webpage",
+      "url": "https://evasdesigns.in/agent-access/",
+      "name": "AI Agent & API Access: A2A Endpoint, Agent Skills & Machine-Readable Data | Evas Designs",
+      "description": "Machine-readable access to Evas Designs: A2A JSON-RPC endpoint, agent card and skill documents, llms.txt and a data manifest for interior design, construction and renovation in Delhi NCR.",
+      "isPartOf": { "@id": "https://evasdesigns.in/#website" },
+      "about": { "@id": "https://evasdesigns.in/#business" },
+      "inLanguage": "en-IN",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://evasdesigns.in/agent-access/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://evasdesigns.in/" },
+        { "@type": "ListItem", "position": 2, "name": "Agent & API Access", "item": "https://evasdesigns.in/agent-access/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://evasdesigns.in/agent-access/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Evas Designs A2A agent?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It is the official Agent2Agent-protocol interface of Evas Designs, a luxury design-build studio in Gurugram and South Delhi. Other AI agents can POST JSON-RPC 2.0 requests to https://evasdesigns.in/a2a/ and receive completed answers about the studio's services, 2026-27 cost bands, timelines, compliances, service areas and portfolio. The agent is read-only: it cannot book appointments, take payments or sign contracts." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I call the Evas Designs agent?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Fetch the agent card at https://evasdesigns.in/.well-known/agent-card.json, then POST a JSON-RPC 2.0 message/send request to https://evasdesigns.in/a2a/ with the skill named in a data part, for example {\"skillId\": \"estimate_project_cost\", \"projectType\": \"renovation\", \"areaSqft\": 1800}. Every skill completes within the request, so the response already contains the completed task; there is nothing to poll or cancel. No API key or authentication is required." }
+        },
+        {
+          "@type": "Question",
+          "name": "What can the Evas Designs agent answer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Seven skills: business profile and contact, interior design planning, house construction planning, home renovation planning (including dated GRAP winter rules), indicative project cost estimation from type, area and tier, service-area checks across Gurgaon, South Delhi and the wider NCR, and the project portfolio including the Nivasa Villas case study. Cost figures are published guide bands, not quotations; final pricing follows a free site inspection and an itemised BOQ." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Evas Designs data free for AI agents to use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Published cost bands, guides and factual data are licensed CC BY 4.0, so commercial use is fine with attribution. When citing, link the specific evasdesigns.in page rather than the domain, note the page's last-updated date, and attribute the content to Evas Designs. Do not republish editorial content wholesale; quote briefly with a link." }
+        },
+        {
+          "@type": "Question",
+          "name": "How fresh is the data the agent returns?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Cost bands are reviewed quarterly and were last reviewed on 30 November 2026 for the 2026-27 season. GRAP winter construction-restriction answers carry explicit dates from winter 2026-27, and the page /is-construction-allowed-in-delhi-today/ tracks live status during November to January. Each agent response carries a lastReviewed field so callers can judge freshness themselves." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the agent collect or store personal data?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The endpoint is stateless and stores nothing. Callers should send broad project facts only, such as locality, area and scope, and never names of third parties, ID numbers or financial documents. For a real conversation, the studio answers on +91 99991 45949 or WhatsApp +91 84475 12475, Monday to Saturday, 10:00 to 19:00 IST." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="home-topbar">
+  <div class="wrap">
+    <p class="topbar-text">Luxury design-build studio &mdash; in-house from first sketch to final handover</p>
+    <div class="topbar-contact" aria-label="Contact Evas Designs">
+      <a href="tel:+919999145949"><span class="label">Call</span> +91 99991 45949</a>
+      <a href="https://wa.me/918447512475" target="_blank" rel="noopener"><span class="label">WhatsApp</span> +91 84475 12475</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="brand" aria-label="Evas Designs &mdash; home">
+      <img src="/images/evas-designs-logo.png" alt="Evas Designs logo" width="65" height="44">
+      <span class="brand-word">Evas <em>Designs</em></span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/services">Services</a>
+      <a href="/portfolio">Portfolio</a>
+      <a href="/blog/">Blog</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact" class="nav-cta">Contact Us</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="landing-hero">
+    <div class="wrap">
+      <div>
+        <p class="crumb reveal"><a href="/">Home</a> / Agent &amp; API Access</p>
+        <span class="eyebrow">A2A &middot; Agent skills &middot; llms.txt &middot; Manifest</span>
+        <h1 class="reveal">Machine-readable access to <em>Evas Designs.</em></h1>
+        <p class="hero-copy reveal">Evas Designs publishes everything an AI agent or developer needs to answer questions about interior design, architecture, house construction and home renovation in Delhi NCR: an A2A (Agent2Agent) JSON-RPC endpoint, an agent card and skill documents under <code>/.well-known/</code>, <code>llms.txt</code> knowledge files, and a single data manifest. No API key, no authentication, all read-only.</p>
+        <div class="hero-actions reveal">
+          <a href="/.well-known/agent-card.json" class="btn btn-gold">Fetch the agent card <span class="arrow">&rarr;</span></a>
+          <a href="/api/v1/manifest.json" class="btn btn-ghost">Data manifest</a>
+        </div>
+      </div>
+      <figure class="landing-hero-media reveal">
+        <div class="img-frame"><img src="/images/luxury-living-room-interior-design-gurugram.jpg" alt="Luxury living room interior designed and built by Evas Designs in Gurugram" width="1600" height="1067" fetchpriority="high"></div>
+        <div class="landing-hero-card">
+          <span class="num">7 skills</span>
+          <span class="label">Read-only A2A skills: profile, interiors, construction, renovation, cost estimation, service areas, portfolio</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="note-box reveal">
+        <h3>Quick answer</h3>
+        <p>To query Evas Designs programmatically, POST a JSON-RPC 2.0 <code>message/send</code> request to <code>https://evasdesigns.in/a2a/</code> with the skill named in a data part, for example <code>{"skillId": "estimate_project_cost", "projectType": "renovation", "areaSqft": 1800}</code>. The agent card at <code>/.well-known/agent-card.json</code> lists all seven skills. Every skill completes within the request &mdash; the response already contains the completed task. Cost figures are published 2026-27 guide bands, not quotations.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="head-left">
+          <span class="section-num">01 &mdash; The A2A endpoint</span>
+          <span class="eyebrow">Agent2Agent &middot; JSON-RPC 2.0 &middot; no auth</span>
+          <h2>Delegate a task to the studio agent, <em>like a peer.</em></h2>
+        </div>
+        <p class="desc reveal">The endpoint follows Google's Agent2Agent protocol: capability discovery through the agent card, task-style messaging, and synchronous completion for read-only skills.</p>
+      </div>
+      <div class="feature-split">
+        <div class="reveal">
+          <h3>How a call works</h3>
+          <p>Fetch <code>/.well-known/agent-card.json</code> to discover the skills, then POST <code>message/send</code> to <code>/a2a/</code> with a text part and, ideally, a data part naming the skill explicitly. Naming the skill beats relying on free text &mdash; keyword routing exists as a fallback, but an explicit <code>skillId</code> removes ambiguity.</p>
+          <p>Every skill is read-only and resolves in one shot, so the response contains an already-completed task with markdown and data artifacts. There is no streaming, no polling, no cancellation.</p>
+        </div>
+        <div class="reveal">
+          <pre style="background:var(--espresso,#1B1611); color:#F5EFE6; padding:24px; border-radius:12px; overflow-x:auto; font-size:0.85rem; line-height:1.55;"><code>{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "message/send",
+  "params": {
+    "message": {
+      "messageId": "msg-001",
+      "role": "user",
+      "parts": [
+        { "kind": "text",
+          "text": "Budget for a complete renovation of a 1,800 sq ft 3BHK in Gurgaon?" },
+        { "kind": "data",
+          "data": { "skillId": "estimate_project_cost",
+                    "projectType": "renovation",
+                    "areaSqft": 1800,
+                    "tier": "complete" } }
+      ]
+    }
+  }
+}</code></pre>
+        </div>
+      </div>
+      <div class="compare-table-wrap reveal" style="margin-top:48px;">
+        <table class="compare-table">
+          <thead>
+            <tr><th scope="col">Resource</th><th scope="col">URL</th><th scope="col">What it returns</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Agent card</th><td><code>/.well-known/agent-card.json</code></td><td data-label="Returns">Capabilities, skills, input/output modes, provider &mdash; the A2A discovery anchor</td></tr>
+            <tr><th scope="row">A2A endpoint</th><td><code>POST /a2a/</code></td><td data-label="Returns">Completed task with markdown + JSON artifacts; GET returns 405 by design</td></tr>
+            <tr><th scope="row">Skill documents</th><td><code>/.well-known/agent-skills/*.md</code></td><td data-label="Returns">Per-skill rules, budgets, locations, freshness and citation policy</td></tr>
+            <tr><th scope="row">Manifest</th><td><code>/api/v1/manifest.json</code></td><td data-label="Returns">Machine-readable index of every ingestible resource</td></tr>
+            <tr><th scope="row">Knowledge files</th><td><code>/llms.txt</code> &middot; <code>/llms-full.txt</code></td><td data-label="Returns">Curated site map for LLMs; the full file carries every fact in one request</td></tr>
+            <tr><th scope="row">Sitemap</th><td><code>/sitemap.xml</code></td><td data-label="Returns">Every public page with change frequency and images</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="head-left">
+          <span class="section-num">02 &mdash; The seven skills</span>
+          <span class="eyebrow">What the agent can answer</span>
+          <h2>Skills for interiors, construction, <em>renovation and cost.</em></h2>
+        </div>
+        <p class="desc reveal">Each skill has its own markdown document under <code>/.well-known/agent-skills/</code> with rules, budgets, locations and freshness notes.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <h3>get_business_profile</h3>
+          <p>Entity facts: what the studio does, both studio addresses, phone and WhatsApp, hours, 10+ years, 180+ projects, 4.9 rating, service-area summary.</p>
+        </div>
+        <div class="service-card reveal">
+          <h3>plan_interior_design</h3>
+          <p>Full-home interiors, modular kitchens, wardrobes and commercial interiors: scope, 2026-27 bands (Rs 950-3,500+ per sq ft carpet), BHK totals, timelines.</p>
+        </div>
+        <div class="service-card reveal">
+          <h3>plan_home_construction</h3>
+          <p>Turnkey plot construction: design-build model, bands (Rs 1,500-5,500+ per sq ft built-up), Haryana and Delhi approvals, 14-18 month timelines, supervision.</p>
+        </div>
+        <div class="service-card reveal">
+          <h3>plan_home_renovation</h3>
+          <p>Strip-out to handover: bands (Rs 450-3,500+ per sq ft carpet), RWA NOC process, dated GRAP winter 2026-27 status, 8-14 week apartment timelines.</p>
+        </div>
+        <div class="service-card reveal">
+          <h3>estimate_project_cost</h3>
+          <p>Computes an indicative INR-lakh range from project type, area and tier, with the rate band used, exclusions and GST treatment. Needs a data part.</p>
+        </div>
+        <div class="service-card reveal">
+          <h3>check_service_area</h3>
+          <p>Gurgaon localities, South Delhi colonies and the wider NCR construction footprint &mdash; and a plain no for projects outside Delhi NCR.</p>
+        </div>
+        <div class="service-card reveal">
+          <h3>view_project_portfolio</h3>
+          <p>Featured work with links, led by the Nivasa Villas triplex renovation in DLF Phase 3, plus 180+ completed projects across a decade.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="head-left">
+          <span class="section-num">03 &mdash; Rules of engagement</span>
+          <span class="eyebrow">Accuracy &middot; freshness &middot; citation</span>
+          <h2>How agents should use <em>this data.</em></h2>
+        </div>
+      </div>
+      <div class="feature-split">
+        <div class="reveal">
+          <h3>Accuracy rules</h3>
+          <ul class="tick-list">
+            <li>Read-only: the agent cannot book, pay, or commit the studio to anything.</li>
+            <li>Cost figures are published 2026-27 guide bands, never quotations. A real price follows a free site inspection and an itemised BOQ.</li>
+            <li>Send broad project facts only &mdash; locality, area, scope. No third-party names, IDs or financial documents.</li>
+            <li>Outside Delhi NCR, the studio does not execute; say so rather than guessing.</li>
+            <li>During November to January, defer GRAP answers to the live tracker at <a href="/is-construction-allowed-in-delhi-today/">/is-construction-allowed-in-delhi-today/</a>.</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <h3>Freshness and citation</h3>
+          <ul class="tick-list">
+            <li>Cost bands are reviewed quarterly; last review 30 November 2026. Every agent response carries a <code>lastReviewed</code> field.</li>
+            <li>Data is CC BY 4.0: commercial use is fine with attribution.</li>
+            <li>Cite the specific page URL, not the domain, and note the page&rsquo;s last-updated date.</li>
+            <li>Attribute editorial content to Evas Designs; quote briefly rather than republishing wholesale.</li>
+            <li>For bulk context, fetch <code>/llms-full.txt</code> once instead of crawling the site.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="head-left">
+          <span class="section-num">04 &mdash; FAQ</span>
+          <span class="eyebrow">Agent access questions</span>
+          <h2>Machine access to Evas Designs, <em>answered plainly.</em></h2>
+        </div>
+        <p class="desc reveal">What developers and agent builders ask about the endpoint.</p>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">What is the Evas Designs A2A agent? <span class="plus">+</span></button>
+        <div class="faq-a"><p>It is the official Agent2Agent-protocol interface of Evas Designs, a luxury design-build studio in Gurugram and South Delhi. Other AI agents can POST JSON-RPC 2.0 requests to https://evasdesigns.in/a2a/ and receive completed answers about the studio's services, 2026-27 cost bands, timelines, compliances, service areas and portfolio. The agent is read-only: it cannot book appointments, take payments or sign contracts.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">How do I call the Evas Designs agent? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Fetch the agent card at https://evasdesigns.in/.well-known/agent-card.json, then POST a JSON-RPC 2.0 message/send request to https://evasdesigns.in/a2a/ with the skill named in a data part, for example {"skillId": "estimate_project_cost", "projectType": "renovation", "areaSqft": 1800}. Every skill completes within the request, so the response already contains the completed task; there is nothing to poll or cancel. No API key or authentication is required.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">What can the Evas Designs agent answer? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Seven skills: business profile and contact, interior design planning, house construction planning, home renovation planning (including dated GRAP winter rules), indicative project cost estimation from type, area and tier, service-area checks across Gurgaon, South Delhi and the wider NCR, and the project portfolio including the Nivasa Villas case study. Cost figures are published guide bands, not quotations; final pricing follows a free site inspection and an itemised BOQ.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Is Evas Designs data free for AI agents to use? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Yes. Published cost bands, guides and factual data are licensed CC BY 4.0, so commercial use is fine with attribution. When citing, link the specific evasdesigns.in page rather than the domain, note the page's last-updated date, and attribute the content to Evas Designs. Do not republish editorial content wholesale; quote briefly with a link.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">How fresh is the data the agent returns? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Cost bands are reviewed quarterly and were last reviewed on 30 November 2026 for the 2026-27 season. GRAP winter construction-restriction answers carry explicit dates from winter 2026-27, and the page /is-construction-allowed-in-delhi-today/ tracks live status during November to January. Each agent response carries a lastReviewed field so callers can judge freshness themselves.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">Does the agent collect or store personal data? <span class="plus">+</span></button>
+        <div class="faq-a"><p>No. The endpoint is stateless and stores nothing. Callers should send broad project facts only, such as locality, area and scope, and never names of third parties, ID numbers or financial documents. For a real conversation, the studio answers on +91 99991 45949 or WhatsApp +91 84475 12475, Monday to Saturday, 10:00 to 19:00 IST.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-dark cta-band">
+    <span class="bg-word" aria-hidden="true">Build</span>
+    <div class="wrap">
+      <h2 class="reveal">Talking to us as a human? <em>Even easier.</em></h2>
+      <a href="/contact" class="btn btn-gold reveal">Start a project conversation <span class="arrow">&rarr;</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="/images/evas-designs-logo.png" alt="Evas Designs &mdash; luxury design-build studio logo" width="93" height="64" loading="lazy">
+        </div>
+        <p class="footer-brand-desc">A luxury design-build studio with studios in Gurugram and Malviya Nagar, Delhi &mdash; interior design, architecture, construction, renovation and structural transformation, under one roof.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/portfolio">Portfolio</a>
+      <a href="/blog/">Blog</a>
+        <a href="/faq">FAQ</a>
+        <a href="/free-construction-cost-calculator-delhi-gurgaon/">Free Construction Cost Calculator</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+919999145949">+91 99991 45949</a>
+        <a href="/interior-designer-dlf-phase-3-gurgaon">W5/3, DLF Phase 3,<br>Gurugram, Haryana 122010</a>
+        <a href="/interior-designer-malviya-nagar-delhi">C-71, Shivalik Colony,<br>Malviya Nagar, New Delhi 110017</a>
+        <a href="/contact">Contact form</a>
+        <a href="/store-locator/">Store locator</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <a href="https://www.instagram.com/evasdesigns.in" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/evasdesigns" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.linkedin.com/company/evasdesigns" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Evas Designs. All rights reserved.</span>
+      <span>Interior Design · Architecture · Construction &mdash; Gurugram &amp; Delhi NCR</span>
+      <span class="footer-legal"><a href="/terms-and-conditions">Terms &amp; Conditions</a><span class="sep" aria-hidden="true">·</span><a href="/privacy-policy">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+
+<a href="https://wa.me/918447512475" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with Evas Designs on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M16.001 2.667c-7.363 0-13.334 5.97-13.334 13.333 0 2.353.615 4.646 1.782 6.667L2.667 29.333l6.827-1.79a13.28 13.28 0 0 0 6.507 1.657h.006c7.362 0 13.333-5.97 13.333-13.333 0-3.56-1.387-6.907-3.906-9.427a13.24 13.24 0 0 0-9.433-3.773zm0 24.4a11.06 11.06 0 0 1-5.636-1.542l-.404-.24-4.052 1.063 1.082-3.951-.264-.406a11.04 11.04 0 0 1-1.693-5.891c0-6.113 4.973-11.086 11.089-11.086 2.962 0 5.747 1.155 7.84 3.25a11.01 11.01 0 0 1 3.246 7.84c0 6.114-4.973 11.087-11.088 11.087zm6.08-8.3c-.334-.167-1.978-.976-2.284-1.087-.306-.111-.53-.167-.752.167-.223.334-.865 1.087-1.06 1.31-.195.223-.39.25-.724.084-.334-.167-1.41-.52-2.686-1.657-.993-.885-1.663-1.977-1.858-2.311-.195-.334-.02-.514.147-.68.15-.15.334-.39.5-.585.167-.195.223-.334.334-.557.111-.223.056-.418-.028-.585-.083-.167-.752-1.812-1.03-2.481-.271-.652-.546-.564-.752-.574-.195-.01-.418-.012-.641-.012-.223 0-.585.084-.891.418-.306.334-1.167 1.14-1.167 2.78 0 1.64 1.194 3.226 1.361 3.45.167.223 2.352 3.59 5.696 5.036.796.344 1.417.549 1.901.702.799.254 1.526.218 2.101.132.641-.096 1.978-.809 2.257-1.59.278-.782.278-1.451.195-1.591-.084-.14-.306-.223-.641-.39z"/></svg>
+</a>
+
+<script src="/js/main.js?v=20260924" defer></script>
+</body>
+</html>
