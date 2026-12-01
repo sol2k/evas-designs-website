@@ -24,7 +24,17 @@ foreach ($candidates as $file) {
     }
 }
 
+// Diagnostic log (works from cron + web): appends one line per run outside the web root.
+$logFile = '';
+foreach ([dirname(__DIR__, 2), dirname(__DIR__, 3), dirname(__DIR__, 4)] as $dir) {
+    if (is_dir($dir) && is_writable($dir)) { $logFile = $dir . '/evas_duami_hb.log'; break; }
+}
+$log = function (string $line) use ($logFile): void {
+    if ($logFile) { @file_put_contents($logFile, gmdate('Y-m-d\TH:i:s\Z') . ' ' . $line . "\n", FILE_APPEND | LOCK_EX); }
+};
+
 if ($key === '') {
+    $log('no key file found');
     http_response_code(200);
     echo "no key file found; create evas_duami_key.txt outside the web root\n";
     exit;
@@ -45,4 +55,5 @@ $body = curl_exec($ch);
 $code = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
 curl_close($ch);
 
+$log('heartbeat ' . ($code === 200 ? 'ok' : 'http ' . $code) . ' via ' . (PHP_SAPI === 'cli' ? 'cli' : 'web'));
 echo 'heartbeat ' . ($code === 200 ? 'ok' : 'http ' . $code) . ($body ? ' ' . substr((string) $body, 0, 120) : '') . "\n";
