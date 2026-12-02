@@ -180,7 +180,7 @@ function toolGetServices(): array {
         $text .= "\n";
     }
     $text .= "All rates exclude GST (18% on most works contracts). Figures are published 2026-27 guide bands, not quotations.";
-    return [[['type' => 'text', 'text' => $text]]], ['services' => $services, 'studio' => studioFacts(), 'lastReviewed' => '2026-12-02'], false];
+    return [[['type' => 'text', 'text' => $text]], ['services' => $services, 'studio' => studioFacts(), 'lastReviewed' => '2026-12-02'], false];
 }
 
 /** estimate_construction_cost — indicative budget. Despite the name it covers
@@ -192,7 +192,7 @@ function toolEstimate(array $a): array {
     if (isset($a['tier'])) { $data['tier'] = (string)$a['tier']; }
     [$md, $d] = skillEstimate($data, (string)($a['notes'] ?? ''));
     $isError = ($d['status'] ?? '') === 'input-required';
-    return [[['type' => 'text', 'text' => $md]]], $d, $isError;
+    return [[['type' => 'text', 'text' => $md]], $d, $isError];
 }
 
 /** get_service_areas — coverage check; optional locality lookup. */
@@ -225,11 +225,11 @@ function toolServiceAreas(array $a): array {
         $text = $served
             ? "**$locality** is inside the Evas Designs service area (" . implode('; ', array_map(fn($h) => $h['scope'], $hits)) . "). Studios: DLF Phase 3, Gurugram and Malviya Nagar, New Delhi."
             : "**$locality** is not in the published service list. Evas Designs works across Gurgaon, South Delhi and the wider Delhi NCR (construction only outside Gurgaon/South Delhi); it does not take execution work outside Delhi NCR. Confirm edge cases on +91 99991 45949.";
-        return [[['type' => 'text', 'text' => $text]]],
+        return [[['type' => 'text', 'text' => $text]],
                 ['locality' => $locality, 'served' => $served, 'matches' => $hits, 'coverage' => $d], false];
     }
     $fullMd = "## Where Evas Designs works\n\n- **Gurgaon:** " . $haystack['gurgaon'][1] . " — " . $haystack['gurgaon'][0] . "\n- **South Delhi:** " . $haystack['southDelhi'][1] . " — " . $haystack['southDelhi'][0] . "\n- **Wider NCR (construction only):** " . $haystack['widerNCR'][1] . "\n- Outside Delhi NCR: execution work not taken.";
-    return [[['type' => 'text', 'text' => $fullMd]]], $d, false];
+    return [[['type' => 'text', 'text' => $fullMd]], $d, false];
 }
 
 /** request_consultation — the one state-changing tool: stores a lead outside
@@ -275,13 +275,40 @@ function toolRequestConsultation(array $a): array {
     $text = "## Consultation request received\n\n"
         . "Reference **{$lead['consultationId']}**. The studio responds within one working day (Mon-Sat, 10:00-19:00 IST).\n\n"
         . "Fastest handoff: [WhatsApp the studio]($waLink) (message pre-filled with the lead details) or call +91 99991 45949.";
-    return [[['type' => 'text', 'text' => $text}]],
+    return [[['type' => 'text', 'text' => $text]],
             ['consultationId' => $lead['consultationId'], 'receivedAt' => $lead['receivedAt'],
              'handoff' => ['whatsapp' => $waLink, 'phone' => '+91 99991 45949'],
              'expectResponseWithin' => '1 working day'], false];
 }
 
 /* ================= helpers ================= */
+
+/* Shared A2A helpers the skill layer expects (same behaviour as /a2a/).
+ * Declared unconditionally: PHP only hoists unconditional function
+ * declarations, and the dispatcher above runs before this section. */
+function routeByKeywords(string $text): string {
+    $t = strtolower($text);
+    $map = [
+        'estimate_project_cost'  => ['estimate', 'budget', 'how much', 'cost of', 'price of', 'quote', 'per sq ft', 'per square', 'lakh'],
+        'plan_home_renovation'   => ['renovat', 'remodel', 'refurbish', 'grap', 'construction ban', 'old house', 'upgrade', 'makeover'],
+        'plan_home_construction' => ['construct', 'build', 'builder', 'plot', 'turnkey', 'stilt', 'sanction', 'floor'],
+        'plan_interior_design'   => ['interior', 'modular kitchen', 'wardrobe', 'false ceiling', 'furniture', 'decor', 'bhk', 'design fee'],
+        'check_service_area'     => ['serve', 'service area', 'locality', 'location', 'near me', 'do you work', 'areas', 'noida', 'faridabad', 'ghaziabad'],
+        'view_project_portfolio' => ['portfolio', 'project', 'case study', 'completed', 'past work', 'reference', 'nivasa', 'photos'],
+        'get_business_profile'   => ['who are', 'about', 'contact', 'phone', 'whatsapp', 'address', 'studio', 'evas', 'reviews', 'rating'],
+    ];
+    $best = ''; $bestScore = 0;
+    foreach ($map as $skill => $words) {
+        $score = 0;
+        foreach ($words as $w) if (str_contains($t, $w)) $score += strlen($w);
+        if ($score > $bestScore) { $bestScore = $score; $best = $skill; }
+    }
+    return $bestScore > 0 ? $best : 'fallback';
+}
+
+function footer(string $page): string {
+    return "\n\n---\nThese are published 2026-27 guide figures, not a quotation. Final pricing follows a free site inspection and an itemised BOQ. Talk to the studio: +91 99991 45949 or WhatsApp +91 84475 12475 (Mon-Sat, 10:00-19:00 IST). Source: https://evasdesigns.in$page";
+}
 
 function studioFacts(): array {
     return ['name' => 'Evas Designs', 'phone' => '+91 99991 45949', 'whatsapp' => '+91 84475 12475',
@@ -342,7 +369,7 @@ function textSchemaProp(string $desc, bool $required, array $extra = []): array 
 }
 
 /** Tool catalog (all five, or one by name). */
-function mcpTools(?string $only = null): array {
+function mcpTools(?string $only = null): ?array {
     $tools = [
         [
             'name' => 'ask_agent',
