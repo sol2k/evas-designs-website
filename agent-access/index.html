@@ -300,6 +300,20 @@
 
   <section>
     <div class="wrap">
+      <h2>MCP is live: <em>the same agent, one protocol earlier.</em></h2>
+      <p class="lead">Any MCP client can connect to <code>https://evasdesigns.in/mcp/</code> over Streamable HTTP and call the studio directly: <code>ask_agent</code>, <code>get_services</code>, <code>estimate_construction_cost</code>, <code>get_service_areas</code> and <code>request_consultation</code>. The first four are read-only; <code>request_consultation</code> opens a WhatsApp-first lead for a human to pick up.</p>
+      <p class="lead">Connection config:</p>
+      <pre>{
+  "mcpServers": {
+    "evas-designs": { "url": "https://evasdesigns.in/mcp/" }
+  }
+}</pre>
+      <p class="lead">Machine-readable documentation is served at <a href="/mcp/">evasdesigns.in/mcp</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
       <div class="section-head">
         <div class="head-left">
           <span class="section-num">04 &mdash; FAQ</span>
