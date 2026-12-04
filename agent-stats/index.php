@@ -1,5 +1,5 @@
 <?php
-// Evas Designs — A2A agent call analytics dashboard.
+// Evas Designs - A2A agent call analytics dashboard.
 // Access: Google sign-in, allowlist only. Configure GOOGLE_CLIENT_ID below.
 declare(strict_types=1);
 
@@ -180,7 +180,7 @@ $recent = array_slice(array_reverse($rows), 0, 50);
   <div class="top">
     <div>
       <h1>Evas Designs · A2A Agent Analytics <small>/a2a/ endpoint</small></h1>
-      <p class="sub"><?php echo $total === 0 ? 'No calls logged yet — add the logging snippet to the live /a2a/index.php (see README).' : 'Times shown in UTC.'; ?></p>
+      <p class="sub"><?php echo $total === 0 ? 'No calls logged yet - add the logging snippet to the live /a2a/index.php (see README).' : 'Times shown in UTC.'; ?></p>
     </div>
     <div class="who"><?php echo htmlspecialchars($user); ?><a href="?logout=1">Sign out</a></div>
   </div>

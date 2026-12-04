@@ -6,7 +6,7 @@ source: https://evasdesigns.in/agent-access/
 last_reviewed: 2026-11-30
 ---
 
-# Project cost estimation — Evas Designs
+# Project cost estimation - Evas Designs
 
 A2A skillId: `estimate_project_cost`
 

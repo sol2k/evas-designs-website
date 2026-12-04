@@ -1,5 +1,5 @@
 <?php
-/* Skill answers — included by index.php. Each returns [markdown, data]. */
+/* Skill answers - included by index.php. Each returns [markdown, data]. */
 
 function skillBusiness(): array {
     $md = "**Evas Designs** is a luxury design-build studio in Gurugram and South Delhi, India. One in-house team handles architecture, interior design, construction and home renovation under a single contract, from first sketch to final handover.\n\n"
@@ -27,7 +27,7 @@ function skillBusiness(): array {
 
 function skillInteriors(): array {
     $md = "## Interior design with Evas Designs\n\n"
-        . "Full-home interiors for apartments, builder floors, bungalows and villas, plus modular kitchens, wardrobes, false ceilings, lighting and decor — designed in-house and executed by the studio's own teams. Office, retail, restaurant and cafe interiors too.\n\n"
+        . "Full-home interiors for apartments, builder floors, bungalows and villas, plus modular kitchens, wardrobes, false ceilings, lighting and decor - designed in-house and executed by the studio's own teams. Office, retail, restaurant and cafe interiors too.\n\n"
         . "**2026-27 price bands (per sq ft of carpet area, plus GST):**\n\n"
         . "| Tier | Rate | Typical totals |\n| --- | --- | --- |\n"
         . "| Standard | Rs 950-1,400 | 2BHK Rs 9-17 lakh, 3BHK Rs 14-25 lakh, 4BHK Rs 21-39 lakh |\n"
@@ -50,12 +50,12 @@ function skillInteriors(): array {
 
 function skillConstruction(): array {
     $md = "## House construction with Evas Designs\n\n"
-        . "Turnkey construction on your own plot in Delhi NCR: architecture, structural design, sanction drawings, approvals, grey structure, services, finishes and handover — one team, one contract, one itemised BOQ signed before work starts. Builder floors, duplexes, villas, farmhouses; stilt-plus-4 where FAR applies.\n\n"
+        . "Turnkey construction on your own plot in Delhi NCR: architecture, structural design, sanction drawings, approvals, grey structure, services, finishes and handover - one team, one contract, one itemised BOQ signed before work starts. Builder floors, duplexes, villas, farmhouses; stilt-plus-4 where FAR applies.\n\n"
         . "**2026-27 price bands (per sq ft of built-up area, plus GST):**\n\n"
         . "| Tier | Rate |\n| --- | --- |\n| Standard | Rs 1,500-2,800 |\n| Premium | Rs 2,800-3,800 |\n| Luxury | Rs 3,800-5,500+ |\n\n"
         . "A 2,500 sq ft home typically lands at Rs 55 lakh-1.4 crore depending on tier and scope.\n\n"
-        . "**Architect + contractor, one team or two?** One design-build contract fixes responsibility and typically saves 15-25% against the overruns common in split contracts — see /architect-and-construction-contractor-delhi-ncr/.\n\n"
-        . "**Approvals (Haryana):** ULB portal under the Haryana Building Code 2017, Forms BR-I/II, scrutiny fee ~Rs 10 per sq m, labour cess ~1%, 30-60 day residential sanction — details at /building-plan-approval-gurgaon-mcg-hsvp/.\n\n"
+        . "**Architect + contractor, one team or two?** One design-build contract fixes responsibility and typically saves 15-25% against the overruns common in split contracts - see /architect-and-construction-contractor-delhi-ncr/.\n\n"
+        . "**Approvals (Haryana):** ULB portal under the Haryana Building Code 2017, Forms BR-I/II, scrutiny fee ~Rs 10 per sq m, labour cess ~1%, 30-60 day residential sanction - details at /building-plan-approval-gurgaon-mcg-hsvp/.\n\n"
         . "**Timeline:** 14-18 months end-to-end (sanction 2-4 months, structure 6-10, finishes 3-5). Supervision: dedicated site engineer, weekly photo reports, stage-wise billing.";
     $md .= footer('/house-construction-company-gurgaon/');
     $d = [
@@ -71,12 +71,12 @@ function skillConstruction(): array {
 
 function skillRenovation(): array {
     $md = "## Home renovation with Evas Designs\n\n"
-        . "Complete turnkey renovation from strip-out to handover: demolition, structural repairs, full rewiring and replumbing, waterproofing, new flooring, kitchen and bathrooms, ceilings, woodwork, painting and interior fit-out — plus partial renovations and cosmetic refreshes. The studio files the RWA/society NOC itself.\n\n"
+        . "Complete turnkey renovation from strip-out to handover: demolition, structural repairs, full rewiring and replumbing, waterproofing, new flooring, kitchen and bathrooms, ceilings, woodwork, painting and interior fit-out - plus partial renovations and cosmetic refreshes. The studio files the RWA/society NOC itself.\n\n"
         . "**2026-27 price bands (per sq ft of carpet area, plus GST):**\n\n"
         . "| Depth | Rate |\n| --- | --- |\n| Cosmetic refresh | Rs 450-900 |\n| Partial renovation | Rs 900-1,500 |\n| Complete renovation | Rs 1,400-2,200 |\n| Gut + structural | Rs 2,200-3,500+ |\n\n"
         . "A 1,800 sq ft 3BHK: Rs 25-40 lakh complete, Rs 40-63 lakh with structural scope. Kitchens and bathrooms carry 40-50% of the budget.\n\n"
         . "**GRAP winter status (dated):** in winter 2026-27, Stage III was invoked 6 Nov, special curbs ran 5-20 Nov, revoked 17 Nov, all curbs lifted by 23 Nov 2026. During active curbs, demolition/masonry/tile-cutting stop but interior finishing usually continues. Live status: /is-construction-allowed-in-delhi-today/\n\n"
-        . "**Timeline:** apartments 8-14 weeks; bungalows/villas with structural scope 4-7 months. Best start windows: Sep-Oct or Feb-Mar. Living in the house during a complete renovation is impractical — plan 3-6 months away.";
+        . "**Timeline:** apartments 8-14 weeks; bungalows/villas with structural scope 4-7 months. Best start windows: Sep-Oct or Feb-Mar. Living in the house during a complete renovation is impractical - plan 3-6 months away.";
     $md .= footer('/complete-home-renovation-gurgaon/');
     $d = [
         'skill' => 'plan_home_renovation',

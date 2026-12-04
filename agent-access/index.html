@@ -102,7 +102,7 @@
 
 <div class="home-topbar">
   <div class="wrap">
-    <p class="topbar-text">Luxury design-build studio &mdash; in-house from first sketch to final handover</p>
+    <p class="topbar-text">Luxury design-build studio - in-house from first sketch to final handover</p>
     <div class="topbar-contact" aria-label="Contact Evas Designs">
       <a href="tel:+919999145949"><span class="label">Call</span> +91 99991 45949</a>
       <a href="https://wa.me/918447512475" target="_blank" rel="noopener"><span class="label">WhatsApp</span> +91 84475 12475</a>
@@ -112,7 +112,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a href="/" class="brand" aria-label="Evas Designs &mdash; home">
+    <a href="/" class="brand" aria-label="Evas Designs - home">
       <img src="/images/evas-designs-logo.png" alt="Evas Designs logo" width="65" height="44">
       <span class="brand-word">Evas <em>Designs</em></span>
     </a>
@@ -159,7 +159,7 @@
     <div class="wrap">
       <div class="note-box reveal">
         <h3>Quick answer</h3>
-        <p>To query Evas Designs programmatically, POST a JSON-RPC 2.0 <code>message/send</code> request to <code>https://evasdesigns.in/a2a/</code> with the skill named in a data part, for example <code>{"skillId": "estimate_project_cost", "projectType": "renovation", "areaSqft": 1800}</code>. The agent card at <code>/.well-known/agent-card.json</code> lists all seven skills. Every skill completes within the request &mdash; the response already contains the completed task. Cost figures are published 2026-27 guide bands, not quotations.</p>
+        <p>To query Evas Designs programmatically, POST a JSON-RPC 2.0 <code>message/send</code> request to <code>https://evasdesigns.in/a2a/</code> with the skill named in a data part, for example <code>{"skillId": "estimate_project_cost", "projectType": "renovation", "areaSqft": 1800}</code>. The agent card at <code>/.well-known/agent-card.json</code> lists all seven skills. Every skill completes within the request - the response already contains the completed task. Cost figures are published 2026-27 guide bands, not quotations.</p>
       </div>
     </div>
   </section>
@@ -168,7 +168,7 @@
     <div class="wrap">
       <div class="section-head">
         <div class="head-left">
-          <span class="section-num">01 &mdash; The A2A endpoint</span>
+          <span class="section-num">01 - The A2A endpoint</span>
           <span class="eyebrow">Agent2Agent &middot; JSON-RPC 2.0 &middot; no auth</span>
           <h2>Delegate a task to the studio agent, <em>like a peer.</em></h2>
         </div>
@@ -177,7 +177,7 @@
       <div class="feature-split">
         <div class="reveal">
           <h3>How a call works</h3>
-          <p>Fetch <code>/.well-known/agent-card.json</code> to discover the skills, then POST <code>message/send</code> to <code>/a2a/</code> with a text part and, ideally, a data part naming the skill explicitly. Naming the skill beats relying on free text &mdash; keyword routing exists as a fallback, but an explicit <code>skillId</code> removes ambiguity.</p>
+          <p>Fetch <code>/.well-known/agent-card.json</code> to discover the skills, then POST <code>message/send</code> to <code>/a2a/</code> with a text part and, ideally, a data part naming the skill explicitly. Naming the skill beats relying on free text - keyword routing exists as a fallback, but an explicit <code>skillId</code> removes ambiguity.</p>
           <p>Every skill is read-only and resolves in one shot, so the response contains an already-completed task with markdown and data artifacts. There is no streaming, no polling, no cancellation.</p>
         </div>
         <div class="reveal">
@@ -209,7 +209,7 @@
             <tr><th scope="col">Resource</th><th scope="col">URL</th><th scope="col">What it returns</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row">Agent card</th><td><code>/.well-known/agent-card.json</code></td><td data-label="Returns">Capabilities, skills, input/output modes, provider &mdash; the A2A discovery anchor</td></tr>
+            <tr><th scope="row">Agent card</th><td><code>/.well-known/agent-card.json</code></td><td data-label="Returns">Capabilities, skills, input/output modes, provider - the A2A discovery anchor</td></tr>
             <tr><th scope="row">A2A endpoint</th><td><code>POST /a2a/</code></td><td data-label="Returns">Completed task with markdown + JSON artifacts; GET returns 405 by design</td></tr>
             <tr><th scope="row">Skill documents</th><td><code>/.well-known/agent-skills/*.md</code></td><td data-label="Returns">Per-skill rules, budgets, locations, freshness and citation policy</td></tr>
             <tr><th scope="row">Manifest</th><td><code>/api/v1/manifest.json</code></td><td data-label="Returns">Machine-readable index of every ingestible resource</td></tr>
@@ -225,7 +225,7 @@
     <div class="wrap">
       <div class="section-head">
         <div class="head-left">
-          <span class="section-num">02 &mdash; The seven skills</span>
+          <span class="section-num">02 - The seven skills</span>
           <span class="eyebrow">What the agent can answer</span>
           <h2>Skills for interiors, construction, <em>renovation and cost.</em></h2>
         </div>
@@ -254,7 +254,7 @@
         </div>
         <div class="service-card reveal">
           <h3>check_service_area</h3>
-          <p>Gurgaon localities, South Delhi colonies and the wider NCR construction footprint &mdash; and a plain no for projects outside Delhi NCR.</p>
+          <p>Gurgaon localities, South Delhi colonies and the wider NCR construction footprint - and a plain no for projects outside Delhi NCR.</p>
         </div>
         <div class="service-card reveal">
           <h3>view_project_portfolio</h3>
@@ -268,7 +268,7 @@
     <div class="wrap">
       <div class="section-head">
         <div class="head-left">
-          <span class="section-num">03 &mdash; Rules of engagement</span>
+          <span class="section-num">03 - Rules of engagement</span>
           <span class="eyebrow">Accuracy &middot; freshness &middot; citation</span>
           <h2>How agents should use <em>this data.</em></h2>
         </div>
@@ -279,7 +279,7 @@
           <ul class="tick-list">
             <li>Read-only: the agent cannot book, pay, or commit the studio to anything.</li>
             <li>Cost figures are published 2026-27 guide bands, never quotations. A real price follows a free site inspection and an itemised BOQ.</li>
-            <li>Send broad project facts only &mdash; locality, area, scope. No third-party names, IDs or financial documents.</li>
+            <li>Send broad project facts only - locality, area, scope. No third-party names, IDs or financial documents.</li>
             <li>Outside Delhi NCR, the studio does not execute; say so rather than guessing.</li>
             <li>During November to January, defer GRAP answers to the live tracker at <a href="/is-construction-allowed-in-delhi-today/">/is-construction-allowed-in-delhi-today/</a>.</li>
           </ul>
@@ -316,7 +316,7 @@
     <div class="wrap">
       <div class="section-head">
         <div class="head-left">
-          <span class="section-num">04 &mdash; FAQ</span>
+          <span class="section-num">04 - FAQ</span>
           <span class="eyebrow">Agent access questions</span>
           <h2>Machine access to Evas Designs, <em>answered plainly.</em></h2>
         </div>
@@ -364,9 +364,9 @@
     <div class="footer-grid">
       <div>
         <div class="footer-brand">
-          <img src="/images/evas-designs-logo.png" alt="Evas Designs &mdash; luxury design-build studio logo" width="93" height="64" loading="lazy">
+          <img src="/images/evas-designs-logo.png" alt="Evas Designs - luxury design-build studio logo" width="93" height="64" loading="lazy">
         </div>
-        <p class="footer-brand-desc">A luxury design-build studio with studios in Gurugram and Malviya Nagar, Delhi &mdash; interior design, architecture, construction, renovation and structural transformation, under one roof.</p>
+        <p class="footer-brand-desc">A luxury design-build studio with studios in Gurugram and Malviya Nagar, Delhi - interior design, architecture, construction, renovation and structural transformation, under one roof.</p>
       </div>
       <div class="footer-col">
         <h4>Studio</h4>
@@ -394,7 +394,7 @@
     </div>
     <div class="footer-bottom">
       <span>© <span id="year">2026</span> Evas Designs. All rights reserved.</span>
-      <span>Interior Design · Architecture · Construction &mdash; Gurugram &amp; Delhi NCR</span>
+      <span>Interior Design · Architecture · Construction - Gurugram &amp; Delhi NCR</span>
       <span class="footer-legal"><a href="/terms-and-conditions">Terms &amp; Conditions</a><span class="sep" aria-hidden="true">·</span><a href="/privacy-policy">Privacy Policy</a></span>
     </div>
   </div>

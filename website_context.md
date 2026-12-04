@@ -1,4 +1,4 @@
-# Website Context — Evas Designs
+# Website Context - Evas Designs
 
 Reference doc for AI agents. Read this (not the whole site) when you need
 business facts, design tokens, or the page template. Paired with
@@ -6,16 +6,16 @@ business facts, design tokens, or the page template. Paired with
 
 ## Business Info (NAP)
 
-- **Name:** Evas Designs (alternateName "Evas") — luxury design-build studio:
+- **Name:** Evas Designs (alternateName "Evas") - luxury design-build studio:
   interior design, architecture, construction, renovation, facades.
 - **Phone:** `+91 99991 45949` → `tel:+919999145949` (schema: `+91-99991-45949`)
-- **WhatsApp:** `+91 84475 12475` → `https://wa.me/918447512475` — **different
+- **WhatsApp:** `+91 84475 12475` → `https://wa.me/918447512475` - **different
   number from the phone line.**
 - **Email:** none. Contact is phone / WhatsApp / on-site form only.
-- **Studio 1 (HQ):** W5/3, DLF Phase 3, Gurugram, Haryana 122010 —
+- **Studio 1 (HQ):** W5/3, DLF Phase 3, Gurugram, Haryana 122010 -
   geo `28.4818;77.0947`
 - **Studio 2 (Delhi):** C-71, near HDFC Bank, Shivalik Colony, Malviya Nagar,
-  New Delhi 110017 — geo `28.5305;77.2104`
+  New Delhi 110017 - geo `28.5305;77.2104`
 - **Hours:** Mon–Sat, 10:00–19:00
 - **Areas served (schema):** Gurugram, Delhi, Noida, Faridabad, Ghaziabad.
   Malviya Nagar page adds South Delhi localities (Saket, Hauz Khas,
@@ -25,12 +25,12 @@ business facts, design tokens, or the page template. Paired with
   linkedin.com/company/evasdesigns (footer links use `target="_blank"
   rel="noopener"`)
 - **Consistent stats:** 10+ years · 180+ projects · 5 cities · 100% in-house ·
-  rating 4.9★ / 47 reviews · `priceRange "₹₹₹"`. No founding year — say "over
+  rating 4.9★ / 47 reviews · `priceRange "₹₹₹"`. No founding year - say "over
   a decade".
 - **Taglines:** H1 style "We design it, build it, and hand you back the keys.";
-  footer "Interior Design · Architecture · Construction — Gurugram & Delhi NCR".
+  footer "Interior Design · Architecture · Construction - Gurugram & Delhi NCR".
 
-## Design Tokens (`css/style.css` `:root`, lines ~7–26 — never alter values)
+## Design Tokens (`css/style.css` `:root`, lines ~7–26 - never alter values)
 
 ```css
 --ivory: #F7F2E9;         --champagne: #FCF9F3;
@@ -48,7 +48,7 @@ business facts, design tokens, or the page template. Paired with
   fonts.googleapis.com + fonts.gstatic.com):
   `https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap`
   Fraunces = headings (weight 300–450), Inter = body/UI.
-- **No border-radius** anywhere except `50%` on `.whatsapp-float` — the design
+- **No border-radius** anywhere except `50%` on `.whatsapp-float` - the design
   is sharp-edged.
 - **`<meta name="theme-color" content="#1B1611">`** on every page.
 - **Signature devices:** `✦` bullets/separators; outlined display numbers via
@@ -72,7 +72,7 @@ the current page's link):**
 
 ```html
 <header class="site-header"><div class="wrap">
-  <a href="/" class="brand" aria-label="Evas Designs — home">
+  <a href="/" class="brand" aria-label="Evas Designs - home">
     <img src="/images/evas-designs-logo.png" alt="Evas Designs logo" width="65" height="44">
     <span class="brand-word">Evas <em>Designs</em></span></a>
   <nav class="main-nav" aria-label="Primary">
@@ -83,7 +83,7 @@ the current page's link):**
 </div></header>
 ```
 
-**Footers:** two variants — see "Two footer variants" in `AGENTS.md`. Main
+**Footers:** two variants - see "Two footer variants" in `AGENTS.md`. Main
 variant columns: brand block (logo `width="93" height="64"`), "Studio"
 (About/Services/Portfolio/FAQ), "Contact" (phone line, Gurugram address, link
 to `/interior-designer-malviya-nagar-delhi.html`, "Contact form"), "Follow"
@@ -99,7 +99,7 @@ prefilled message; newer pages use the plain link.
 `<section class="bg-dark cta-band"><span class="bg-word" aria-hidden="true">WORD</span><div class="wrap"><h2 class="reveal">… <em>…</em></h2><a href="/contact.html" class="btn btn-gold reveal">… <span class="arrow">→</span></a></div></section>`
 
 **Scripts:** single `<script src="/js/main.js" defer></script>` immediately
-before `</body>`. Some landing pages cache-bust CSS+JS with `?v=YYYYMMDD` —
+before `</body>`. Some landing pages cache-bust CSS+JS with `?v=YYYYMMDD` -
 match the page's existing convention.
 
 ## CSS/JS Conventions
@@ -128,12 +128,12 @@ match the page's existing convention.
   **Form field names must match its label map:** `name`, `phone`,
   `project-type`, `location`, `plot-size`, `timeline`, `budget`, `message`,
   optional hidden `lead-topic`.
-- Reduced motion is respected in both CSS and JS — preserve that.
+- Reduced motion is respected in both CSS and JS - preserve that.
 
 ## URL / Routing
 
 - `.htaccess`: `RewriteRule ^([^/.]+)/?$ $1.html [L]` (condition: the `.html`
-  file exists) — serves `foo.html` at `/foo` for single-segment paths without
+  file exists) - serves `foo.html` at `/foo` for single-segment paths without
   a redirect. Deliberately makes `/services` resolve to `services.html`, not
   the `services/` directory. Multi-segment paths (e.g.
   `/services/interior-design/`) are untouched directory indexes.

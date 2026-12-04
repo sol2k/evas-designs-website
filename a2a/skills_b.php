@@ -1,5 +1,5 @@
 <?php
-/* Skill answers, part 2 — estimate, service area, portfolio, fallback. */
+/* Skill answers, part 2 - estimate, service area, portfolio, fallback. */
 
 function skillEstimate(array $data, string $text): array {
     $type = strtolower((string)($data['projectType'] ?? ''));
@@ -71,7 +71,7 @@ function skillServiceArea(): array {
         . "**Gurgaon (both interiors and construction):** DLF Phase 1-5, Sushant Lok 1-3, South City 1-2, Golf Course Road, Golf Course Extension Road, Nirvana Country, Sohna Road, MG Road, Palam Vihar, Ardee City, Malibu Towne, Rosewood City, Greenwood City, Suncity, Sectors 14-62 and all major condominiums.\n\n"
         . "**South Delhi (from the Malviya Nagar studio):** Malviya Nagar, Greater Kailash 1-2, Vasant Kunj, Vasant Vihar, Panchsheel Park, Hauz Khas, Saket, Green Park, Defence Colony, Chattarpur, Safdarjung Enclave, South Extension, Sarvodaya Enclave and nearby colonies.\n\n"
         . "**Wider NCR (construction projects):** Noida, Greater Noida, Faridabad, Ghaziabad, East and West Delhi plotted colonies.\n\n"
-        . "Outside Delhi NCR the studio does not take execution work — say so plainly if asked.";
+        . "Outside Delhi NCR the studio does not take execution work - say so plainly if asked.";
     $md .= footer('/store-locator/gurgaon-dlf-phase-3/');
     $d = [
         'skill' => 'check_service_area',
@@ -85,9 +85,9 @@ function skillServiceArea(): array {
 
 function skillPortfolio(): array {
     $md = "## Featured work by Evas Designs\n\n"
-        . "**Nivasa Villas, DLF Phase 3, Gurugram** — complete renovation and interiors of a 5 BHK triplex villa at Moulsari Avenue near CyberHub, now run by its owners as a boutique stay rated 4.89/5. Full case study with photos: https://evasdesigns.in/portfolio/nivasa-villas/\n\n"
+        . "**Nivasa Villas, DLF Phase 3, Gurugram** - complete renovation and interiors of a 5 BHK triplex villa at Moulsari Avenue near CyberHub, now run by its owners as a boutique stay rated 4.89/5. Full case study with photos: https://evasdesigns.in/portfolio/nivasa-villas/\n\n"
         . "Other recent scopes: full strip-outs of 30-year-old South Delhi kothis, heritage home interiors with modernised services, winter-sequenced renovation sites, and demolition-to-handover rebuilds where the math favoured rebuilding.\n\n"
-        . "The full portfolio is at https://evasdesigns.in/portfolio — 180+ completed projects over 10+ years, rated 4.9/5 (47 reviews).";
+        . "The full portfolio is at https://evasdesigns.in/portfolio - 180+ completed projects over 10+ years, rated 4.9/5 (47 reviews).";
     $md .= footer('/portfolio');
     $d = [
         'skill' => 'view_project_portfolio',
@@ -103,15 +103,15 @@ function skillPortfolio(): array {
 }
 
 function skillFallback(string $text): array {
-    $md = "I am the Evas Designs studio agent — I answer questions about **interior design, architecture, house construction and home renovation in Delhi NCR**, including 2026-27 cost bands, timelines, approvals and GRAP winter rules.\n\n"
+    $md = "I am the Evas Designs studio agent - I answer questions about **interior design, architecture, house construction and home renovation in Delhi NCR**, including 2026-27 cost bands, timelines, approvals and GRAP winter rules.\n\n"
         . "Skills you can call (send {\"skillId\": \"...\"} in a data part):\n\n"
-        . "- `get_business_profile` — who we are, contact, studios\n"
-        . "- `plan_interior_design` — interiors scope, budgets, timelines\n"
-        . "- `plan_home_construction` — turnkey plot construction, approvals\n"
-        . "- `plan_home_renovation` — renovation scope, RWA rules, GRAP status\n"
-        . "- `estimate_project_cost` — compute an indicative budget (needs projectType + areaSqft)\n"
-        . "- `check_service_area` — localities served\n"
-        . "- `view_project_portfolio` — completed projects and case studies\n\n"
+        . "- `get_business_profile` - who we are, contact, studios\n"
+        . "- `plan_interior_design` - interiors scope, budgets, timelines\n"
+        . "- `plan_home_construction` - turnkey plot construction, approvals\n"
+        . "- `plan_home_renovation` - renovation scope, RWA rules, GRAP status\n"
+        . "- `estimate_project_cost` - compute an indicative budget (needs projectType + areaSqft)\n"
+        . "- `check_service_area` - localities served\n"
+        . "- `view_project_portfolio` - completed projects and case studies\n\n"
         . "Example: `{\"skillId\": \"estimate_project_cost\", \"projectType\": \"renovation\", \"areaSqft\": 1800, \"tier\": \"complete\"}`";
     $md .= footer('/agent-access/');
     return [$md, ['skill' => 'fallback', 'availableSkills' => ['get_business_profile', 'plan_interior_design', 'plan_home_construction', 'plan_home_renovation', 'estimate_project_cost', 'check_service_area', 'view_project_portfolio']]];

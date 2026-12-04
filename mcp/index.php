@@ -1,6 +1,6 @@
 <?php
 /**
- * Evas Designs MCP server — Model Context Protocol, Streamable HTTP (stateless).
+ * Evas Designs MCP server - Model Context Protocol, Streamable HTTP (stateless).
  * Endpoint: POST https://evasdesigns.in/mcp/  (JSON-RPC 2.0)
  * Wraps the same skill layer as the A2A endpoint (/a2a/).
  * Tools: ask_agent, get_services, estimate_construction_cost,
@@ -111,7 +111,7 @@ function callTool(string $name, array $a): array {
     return [[['type' => 'text', 'text' => "Unknown tool $name"]], null, true];
 }
 
-/** ask_agent — free-text question routed to the studio skill layer. */
+/** ask_agent - free-text question routed to the studio skill layer. */
 function toolAskAgent(array $a): array {
     $message = clean((string)($a['message'] ?? ''), 4000);
     if ($message === '') {
@@ -144,7 +144,7 @@ function toolAskAgent(array $a): array {
     ];
 }
 
-/** get_services — the studio's service catalog with 2026-27 rate anchors. */
+/** get_services - the studio's service catalog with 2026-27 rate anchors. */
 function toolGetServices(): array {
     [, $interiors] = skillInteriors();
     [, $construction] = skillConstruction();
@@ -183,7 +183,7 @@ function toolGetServices(): array {
     return [[['type' => 'text', 'text' => $text]], ['services' => $services, 'studio' => studioFacts(), 'lastReviewed' => '2026-12-02'], false];
 }
 
-/** estimate_construction_cost — indicative budget. Despite the name it covers
+/** estimate_construction_cost - indicative budget. Despite the name it covers
  *  construction, interiors and renovation: pass projectType accordingly. */
 function toolEstimate(array $a): array {
     $data = [];
@@ -195,7 +195,7 @@ function toolEstimate(array $a): array {
     return [[['type' => 'text', 'text' => $md]], $d, $isError];
 }
 
-/** get_service_areas — coverage check; optional locality lookup. */
+/** get_service_areas - coverage check; optional locality lookup. */
 function toolServiceAreas(array $a): array {
     [, $d] = skillServiceArea();
     $haystack = [
@@ -228,11 +228,11 @@ function toolServiceAreas(array $a): array {
         return [[['type' => 'text', 'text' => $text]],
                 ['locality' => $locality, 'served' => $served, 'matches' => $hits, 'coverage' => $d], false];
     }
-    $fullMd = "## Where Evas Designs works\n\n- **Gurgaon:** " . $haystack['gurgaon'][1] . " — " . $haystack['gurgaon'][0] . "\n- **South Delhi:** " . $haystack['southDelhi'][1] . " — " . $haystack['southDelhi'][0] . "\n- **Wider NCR (construction only):** " . $haystack['widerNCR'][1] . "\n- Outside Delhi NCR: execution work not taken.";
+    $fullMd = "## Where Evas Designs works\n\n- **Gurgaon:** " . $haystack['gurgaon'][1] . " - " . $haystack['gurgaon'][0] . "\n- **South Delhi:** " . $haystack['southDelhi'][1] . " - " . $haystack['southDelhi'][0] . "\n- **Wider NCR (construction only):** " . $haystack['widerNCR'][1] . "\n- Outside Delhi NCR: execution work not taken.";
     return [[['type' => 'text', 'text' => $fullMd]], $d, false];
 }
 
-/** request_consultation — the one state-changing tool: stores a lead outside
+/** request_consultation - the one state-changing tool: stores a lead outside
  *  the web root and returns human-handoff links (WhatsApp prefilled, phone). */
 function toolRequestConsultation(array $a): array {
     $name = clean((string)($a['name'] ?? ''), 120);
@@ -501,7 +501,7 @@ function serveHumanPage(): void {
 
   <span class="eyebrow">Model Context Protocol &middot; Streamable HTTP &middot; Stateless</span>
   <h1>The Evas Designs <em>MCP server.</em></h1>
-  <p>This URL is the <strong>Model Context Protocol endpoint</strong> of Evas Designs &mdash; the luxury design-build studio in Gurugram and South Delhi. Point any MCP client (Claude Desktop, Cursor, an agent framework, a custom LLM app) at <code>https://evasdesigns.in/mcp/</code> and its models can talk to the studio agent: ask anything about interior design, architecture, construction and renovation in Delhi NCR, estimate budgets, check coverage, and hand real customers over to the human studio.</p>
+  <p>This URL is the <strong>Model Context Protocol endpoint</strong> of Evas Designs - the luxury design-build studio in Gurugram and South Delhi. Point any MCP client (Claude Desktop, Cursor, an agent framework, a custom LLM app) at <code>https://evasdesigns.in/mcp/</code> and its models can talk to the studio agent: ask anything about interior design, architecture, construction and renovation in Delhi NCR, estimate budgets, check coverage, and hand real customers over to the human studio.</p>
 
   <div class="note">
     <strong>Are you a person?</strong> You probably want the <a href="/agent-access/">agent access documentation</a>, the <a href="/">Evas Designs website</a>, or a human on <a href="tel:+919999145949">+91 99991 45949</a> / <a href="https://wa.me/918447512475" rel="noopener">WhatsApp +91 84475 12475</a> (Mon&ndash;Sat, 10:00&ndash;19:00 IST).

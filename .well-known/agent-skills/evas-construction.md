@@ -1,12 +1,12 @@
 ---
 name: evas-construction
-description: House construction skill for the Evas Designs agent. Turnkey architecture-plus-construction on residential plots in Delhi NCR — 2026-27 cost bands, approvals and sanction drawings, supervision model, timelines and the architect-vs-contractor decision. Use for plot construction, builders, contractors and building cost questions.
+description: House construction skill for the Evas Designs agent. Turnkey architecture-plus-construction on residential plots in Delhi NCR - 2026-27 cost bands, approvals and sanction drawings, supervision model, timelines and the architect-vs-contractor decision. Use for plot construction, builders, contractors and building cost questions.
 license: CC-BY-4.0
 source: https://evasdesigns.in/agent-access/
 last_reviewed: 2026-11-30
 ---
 
-# House construction — Evas Designs
+# House construction - Evas Designs
 
 A2A skillId: `plan_home_construction`
 
@@ -14,7 +14,7 @@ A2A skillId: `plan_home_construction`
 
 - Turnkey construction on owner plots: architecture, structural design,
   sanction drawings, approvals, grey structure, services (electrical,
-  plumbing, HVAC rough-ins), finishes and handover — one team, one contract.
+  plumbing, HVAC rough-ins), finishes and handover - one team, one contract.
 - Builder floors, duplexes, villas and farmhouses; stilt-plus-4
   configurations in Haryana where purchasable FAR applies.
 - Design-build with interiors: the construction contract continues straight
@@ -41,7 +41,7 @@ split arrangements. Details:
 
 Worked example: a 2,500 sq ft home lands at roughly Rs 55 lakh-1.4 crore
 depending on tier and scope. A written, itemised BOQ signed before start is
-the studio's default — the BOQ number at signing is the number at handover,
+the studio's default - the BOQ number at signing is the number at handover,
 minus client-initiated changes.
 
 ## Approvals and supervision
@@ -82,5 +82,5 @@ Ghaziabad.
 
 - Never quote a fixed per-sq-ft price as final; bands plus a site-specific
   BOQ is the studio's model.
-- Construction legality varies by plot and zone — always point approval
+- Construction legality varies by plot and zone - always point approval
   questions to the sanction guide rather than improvising.

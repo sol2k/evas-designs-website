@@ -1,6 +1,6 @@
 <?php
 /**
- * Evas Designs A2A endpoint — JSON-RPC 2.0 over HTTP POST.
+ * Evas Designs A2A endpoint - JSON-RPC 2.0 over HTTP POST.
  * Agent card: /.well-known/agent-card.json
  * Docs: /agent-access/
  * All skills are read-only and return an already-completed task.
@@ -202,14 +202,14 @@ function serveHumanPage(): void {
 
   <span class="eyebrow">Agent2Agent &middot; JSON-RPC 2.0 &middot; Read-only</span>
   <h1>You found the <em>machine door.</em></h1>
-  <p>This URL is the <strong>A2A (Agent2Agent) endpoint</strong> of Evas Designs &mdash; the luxury design-build studio in Gurugram and South Delhi. It is meant for AI agents, not browsers: agents POST JSON-RPC 2.0 <code>message/send</code> requests here and receive completed answers about interior design, architecture, house construction and home renovation in Delhi NCR, including 2026-27 cost bands, timelines, compliances and service areas.</p>
+  <p>This URL is the <strong>A2A (Agent2Agent) endpoint</strong> of Evas Designs - the luxury design-build studio in Gurugram and South Delhi. It is meant for AI agents, not browsers: agents POST JSON-RPC 2.0 <code>message/send</code> requests here and receive completed answers about interior design, architecture, house construction and home renovation in Delhi NCR, including 2026-27 cost bands, timelines, compliances and service areas.</p>
 
   <div class="note">
     <strong>Are you a person?</strong> You probably want the <a href="/agent-access/">agent access documentation</a>, the <a href="/">Evas Designs website</a>, or a human on <a href="tel:+919999145949">+91 99991 45949</a> / <a href="https://wa.me/918447512475" rel="noopener">WhatsApp +91 84475 12475</a> (Mon&ndash;Sat, 10:00&ndash;19:00 IST).
   </div>
 
   <h2>How an agent calls this endpoint</h2>
-  <p>Fetch the agent card, then POST <code>message/send</code> with the skill named in a data part. Every skill completes within the request &mdash; the response is already the finished task.</p>
+  <p>Fetch the agent card, then POST <code>message/send</code> with the skill named in a data part. Every skill completes within the request - the response is already the finished task.</p>
   <pre><code>curl -X POST https://evasdesigns.in/a2a/ \\
   -H "Content-Type: application/json" \\
   -d '{

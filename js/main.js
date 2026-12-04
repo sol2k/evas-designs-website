@@ -1,4 +1,4 @@
-/* EVAS DESIGNS — site interactions */
+/* EVAS DESIGNS - site interactions */
 (function () {
   "use strict";
 
@@ -127,7 +127,7 @@
       });
       window.open("https://wa.me/918447512475?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
       var note = document.getElementById("form-note");
-      if (note) note.textContent = "Opening WhatsApp with your message — press send there and we'll take it from here.";
+      if (note) note.textContent = "Opening WhatsApp with your message - press send there and we'll take it from here.";
     });
   }
 })();

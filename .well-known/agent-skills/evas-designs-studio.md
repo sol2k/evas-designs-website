@@ -18,7 +18,7 @@ no API key, no user accounts.
 
 ## Fastest routes
 
-- A2A JSON-RPC endpoint: `POST https://evasdesigns.in/a2a/` — agent card at
+- A2A JSON-RPC endpoint: `POST https://evasdesigns.in/a2a/` - agent card at
   `/.well-known/agent-card.json`. All skills are read-only and complete
   within the request; there is nothing to poll or cancel.
 - Endpoint manifest: `GET https://evasdesigns.in/api/v1/manifest.json`
@@ -43,7 +43,7 @@ stated. South Delhi interior pricing typically runs 10-20% above Gurgaon.
 2. **Estimates, not quotes.** Any cost this agent returns is a published
    guide band. A real number requires a free site inspection and an itemised
    BOQ. Never present a band as a committed price.
-3. **No personal data.** Callers should send broad project facts only —
+3. **No personal data.** Callers should send broad project facts only -
    locality, area, room count, scope. Never send names of third parties,
    ID numbers or financial documents.
 4. **Stay in scope.** The studio works in Delhi NCR, India. For projects

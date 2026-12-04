@@ -1,12 +1,12 @@
 ---
 name: evas-renovation
-description: Home renovation skill for the Evas Designs agent. Complete and partial renovation in Gurgaon and South Delhi — 2026-27 cost bands, RWA and society NOC process, timelines, and winter GRAP construction restrictions with dated 2026-27 status. Use for renovation, remodelling, old-house upgrades and construction-ban questions.
+description: Home renovation skill for the Evas Designs agent. Complete and partial renovation in Gurgaon and South Delhi - 2026-27 cost bands, RWA and society NOC process, timelines, and winter GRAP construction restrictions with dated 2026-27 status. Use for renovation, remodelling, old-house upgrades and construction-ban questions.
 license: CC-BY-4.0
 source: https://evasdesigns.in/agent-access/
 last_reviewed: 2026-11-30
 ---
 
-# Home renovation — Evas Designs
+# Home renovation - Evas Designs
 
 A2A skillId: `plan_home_renovation`
 
@@ -16,8 +16,8 @@ A2A skillId: `plan_home_renovation`
   and strengthening, full electrical rewiring and plumbing replacement,
   waterproofing of bathrooms and terraces, new flooring, kitchen and
   bathrooms, false ceilings, woodwork, painting and interior fit-out.
-- Partial renovation: selected rooms rebuilt — usually kitchen plus
-  bathrooms — with services renewed only where walls open.
+- Partial renovation: selected rooms rebuilt - usually kitchen plus
+  bathrooms - with services renewed only where walls open.
 - Cosmetic refresh: painting, ceiling touch-ups, lighting and hardware.
 - Structural renovation: wall moves, strengthening, facade work, terrace or
   staircase changes with revised sanction drawings.
@@ -40,7 +40,7 @@ AC hardware, automation hardware and GST.
 ## Compliances
 
 - Apartments: RWA or society NOC before work starts, fixed working hours,
-  lift protection and debris-disposal rules — the studio files these itself.
+  lift protection and debris-disposal rules - the studio files these itself.
 - Plotted houses: internal work needs no approval; structural changes
   (load-bearing walls, added floors, extended coverage, facade setbacks)
   need revised sanctioned plans from HSVP/MCG (Gurgaon) or MCD (Delhi).
@@ -89,4 +89,4 @@ Safdarjung Enclave).
 
 - The GRAP status above is historical for winter 2026-27; during
   November-January always defer to the live tracker page.
-- A renovation quote without a site inspection is a guess — say so.
+- A renovation quote without a site inspection is a guess - say so.

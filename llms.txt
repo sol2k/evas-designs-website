@@ -1,6 +1,6 @@
 # Evas Designs
 
-> Evas Designs is a luxury design-build studio in Gurugram and South Delhi, India. One in-house team delivers architecture, interior design, house construction and home renovation under a single contract across Delhi NCR — 10+ years, 180+ projects, rated 4.9/5. Studios at W5/3, DLF Phase 3, Gurugram 122010 and C-71, Shivalik Colony, Malviya Nagar, New Delhi 110017. Phone +91 99991 45949, WhatsApp +91 84475 12475, Mon-Sat 10:00-19:00 IST.
+> Evas Designs is a luxury design-build studio in Gurugram and South Delhi, India. One in-house team delivers architecture, interior design, house construction and home renovation under a single contract across Delhi NCR - 10+ years, 180+ projects, rated 4.9/5. Studios at W5/3, DLF Phase 3, Gurugram 122010 and C-71, Shivalik Colony, Malviya Nagar, New Delhi 110017. Phone +91 99991 45949, WhatsApp +91 84475 12475, Mon-Sat 10:00-19:00 IST.
 
 Agent access: A2A JSON-RPC endpoint at https://evasdesigns.in/a2a/ with the agent card at https://evasdesigns.in/.well-known/agent-card.json (read-only skills for business profile, interior design, construction, renovation, cost estimation, service areas and portfolio). Full machine-readable manifest: https://evasdesigns.in/api/v1/manifest.json. Skill documentation: https://evasdesigns.in/.well-known/agent-skills/evas-designs-studio.md MCP endpoint: https://evasdesigns.in/mcp/ (Streamable HTTP, five tools: ask_agent, get_services, estimate_construction_cost, get_service_areas, request_consultation). Human-readable agent docs: https://evasdesigns.in/agent-access/.
 

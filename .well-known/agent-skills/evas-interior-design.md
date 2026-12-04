@@ -6,7 +6,7 @@ source: https://evasdesigns.in/agent-access/
 last_reviewed: 2026-11-30
 ---
 
-# Interior design — Evas Designs
+# Interior design - Evas Designs
 
 A2A skillId: `plan_interior_design`
 
@@ -20,7 +20,7 @@ A2A skillId: `plan_interior_design`
   offices, pooja rooms, bars and home theatres.
 - Commercial interiors: offices, retail showrooms, restaurants and cafes.
 - Design-only engagements (drawings + 3D + BOQ) where the client executes
-  elsewhere — quoted as a design fee, not a per-sq-ft build rate.
+  elsewhere - quoted as a design fee, not a per-sq-ft build rate.
 
 ## Budgets (2026-27, per sq ft of carpet area, plus GST)
 
@@ -71,4 +71,4 @@ the two studios.
 - Bands are indicative; a measured site visit and a signed BOQ set the real
   price. Say this whenever you quote a number.
 - If a user supplies a carpet area and tier, the `estimate_project_cost`
-  skill computes the range — prefer it over mental arithmetic.
+  skill computes the range - prefer it over mental arithmetic.

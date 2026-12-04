@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     ?>
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Duami key setup | Evas Designs</title>
 <style>body{font-family:system-ui,sans-serif;background:#1B1611;color:#F5EFE6;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}form{background:#241E17;padding:2rem 2.25rem;border-radius:14px;max-width:420px;width:100%}h1{font-size:1.25rem;margin:0 0 .5rem}p{color:#B8AB97;font-size:.9rem;line-height:1.5}input{width:100%;box-sizing:border-box;padding:.7rem;border-radius:8px;border:1px solid #4a4036;background:#171310;color:#F5EFE6;margin:.75rem 0;font-family:monospace}button{width:100%;padding:.8rem;border:0;border-radius:8px;background:#C9A24B;color:#1B1611;font-weight:600;font-size:1rem;cursor:pointer}button:hover{background:#d8b35e}</style></head><body><form method="post">
-<h1>Duami heartbeat key — one-time setup</h1>
+<h1>Duami heartbeat key - one-time setup</h1>
 <p>Paste the Duami API key (starts with <code>mx_</code>) below and press Save. It is written to a file <em>outside</em> the public web root; this page deletes itself immediately after.</p>
 <input name="token" type="hidden" value="<?php echo htmlspecialchars($token, ENT_QUOTES); ?>">
 <input name="key" autocomplete="off" spellcheck="false" required>
@@ -42,4 +42,4 @@ $target = $dir . '/evas_duami_key.txt';
 if (file_put_contents($target, $key . "\n", LOCK_EX) === false) fail('could not write key file', 500);
 chmod($target, 0600);
 @unlink(__FILE__);
-echo 'OK — key saved to ' . htmlspecialchars($target, ENT_QUOTES) . ' and this setup page has deleted itself.';
+echo 'OK - key saved to ' . htmlspecialchars($target, ENT_QUOTES) . ' and this setup page has deleted itself.';

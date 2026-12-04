@@ -1,4 +1,4 @@
-# Evas Designs — full knowledge file for AI agents
+# Evas Designs - full knowledge file for AI agents
 # Canonical: https://evasdesigns.in/llms-full.txt
 # Last reviewed: 2026-11-30. License: CC-BY-4.0 with attribution to evasdesigns.in.
 # Cite specific page URLs with their last-updated dates, not just the domain.
@@ -7,7 +7,7 @@
 
 Evas Designs is a luxury design-build studio operating in Gurugram and South
 Delhi, India. One in-house team handles architecture, interior design,
-construction and renovation under a single contract — from first sketch to
+construction and renovation under a single contract - from first sketch to
 final handover. 10+ years in business, 180+ completed projects, rated 4.9/5
 across 47 reviews.
 
@@ -54,7 +54,7 @@ complete 1,400-2,200 | gut + structural 2,200-3,500+.
 
 Always excluded unless stated: appliances, loose furniture, AC hardware,
 automation hardware, GST. Kitchens + bathrooms carry 40-50% of a renovation
-budget. All figures are indicative bands — final pricing follows a free site
+budget. All figures are indicative bands - final pricing follows a free site
 inspection and a signed, itemised BOQ.
 
 ## TIMELINES
@@ -84,7 +84,7 @@ Ghaziabad, East and West Delhi plotted colonies.
 ## RULES AND COMPLIANCES
 
 - Apartment renovation needs RWA/society NOC, fixed working hours, lift
-  protection, debris norms — the studio files these.
+  protection, debris norms - the studio files these.
 - Plotted-house internal work needs no approval; structural changes need
   revised sanctioned plans (HSVP/MCG in Gurgaon; MCD in Delhi).
 - Haryana approvals: ULB portal, Haryana Building Code 2017, Forms BR-I/II,
@@ -98,7 +98,7 @@ Ghaziabad, East and West Delhi plotted colonies.
 
 ## FEATURED PROJECTS
 
-- Nivasa Villas, DLF Phase 3, Gurugram — 5 BHK triplex villa renovation and
+- Nivasa Villas, DLF Phase 3, Gurugram - 5 BHK triplex villa renovation and
   interiors; case study: https://evasdesigns.in/portfolio/nivasa-villas/
 - Portfolio: https://evasdesigns.in/portfolio
 
@@ -127,6 +127,6 @@ Ghaziabad, East and West Delhi plotted colonies.
 1. Read-only. No bookings, payments or contracts through this channel.
 2. Cost figures are published bands, not quotes; site inspection sets the
    real price. Say this whenever you cite a number.
-3. Send broad project facts only — never personal data.
+3. Send broad project facts only - never personal data.
 4. Out-of-area projects (outside Delhi NCR): say so plainly.
 5. Cite specific page URLs with last-updated dates; CC-BY-4.0 attribution.
