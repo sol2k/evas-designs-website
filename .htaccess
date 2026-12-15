@@ -8,10 +8,10 @@ ErrorDocument 404 /404.html
 # Site-wide Link headers pointing agents at the machine-readable surfaces.
 <IfModule mod_headers.c>
 <FilesMatch "\.(html|php|md)$">
-  Header set Link "<https://evasdesigns.in/.well-known/api-catalog>; rel=\"api-catalog\""
-  Header append Link "</agent-access/>; rel=\"service-doc\""
-  Header append Link "<https://evasdesigns.in/.well-known/agent-card.json>; rel=\"service-meta\"; type=\"application/json\""
-  Header append Link "<https://evasdesigns.in/.well-known/mcp.json>; rel=\"service-meta\"; type=\"application/json\""
+  Header set Link "<https://evasdesigns.in/.well-known/api-catalog>; rel=api-catalog"
+  Header append Link "</agent-access/>; rel=service-doc"
+  Header append Link "<https://evasdesigns.in/.well-known/agent-card.json>; rel=service-meta"
+  Header append Link "<https://evasdesigns.in/.well-known/mcp.json>; rel=service-meta"
 </FilesMatch>
 </IfModule>
 
