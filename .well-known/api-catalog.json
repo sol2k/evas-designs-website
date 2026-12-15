@@ -1,0 +1,24 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://evasdesigns.in/.well-known/api-catalog",
+      "item": [
+        { "href": "https://evasdesigns.in/a2a/" },
+        { "href": "https://evasdesigns.in/mcp/" },
+        { "href": "https://evasdesigns.in/.well-known/search" }
+      ],
+      "service-desc": [
+        { "href": "https://evasdesigns.in/.well-known/agent-card.json", "type": "application/json" },
+        { "href": "https://evasdesigns.in/.well-known/mcp.json", "type": "application/json" }
+      ],
+      "service-doc": [
+        { "href": "https://evasdesigns.in/agent-access/" },
+        { "href": "https://evasdesigns.in/mcp/" }
+      ],
+      "service-meta": [
+        { "href": "https://evasdesigns.in/llms.txt", "type": "text/plain" },
+        { "href": "https://evasdesigns.in/api/v1/manifest.json", "type": "application/json" }
+      ]
+    }
+  ]
+}

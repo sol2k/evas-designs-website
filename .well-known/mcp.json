@@ -1,0 +1,10 @@
+{
+  "name": "evas-designs-mcp",
+  "title": "Evas Designs Studio MCP Server",
+  "description": "Model Context Protocol (Streamable HTTP) interface to the Evas Designs studio agent: ask_agent, get_services, estimate_construction_cost, get_service_areas, request_consultation.",
+  "url": "https://evasdesigns.in/mcp/",
+  "protocol": "mcp-streamable-http",
+  "protocolVersion": "2025-06-18",
+  "tools": ["ask_agent", "get_services", "estimate_construction_cost", "get_service_areas", "request_consultation"],
+  "documentation": "https://evasdesigns.in/mcp/"
+}

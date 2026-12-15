@@ -2,6 +2,48 @@ RewriteEngine On
 
 ErrorDocument 404 /404.html
 
+# ---------- Agent discovery (RFC 8288 Link headers, RFC 9727 api-catalog,
+# Markdown for Agents, Search for Agents) ----------
+
+# Site-wide Link headers pointing agents at the machine-readable surfaces.
+<IfModule mod_headers.c>
+<FilesMatch "\.(html|php|md)$">
+  Header set Link "<https://evasdesigns.in/.well-known/api-catalog>; rel=\"api-catalog\""
+  Header append Link "</agent-access/>; rel=\"service-doc\""
+  Header append Link "<https://evasdesigns.in/.well-known/agent-card.json>; rel=\"service-meta\"; type=\"application/json\""
+  Header append Link "<https://evasdesigns.in/.well-known/mcp.json>; rel=\"service-meta\"; type=\"application/json\""
+</FilesMatch>
+</IfModule>
+
+# RFC 9727 api-catalog (dynamic: exact linkset+json content type + profile).
+RewriteRule ^\.well-known/api-catalog$ /api-catalog.php [L]
+
+# Search for Agents: /.well-known/search?q={query} returns text/markdown.
+RewriteRule ^\.well-known/search$ /agent-search.php [L]
+
+# Markdown for Agents: when the client explicitly asks for text/markdown
+# and a markdown twin of the page exists, serve the twin instead of HTML.
+AddType text/markdown .md
+<IfModule mod_rewrite.c>
+RewriteCond %{HTTP:Accept} text/markdown
+RewriteCond %{DOCUMENT_ROOT}/index.md -f
+RewriteRule ^/?$ index.md [L]
+
+RewriteCond %{HTTP:Accept} text/markdown
+RewriteCond %{DOCUMENT_ROOT}/$1/index.md -f
+RewriteRule ^([a-z0-9][a-z0-9/-]*?)/?$ $1/index.md [L]
+
+RewriteCond %{HTTP:Accept} text/markdown
+RewriteCond %{DOCUMENT_ROOT}/$1.md -f
+RewriteRule ^([a-z0-9][a-z0-9/-]+)\.html$ $1.md [L]
+</IfModule>
+# Markdown twins are alternates, never indexable entries of their own.
+<IfModule mod_headers.c>
+<FilesMatch "\.md$">
+  Header set X-Robots-Tag "noindex, follow"
+</FilesMatch>
+</IfModule>
+
 # Old Diwali home page was replaced by an office-specific page.
 RewriteRule ^diwali-decoration-ideas-home-office-gurgaon/?$ /diwali-office-decoration-ideas-gurgaon [R=301,L]
 
