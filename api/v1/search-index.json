@@ -1194,6 +1194,18 @@
    "title": "AI Agent & API Access: A2A Endpoint, Agent Skills & Machine-Readable Data",
    "description": "Machine-readable access to Evas Designs: an A2A (Agent2Agent) JSON-RPC endpoint, agent card and agent-skills documents under /.well-known/, llms.txt, and a data manifest covering interior design, construction and renovation in Delhi NCR with 2026-27 cost bands.",
    "h1": "Machine-readable access to Evas Designs."
+  },
+  {
+   "url": "https://evasdesigns.in/builder-floor-construction-south-delhi/",
+   "title": "Builder Floor Construction in South Delhi (2027): Cost, Approval & One Team | Evas Designs",
+   "description": "Builder floor construction in South Delhi, 2027: Rs 1,800 to 2,600 per sq ft standard, Rs 2,600 to 3,600 premium, Rs 3,600 to 5,000+ luxury. Stilt plus 3-4 floors in Malviya Nagar, Saket, GK, Vasant Kunj: approvals, economics, timelines.",
+   "h1": "Builder floor construction in South Delhi, from plot assessment to keys, by one team."
+  },
+  {
+   "url": "https://evasdesigns.in/kothi-renovation-south-delhi/",
+   "title": "Kothi Renovation in South Delhi (2027): Cost, Structural Repairs & One Team | Evas Designs",
+   "description": "Kothi renovation in South Delhi, 2027: Rs 450 to 900 per sq ft cosmetic, Rs 1,400 to 2,200 complete, Rs 2,200 to 3,500+ with structural work. Structural audits, heritage detailing and turnkey execution for old kothis in GK, Saket, Malviya Nagar and beyond.",
+   "h1": "Kothi renovation in South Delhi, old bones, new life, one accountable team."
   }
  ]
 }
