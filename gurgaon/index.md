@@ -10,29 +10,13 @@ Luxury design-build studio - in-house from first sketch to final handover
 
 </div>
 
-<div role="main">
-
-<div class="section page-hero">
-
 [Home](/) / Gurgaon
 
 # Architecture firm and interior designer across *Gurgaon's finest localities.*
 
 From Golf Course Road to the Extension corridor, DLF's phases to the plotted townships of South City and Nirvana Country: Evas Designs designs, builds and finishes homes across 31 Gurgaon localities, with one in-house team and a free site visit to start. Pick your locality below.
 
-<a href="https://wa.me/918447512475?text=Hi%20Evas%20Designs%2C%20I%27d%20like%20to%20discuss%20a%20project%20in%20Gurgaon." class="btn btn-gold" target="_blank" rel="noopener">Book a free site visit →</a> <a href="#localities" class="btn btn-ghost">Browse localities</a>
-
-</div>
-
-<div class="section section-tight bg-champagne">
-
-33 Gurgaon localities served 180+ Projects completed across Delhi NCR 10+ Years designing and building in Gurgaon 4.9 Star rating from 47 client reviews
-
-</div>
-
-<div id="localities" class="section">
-
-01 · Localities Where we work
+<a href="https://wa.me/918447512475?text=Hi%20Evas%20Designs%2C%20I%27d%20like%20to%20discuss%20a%20project%20in%20Gurgaon." class="btn btn-gold" target="_blank" rel="noopener">Book a free site visit →</a> <a href="#localities" class="btn btn-ghost">Browse localities</a> 33 Gurgaon localities served 180+ Projects completed across Delhi NCR 10+ Years designing and building in Gurgaon 4.9 Star rating from 47 client reviews 01 · Localities Where we work
 
 ## Every Gurgaon locality we serve, *page by page.*
 
@@ -332,21 +316,62 @@ Read the guide → <a href="/renovate-vs-rebuild-old-house-delhi/" class="relate
 
 Audit-first framework with 2026 costs for both paths.
 
-Read the guide →
+Read the guide → 02 · Costs 2026 rate card
 
-</div>
+## What design and construction cost in *Gurgaon, in one table.*
 
-<div class="section bg-dark cta-band">
+These are the current market bands behind every quote we issue, so you can sanity-check any proposal you receive, ours included. Rates exclude GST; interiors are per sq ft of carpet area, construction per sq ft of built-up area.
+
+| Service                     | Standard                                  | Premium                                                 | Luxury                                             | Notes                                                              |
+|-----------------------------|-------------------------------------------|---------------------------------------------------------|----------------------------------------------------|--------------------------------------------------------------------|
+| Interior design & execution | Rs 950 to 1,400 per sq ft carpet          | Rs 1,600 to 2,200                                       | Rs 2,400 to 3,500+                                 | Modular kitchen, wardrobes and false ceilings quoted as line items |
+| House construction          | Rs 1,500 to 2,800 per sq ft built-up      | Rs 2,800 to 3,800                                       | Rs 3,800 to 5,500+                                 | 2,500 sq ft home totals Rs 55 lakh to Rs 1.4 crore                 |
+| Home renovation             | Rs 450 to 900 per sq ft carpet (cosmetic) | Rs 900 to 1,500 (partial), Rs 1,400 to 2,200 (complete) | Rs 2,200 to 3,500+ (gut + structural)              | Older DLF and South City homes need a structural audit first       |
+| Architecture fees           | 6 to 12 percent of construction cost      | Rs 75 to 180 per sq ft (design-only)                    | Rs 1.5 to 6 lakh fixed, or bundled in design-build | Compare deliverables lists, not headline fees                      |
+
+For room-level and BHK-level numbers, see our cost guides: [interior design cost](/interior-design-cost-delhi-gurgaon/), [renovation cost](/house-renovation-cost-delhi-ncr-gurgaon/), [construction cost calculator](/free-construction-cost-calculator-delhi-gurgaon/) and the [3BHK interior cost](/3bhk-interior-design-cost-gurgaon/) breakdown.
+
+03 · Questions Before you shortlist
+
+## Gurgaon home-design questions, *answered with numbers.*
+
+How much does an architecture firm charge in Gurgaon?+
+
+Four fee models dominate Gurgaon in 2026: 6 to 12 percent of construction cost for full-service architecture, Rs 75 to 180 per sq ft for design-only work, Rs 1.5 to 6 lakh as a fixed lump sum for standard floors and duplexes, and design-build, where the fee folds into the per-sq-ft construction rate. On a Rs 2 crore villa build that spread means architecture alone could cost Rs 12 lakh or Rs 30 lakh for genuinely different service levels, so compare deliverables, not just the headline fee.
+
+How much does it cost to build a house in Gurgaon in 2026?+
+
+Standard construction runs Rs 1,500 to 2,800 per sq ft of built-up area, premium Rs 2,800 to 3,800, and luxury Rs 3,800 to 5,500 or more. A 2,500 sq ft home therefore budgets between Rs 55 lakh and Rs 1.4 crore depending on specification. Builder floors and villas on plotted land in DLF phases, Sushant Lok and South City typically land in the premium band once structure, finishes and landscaping are added.
+
+What do interior designers charge per sq ft in Gurgaon?+
+
+In 2026, standard interiors run Rs 950 to 1,400 per sq ft of carpet area, premium Rs 1,600 to 2,200, and luxury Rs 2,400 to 3,500 or more. A 3BHK of about 1,800 sq ft carpet thus budgets from roughly Rs 17 lakh at standard specification to Rs 40 lakh or more at luxury. Modular kitchens, wardrobes and false ceilings are usually priced as separate line items inside the same quote.
+
+How much does a home renovation cost in Gurgaon?+
+
+Cosmetic refreshes run Rs 450 to 900 per sq ft of carpet area, partial renovations Rs 900 to 1,500, complete turnkey renovations Rs 1,400 to 2,200, and gut renovations with structural changes Rs 2,200 to 3,500 or more. A full 2,500 sq ft villa renovation typically lands between Rs 35 lakh and Rs 55 lakh, and older DLF and South City homes often need a structural audit before finishes are priced.
+
+Which localities in Gurgaon does Evas Designs serve?+
+
+Thirty-three localities, each with its own guide on this site: Golf Course Road, Golf Course Extension Road, DLF Phases 1 to 5, Sushant Lok 1 to 3, South City 1 and 2, Nirvana Country, Sohna Road, MG Road, Palam Vihar, Sectors 42, 43, 45, 46, 50, 51, 54, 55, 56, 57, 58 and 62, Ardee City, Malibu Towne, Rosewood City, Greenwood City and Suncity. Because our Gurugram studio sits in DLF Phase 3, most of these are within a twenty-minute drive.
+
+Do you take up projects outside Gurgaon?+
+
+Yes. Interiors, renovation and architecture run across South Delhi from our Malviya Nagar studio, including Saket, Hauz Khas, Greater Kailash, Defence Colony, Vasant Vihar, Panchsheel Park and Chattarpur. New construction is taken up across the wider Delhi NCR on a case-by-case basis, while plotted-home construction remains our Gurgaon core.
+
+How long does a design-and-build project take in Gurgaon?+
+
+Budget 8 to 14 weeks for brief-to-sanction-ready drawings, 30 to 60 days for sanction through the MCG or HSVP portal, and 12 to 18 months on site for a typical builder floor or villa. Renovations run faster: a complete home renovation usually takes 4 to 8 months depending on structural scope. Anyone promising a full house in nine months is quoting a schedule they cannot hold.
+
+How do I choose between an architect, a contractor and a design-build firm in Gurgaon?+
+
+Pick an architect when the design itself is the product you are buying. Pick a contractor when you already hold complete drawings and only need execution. Pick a design-build firm when one accountable team from sketch to keys is what you want, which suits most plotted homes and floors in Gurgaon. The wrong structure costs more than any fee difference: fragmented responsibility is the most common reason projects stall or drift over budget.
 
 Gurgaon
 
 ## Your plot, your locality. *One team from sketch to keys.*
 
 <a href="https://wa.me/918447512475?text=Hi%20Evas%20Designs%2C%20I%27d%20like%20to%20discuss%20a%20project%20in%20Gurgaon." class="btn btn-gold reveal" target="_blank" rel="noopener">Get in touch →</a>
-
-</div>
-
-</div>
 
 <img src="/images/evas-designs-logo.png" loading="lazy" width="93" height="64" alt="Evas Designs, luxury design-build studio logo" />
 
@@ -366,4 +391,4 @@ Malviya Nagar, New Delhi 110017](/interior-designer-malviya-nagar-delhi) [Contac
 
 [Golf Course Road](/gurgaon/architecture-firm-in-golf-course-road/) [Golf Course Extension Road](/gurgaon/architecture-firm-in-golf-course-extension-road/) [DLF Phase 1](/gurgaon/architecture-firm-in-dlf-phase-1/) [Sushant Lok 1](/gurgaon/architecture-firm-in-sushant-lok-1/) [South City 1](/gurgaon/architecture-firm-in-south-city-1/) [All Gurgaon localities](/gurgaon/) © 2026 Evas Designs. All rights reserved. Interior Design · Architecture · Construction · Gurugram & Delhi NCR [Terms & Conditions](/terms-and-conditions)·[Privacy Policy](/privacy-policy)
 
-<a href="https://wa.me/918447512475" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with Evas Designs on WhatsApp"><img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMzIgMzIiIGZpbGw9IiNmZmYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0xNi4wMDEgMi42NjdjLTcuMzYzIDAtMTMuMzM0IDUuOTctMTMuMzM0IDEzLjMzMyAwIDIuMzUzLjYxNSA0LjY0NiAxLjc4MiA2LjY2N0wyLjY2NyAyOS4zMzNsNi44MjctMS43OWExMy4yOCAxMy4yOCAwIDAgMCA2LjUwNyAxLjY1N2guMDA2YzcuMzYyIDAgMTMuMzMzLTUuOTcgMTMuMzMzLTEzLjMzMyAwLTMuNTYtMS4zODctNi45MDctMy45MDYtOS40MjdhMTMuMjQgMTMuMjQgMCAwIDAtOS40MzMtMy43NzN6bTAgMjQuNGExMS4wNiAxMS4wNiAwIDAgMS01LjYzNi0xLjU0MmwtLjQwNC0uMjQtNC4wNTIgMS4wNjMgMS4wODItMy45NTEtLjI2NC0uNDA2YTExLjA0IDExLjA0IDAgMCAxLTEuNjkzLTUuODkxYzAtNi4xMTMgNC45NzMtMTEuMDg2IDExLjA4OS0xMS4wODYgMi45NjIgMCA1Ljc0NyAxLjE1NSA3Ljg0IDMuMjVhMTEuMDEgMTEuMDEgMCAwIDEgMy4yNDYgNy44NGMwIDYuMTE0LTQuOTczIDExLjA4Ny0xMS4wODggMTEuMDg3em02LjA4LTguM2MtLjMzNC0uMTY3LTEuOTc4LS45NzYtMi4yODQtMS4wODctLjMwNi0uMTExLS41My0uMTY3LS43NTIuMTY3LS4yMjMuMzM0LS44NjUgMS4wODctMS4wNiAxLjMxLS4xOTUuMjIzLS4zOS4yNS0uNzI0LjA4NC0uMzM0LS4xNjctMS40MS0uNTItMi42ODYtMS42NTctLjk5My0uODg1LTEuNjYzLTEuOTc3LTEuODU4LTIuMzExLS4xOTUtLjMzNC0uMDItLjUxNC4xNDctLjY4LjE1LS4xNS4zMzQtLjM5LjUtLjU4NS4xNjctLjE5NS4yMjMtLjMzNC4zMzQtLjU1Ny4xMTEtLjIyMy4wNTYtLjQxOC0uMDI4LS41ODUtLjA4My0uMTY3LS43NTItMS44MTItMS4wMy0yLjQ4MS0uMjcxLS42NTItLjU0Ni0uNTY0LS43NTItLjU3NC0uMTk1LS4wMS0uNDE4LS4wMTItLjY0MS0uMDEyLS4yMjMgMC0uNTg1LjA4NC0uODkxLjQxOC0uMzA2LjMzNC0xLjE2NyAxLjE0LTEuMTY3IDIuNzggMCAxLjY0IDEuMTk0IDMuMjI2IDEuMzYxIDMuNDUuMTY3LjIyMyAyLjM1MiAzLjU5IDUuNjk2IDUuMDM2Ljc5Ni4zNDQgMS40MTcuNTQ5IDEuOTAxLjcwMi43OTkuMjU0IDEuNTI2LjIxOCAyLjEwMS4xMzIuNjQxLS4wOTYgMS45NzgtLjgwOSAyLjI1Ny0xLjU5LjI3OC0uNzgyLjI3OC0xLjQ1MS4xOTUtMS41OTEtLjA4NC0uMTQtLjMwNi0uMjIzLS42NDEtLjM5eiI+PC9wYXRoPjwvc3ZnPg==" /></a>
+<a href="https://wa.me/918447512475" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat with Evas Designs on WhatsApp"></a>
