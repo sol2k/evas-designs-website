@@ -36,6 +36,23 @@
 .testimonial-grid .testimonial{background:#FCF9F3;border:1px solid #E7DECB;padding:38px 34px 30px;box-shadow:0 12px 30px rgba(27,22,17,0.06);}
 .testimonial-grid .testimonial::before{top:22px;left:26px;color:rgba(176,141,87,0.35);}
 .testimonial-grid .testimonial figcaption span{color:rgba(27,22,17,0.55);}
+
+.author-byline{display:flex;align-items:center;gap:12px;margin-top:20px}
+.author-byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #B08D57;flex-shrink:0}
+.author-byline .ab-name{display:block;font-weight:600;font-size:14px;color:#1B1611}
+.author-byline .ab-role{display:block;font-size:12.5px;color:rgba(27,22,17,0.55)}
+.key-takeaways{background:#fff;border:1px solid #E7DECB;border-left:4px solid #B08D57;padding:26px 30px;box-shadow:0 12px 30px rgba(27,22,17,0.06);margin-top:26px}
+.key-takeaways h2{font-size:20px;margin:0 0 14px}
+.key-takeaways ul{margin:0;padding:0;list-style:none}
+.key-takeaways li{position:relative;padding-left:26px;margin-bottom:9px;font-size:15px;line-height:1.55}
+.key-takeaways li:last-child{margin-bottom:0}
+.key-takeaways li::before{content:"\2713";position:absolute;left:0;top:0;color:#B08D57;font-weight:700}
+.author-card{display:flex;gap:30px;align-items:flex-start;background:#fff;border:1px solid #E7DECB;padding:36px 34px;box-shadow:0 12px 30px rgba(27,22,17,0.06)}
+.author-card img{width:140px;height:140px;border-radius:8px;object-fit:cover;flex-shrink:0}
+.author-card h2{font-size:26px;margin:6px 0 4px}
+.author-card .author-role{color:#B08D57;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
+.author-card p{margin:0;font-size:15px;line-height:1.65;color:rgba(27,22,17,0.8)}
+@media(max-width:640px){.author-card{flex-direction:column}.author-card img{width:110px;height:110px}}
 </style>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -54,7 +71,22 @@
       },
       "inLanguage": "en-IN",
       "datePublished": "2026-12-04",
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-04",
+      "author": {
+        "@type": "Person",
+        "name": "Sanchit Kumar",
+        "jobTitle": "Architect & Interior Designer",
+        "image": "https://evasdesigns.in/images/authors/sanchit-kumar.jpg",
+        "worksFor": {
+          "@id": "https://evasdesigns.in/#business"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gurgaon",
+          "addressRegion": "Haryana",
+          "addressCountry": "IN"
+        }
+      }
     },
     {
       "@type": "Service",
@@ -214,6 +246,7 @@
         <span class="eyebrow">Gurgaon · Villa and estate architecture</span>
         <h1 class="reveal">Villa architects in Gurgaon: <em>structure first, facade famous.</em></h1>
         <p class="hero-copy reveal">A villa fails in the structure before it ever fails in the photos: basements that flood, staircases that eat living rooms, facades the township rejects. Our villa architects design from the structural grid outward: footings, spans and waterproofing resolved on paper, then the facade your street remembers, then the township submission that clears the first time.</p>
+        <div class="author-byline reveal"><img src="/images/authors/sanchit-kumar.jpg" alt="Sanchit Kumar, Architect & Interior Designer, Evas Designs at Evas Designs Gurgaon" width="48" height="48"><div><span class="ab-name">Written by Sanchit Kumar</span><span class="ab-role">Architect & Interior Designer · Evas Designs, Gurgaon</span></div></div>
         <div class="hero-actions reveal">
           <a href="#consultation" class="btn btn-gold">Book a free site visit <span class="arrow">→</span></a>
           <a href="/free-construction-cost-calculator-delhi-gurgaon/" class="btn btn-ghost">Free cost calculator</a>
@@ -226,6 +259,20 @@
           <span class="label">Designed across Gurgaon townships</span>
         </div>
       </figure>
+    </div>
+  </section>
+
+  <section class="section-tight" aria-label="Key takeaways">
+    <div class="wrap">
+      <div class="key-takeaways reveal">
+        <h2>Key takeaways</h2>
+        <ul>
+        <li>Villa architects in Gurgaon charge ₹120–300 per sq ft, reflecting structural complexity and township liaison.</li>
+        <li>Township design guidelines govern setbacks, height and façade materials before a single wall is drawn.</li>
+        <li>Stilt-plus-four configurations need a structural engineer's stamped drawings before township approval.</li>
+        <li>Architecture and interiors designed together typically save 8–12% against engaging the two separately.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -683,6 +730,20 @@
       <div class="faq-item reveal">
         <button class="faq-q" aria-expanded="false">What plots do you refuse? <span class="plus">+</span></button>
         <div class="faq-a"><p>We will tell you honestly if a plot’s bylaws will not give you the house you want, before you pay us anything. That conversation has saved clients years and crores.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight bg-champagne">
+    <div class="wrap">
+      <div class="author-card reveal">
+        <img src="/images/authors/sanchit-kumar.jpg" alt="Sanchit Kumar, Architect & Interior Designer, Evas Designs at Evas Designs" width="140" height="140">
+        <div>
+          <span class="eyebrow">About the author</span>
+          <h2>Sanchit Kumar</h2>
+          <p class="author-role">ARCHITECT & INTERIOR DESIGNER, EVAS DESIGNS</p>
+          <p>Sanchit runs design-build execution from the Evas Designs studio in Gurgaon: working drawings, vendor teams, site quality and handover for villas, independent floors and apartments across DLF townships, Sushant Lok, South City and Sector 57. He has spent six years converting sanctioned layouts into finished, move-in-ready homes, and holds the team's weekly site review where every snag is photographed, costed and closed. Clients usually meet him first at the site walk, tape measure in hand, checking what the drawing assumed against what the wall actually allows.</p>
+        </div>
       </div>
     </div>
   </section>

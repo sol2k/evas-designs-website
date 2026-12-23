@@ -36,6 +36,23 @@
 .testimonial-grid .testimonial{background:#FCF9F3;border:1px solid #E7DECB;padding:38px 34px 30px;box-shadow:0 12px 30px rgba(27,22,17,0.06);}
 .testimonial-grid .testimonial::before{top:22px;left:26px;color:rgba(176,141,87,0.35);}
 .testimonial-grid .testimonial figcaption span{color:rgba(27,22,17,0.55);}
+
+.author-byline{display:flex;align-items:center;gap:12px;margin-top:20px}
+.author-byline img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #B08D57;flex-shrink:0}
+.author-byline .ab-name{display:block;font-weight:600;font-size:14px;color:#1B1611}
+.author-byline .ab-role{display:block;font-size:12.5px;color:rgba(27,22,17,0.55)}
+.key-takeaways{background:#fff;border:1px solid #E7DECB;border-left:4px solid #B08D57;padding:26px 30px;box-shadow:0 12px 30px rgba(27,22,17,0.06);margin-top:26px}
+.key-takeaways h2{font-size:20px;margin:0 0 14px}
+.key-takeaways ul{margin:0;padding:0;list-style:none}
+.key-takeaways li{position:relative;padding-left:26px;margin-bottom:9px;font-size:15px;line-height:1.55}
+.key-takeaways li:last-child{margin-bottom:0}
+.key-takeaways li::before{content:"\2713";position:absolute;left:0;top:0;color:#B08D57;font-weight:700}
+.author-card{display:flex;gap:30px;align-items:flex-start;background:#fff;border:1px solid #E7DECB;padding:36px 34px;box-shadow:0 12px 30px rgba(27,22,17,0.06)}
+.author-card img{width:140px;height:140px;border-radius:8px;object-fit:cover;flex-shrink:0}
+.author-card h2{font-size:26px;margin:6px 0 4px}
+.author-card .author-role{color:#B08D57;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:600;margin-bottom:12px}
+.author-card p{margin:0;font-size:15px;line-height:1.65;color:rgba(27,22,17,0.8)}
+@media(max-width:640px){.author-card{flex-direction:column}.author-card img{width:110px;height:110px}}
 </style>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -54,7 +71,22 @@
       },
       "inLanguage": "en-IN",
       "datePublished": "2026-12-04",
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-04",
+      "author": {
+        "@type": "Person",
+        "name": "Ritik Gupta",
+        "jobTitle": "Interior Designer",
+        "image": "https://evasdesigns.in/images/authors/ritik-gupta.jpg",
+        "worksFor": {
+          "@id": "https://evasdesigns.in/#business"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gurgaon",
+          "addressRegion": "Haryana",
+          "addressCountry": "IN"
+        }
+      }
     },
     {
       "@type": "Service",
@@ -214,6 +246,7 @@
         <span class="eyebrow">Gurgaon · Plot-specific residential architecture</span>
         <h1 class="reveal">Residential architects in Gurgaon: <em>plots measured, FAR earned, sanctions cleared.</em></h1>
         <p class="hero-copy reveal">Every Gurgaon plot is a different equation: orientation against the summer sun, setbacks against the bylaw, FAR against your budget. Our residential architects solve that equation on paper before steel is ordered: with drawings stamped, structured and engineered to clear HSVP or MCD without the redraw loop that stalls most files.</p>
+        <div class="author-byline reveal"><img src="/images/authors/ritik-gupta.jpg" alt="Ritik Gupta, Interior Designer, Evas Designs at Evas Designs Gurgaon" width="48" height="48"><div><span class="ab-name">Written by Ritik Gupta</span><span class="ab-role">Interior Designer · Evas Designs, DLF Phase 3, Gurgaon</span></div></div>
         <div class="hero-actions reveal">
           <a href="#consultation" class="btn btn-gold">Book a free site visit <span class="arrow">→</span></a>
           <a href="/free-construction-cost-calculator-delhi-gurgaon/" class="btn btn-ghost">Free cost calculator</a>
@@ -226,6 +259,20 @@
           <span class="label">Designed and built across Delhi NCR</span>
         </div>
       </figure>
+    </div>
+  </section>
+
+  <section class="section-tight" aria-label="Key takeaways">
+    <div class="wrap">
+      <div class="key-takeaways reveal">
+        <h2>Key takeaways</h2>
+        <ul>
+        <li>Residential architects in Gurgaon charge ₹80–250 per sq ft for a full drawing set, or 6–10% of construction cost.</li>
+        <li>A sanction-ready set of plans, elevations, sections and services takes 4–8 weeks including liaison.</li>
+        <li>Plot coverage and FAR limits differ by zone; HUDA plots and private sectors each follow their own bye-law tables.</li>
+        <li>An architecture and execution studio under one roof removes the gap between drawing and site that causes most cost overruns.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -683,6 +730,20 @@
       <div class="faq-item reveal">
         <button class="faq-q" aria-expanded="false">What should I verify before paying any architect? <span class="plus">+</span></button>
         <div class="faq-a"><p>A Council of Architecture registration number, two recently sanctioned files you can cross-check, and a written scope naming every drawing included. A genuine architect answers all three in one meeting.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight bg-champagne">
+    <div class="wrap">
+      <div class="author-card reveal">
+        <img src="/images/authors/ritik-gupta.jpg" alt="Ritik Gupta, Interior Designer, Evas Designs at Evas Designs" width="140" height="140">
+        <div>
+          <span class="eyebrow">About the author</span>
+          <h2>Ritik Gupta</h2>
+          <p class="author-role">INTERIOR DESIGNER, EVAS DESIGNS</p>
+          <p>Ritik leads residential interior design at the Evas Designs studio in DLF Phase 3, Gurgaon. Over the last seven years he has designed and delivered more than 120 apartments, penthouses and builder floors across Golf Course Road, the Extension corridor, DLF phases 1–5 and Nirvana Country. He takes every client brief, space plan and material board personally, and signs off each itemised BOQ before a project is allowed to go to site. On a given week he is as likely to be resolving a joinery detail in the drawing room as standing with the carpentry team on a handover.</p>
+        </div>
       </div>
     </div>
   </section>
