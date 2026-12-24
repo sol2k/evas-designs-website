@@ -160,8 +160,17 @@ function analyze_page(string $url, int $status, string $html): array {
         foreach ($am[1] as $h) {
             $h = trim($h);
             if ($h === '' || str_starts_with($h, '#') || str_starts_with($h, 'mailto:') || str_starts_with($h, 'tel:') || str_starts_with($h, 'javascript:')) continue;
-            if (str_starts_with($h, 'http') && !str_starts_with($h, SITE)) continue;
-            $pg['links'][] = $h;
+            if (str_starts_with($h, 'http')) {
+                if (!str_starts_with($h, SITE)) continue;
+                $abs = (string) parse_url($h, PHP_URL_PATH);
+            } else {
+                $srcPath = (string) parse_url($url, PHP_URL_PATH);
+                $base = rtrim(str_replace('\\', '/', dirname($srcPath)), '/');
+                $abs = ($h[0] === '/' ? '' : ($base === '/' ? '' : $base) . '/') . $h;
+            }
+            $abs = (string) parse_url($abs, PHP_URL_PATH);
+            if ($abs === '' || $abs === null) continue;
+            $pg['links'][] = $abs;
         }
     }
     return $pg;
@@ -231,15 +240,13 @@ if ($action === 'run') {
         $known[$path] = true;
     }
     $check = [];
-    foreach (array_keys($state['linkset']) as $h) {
+    foreach (array_keys($state['linkset']) as $path) {
         if (count($check) >= 250) break;
-        $path = str_starts_with($h, 'http') ? (string) parse_url($h, PHP_URL_PATH) : (string) parse_url($h, PHP_URL_PATH);
         if ($path === null || $path === '') continue;
         if (preg_match('/\.(jpg|jpeg|png|webp|gif|svg|css|js|ico|woff2?|pdf)$/i', $path)) continue;
         $p1 = rtrim($path, '/') . '/'; $p2 = rtrim($path, '/');
         if (isset($known[$p1]) || isset($known[$p2])) continue;
-        $abs = str_starts_with($h, 'http') ? $h : SITE . (str_starts_with($h, '/') ? $h : '/' . $h);
-        $check[$abs] = true;
+        $check[SITE . (str_starts_with($path, '/') ? $path : '/' . $path)] = true;
     }
     $broken = [];
     if ($check) {
