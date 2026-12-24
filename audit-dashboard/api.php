@@ -340,6 +340,14 @@ if ($action === 'gsc_list') {
     jout(['ok' => true, 'files' => $files]);
 }
 
+if ($action === 'gsc_delete') {
+    if (!token_ok()) fail('valid token required', 403);
+    $name = preg_replace('/[^0-9A-Za-z\-_.]/', '', (string) ($_GET['name'] ?? ''));
+    $f = $GSC . '/' . $name;
+    if (is_file($f)) unlink($f);
+    jout(['ok' => true]);
+}
+
 if ($action === 'gsc_get') {
     $name = preg_replace('/[^0-9A-Za-z\-_.]/', '', (string) ($_GET['name'] ?? ''));
     $f = $GSC . '/' . $name;
