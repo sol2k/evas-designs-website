@@ -207,12 +207,12 @@ async function boot(){
   const s=await api({action:'status'});INDEX=s.snapshots||[];
   renderSnapList();
   const lastId=s.last?s.last.id:null;
-  if(lastId){await loadSnap(lastId)}else{
+  if(lastId){await loadSnapshotById(lastId)}else{
     document.getElementById('hScore').textContent='-';
   }
   await loadGscList();
 }
-async function loadSnap(id){
+async function loadSnapshotById(id){
   const d=await api({action:'get',id});SNAP=d.snapshot;
   renderAll();
 }
@@ -328,7 +328,7 @@ function renderSnapList(){
     <td>${fmtDate(s.t)}</td><td>${s.pages}</td><td>${sevBadge(s.avg_score)}</td><td>${s.http_errors}</td><td class="${s.broken?'sev-High':''}">${s.broken}</td><td>${s.thin}</td>
     <td><button class="ghost" onclick="loadSnap('${s.id}')">Load</button> <button class="danger" onclick="delSnap('${s.id}')">Delete</button></td></tr>`).join('')||'<tr><td colspan="7" class="mut">No snapshots yet. Click Re-run audit.</td></tr>';
 }
-window.loadSnap=async(id)=>{await loadSnap(id);toast('Snapshot '+id+' loaded');document.querySelector('[data-tab="overview"]').click()};
+window.loadSnap=async(id)=>{await loadSnapshotById(id);toast('Snapshot '+id+' loaded');document.querySelector('[data-tab="overview"]').click()};
 window.delSnap=async(id)=>{if(!confirm('Delete snapshot '+id+'?'))return;await api({action:'delete',id,token:TOKEN});const s=await api({action:'snapshots'});INDEX=s.snapshots;renderSnapList();renderTrend();toast('Deleted')};
 
 /* ---------- run audit (chunked) ---------- */
@@ -343,7 +343,7 @@ async function runAudit(){
       if(d.done){
         btn.textContent='Re-run audit';
         const s=await api({action:'snapshots'});INDEX=s.snapshots;renderSnapList();
-        await loadSnap(d.snapshot.id);
+        await loadSnapshotById(d.snapshot.id);
         toast('Audit complete: '+d.snapshot.pages+' pages, score '+d.snapshot.avg_score+', '+d.snapshot.broken+' broken links');
         return;
       }
