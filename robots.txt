@@ -3,6 +3,7 @@
 # knowledge files at /llms.txt and /llms-full.txt, manifest at /api/v1/manifest.json.
 User-agent: *
 Allow: /
+Disallow: /audit-dashboard/
 
 # AI crawlers and agents explicitly welcome
 User-agent: GPTBot
