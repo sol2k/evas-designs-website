@@ -240,8 +240,10 @@ if ($action === 'run') {
         $known[$path] = true;
     }
     $check = [];
-    foreach (array_keys($state['linkset']) as $path) {
-        if (count($check) >= 250) break;
+    $linkPaths = array_keys($state['linkset']);
+    usort($linkPaths, fn($a, $b) => substr_count($b, '/best-places-to-live-in/') <=> substr_count($a, '/best-places-to-live-in/'));
+    foreach ($linkPaths as $path) {
+        if (count($check) >= 800) break;
         if ($path === null || $path === '') continue;
         if (preg_match('/\.(jpg|jpeg|png|webp|gif|svg|css|js|ico|woff2?|pdf)$/i', $path)) continue;
         $p1 = rtrim($path, '/') . '/'; $p2 = rtrim($path, '/');
