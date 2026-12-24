@@ -7,62 +7,105 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="/images/favicon.png" type="image/png">
 <style>
-:root{--bg:#14100c;--panel:#1d1712;--panel2:#251d16;--ink:#ece4d8;--mut:#9c8f80;--gold:#c9a15a;--gold2:#e2c286;--red:#e06c5b;--amber:#e0a95b;--grn:#8fbf7f;--line:#3a2f24}
+:root{--bg:#12100d;--panel:#1c1813;--panel2:#262017;--ink:#efe8dc;--mut:#a29484;--gold:#c9a15a;--gold2:#e6c98a;--red:#e06c5b;--amber:#e0a95b;--grn:#93c583;--line:#3d332a;--shadow:0 2px 10px rgba(0,0,0,.35)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font:14px/1.5 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;padding:0 0 60px}
-a{color:var(--gold2)}
-.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
-header.top{border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:50}
-header.top .wrap{display:flex;align-items:center;gap:16px;padding:12px 20px;flex-wrap:wrap}
-.brand{font-family:Georgia,serif;font-size:18px;letter-spacing:.5px}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1200px 500px at 70% -10%,#221b12 0%,var(--bg) 55%) fixed;color:var(--ink);font:14px/1.55 Calibri,"Carlito","Segoe UI",Arial,sans-serif;padding:0 0 70px;-webkit-font-smoothing:antialiased}
+a{color:var(--gold2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1320px;margin:0 auto;padding:0 22px}
+
+/* header */
+header.top{border-bottom:1px solid var(--line);background:rgba(28,24,19,.92);backdrop-filter:blur(8px);position:sticky;top:0;z-index:60;box-shadow:0 2px 14px rgba(0,0,0,.3)}
+header.top .wrap{display:flex;align-items:center;gap:20px;padding:12px 22px;flex-wrap:wrap}
+.brand{font-size:19px;font-weight:700;letter-spacing:.4px}
 .brand em{color:var(--gold);font-style:normal}
-.score-big{font-size:30px;font-weight:700;color:var(--gold2);font-family:Georgia,serif}
-.score-lbl{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:1px}
+.brand .tag{display:block;font-size:11px;font-weight:400;color:var(--mut);letter-spacing:1.2px;text-transform:uppercase;margin-top:1px}
+.score-big{font-size:30px;font-weight:700;color:var(--gold2);line-height:1.1}
+.score-lbl{font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:1.1px;margin-top:2px}
 .spacer{flex:1}
-button{background:var(--gold);color:#1b1611;border:0;border-radius:6px;padding:9px 18px;font-weight:600;cursor:pointer;font-size:13px}
-button:disabled{opacity:.5;cursor:wait}
-button.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
-button.danger{background:transparent;color:var(--red);border:1px solid var(--red)}
-.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:18px 0}
-.tabs button{background:transparent;color:var(--mut);border:0;padding:10px 16px;font-weight:600;border-bottom:2px solid transparent;border-radius:0}
-.tabs button.on{color:var(--gold2);border-bottom-color:var(--gold)}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:16px}
+
+/* buttons */
+button{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1b1611;border:0;border-radius:7px;padding:9px 18px;font-weight:700;cursor:pointer;font-size:13px;font-family:inherit;box-shadow:0 1px 4px rgba(0,0,0,.4);transition:filter .15s,transform .1s}
+button:hover{filter:brightness(1.08)}
+button:active{transform:translateY(1px)}
+button:disabled{opacity:.55;cursor:wait}
+button.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold);box-shadow:none}
+button.danger{background:transparent;color:var(--red);border:1px solid var(--red);box-shadow:none}
+button.mini{padding:5px 12px;font-size:12px;border-radius:6px;font-weight:600}
+
+/* tabs */
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin:20px 0 18px;flex-wrap:wrap}
+.tabs button{background:transparent;color:var(--mut);border:0;border-bottom:2px solid transparent;border-radius:7px 7px 0 0;padding:10px 18px;font-weight:600;font-size:13.5px;box-shadow:none}
+.tabs button:hover{color:var(--ink);background:rgba(201,161,90,.07)}
+.tabs button.on{color:var(--gold2);border-bottom-color:var(--gold);background:linear-gradient(180deg,transparent,rgba(201,161,90,.08))}
+
+/* panels */
+.panel{background:linear-gradient(180deg,var(--panel),#1a1610);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.panel-head b{font-size:15px}
 .grid{display:grid;gap:14px}
 .g4{grid-template-columns:repeat(4,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
-@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
-.kpi{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.kpi .n{font-size:26px;font-weight:700;font-family:Georgia,serif}
-.kpi .l{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.8px}
-.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.chip{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:20px;padding:5px 12px;font-size:12px;cursor:pointer;user-select:none}
-.chip.on{background:var(--gold);color:#1b1611;border-color:var(--gold);font-weight:600}
-select,input[type=text]{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:7px 10px;font-size:13px}
+@media(max-width:980px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
+
+/* KPI cards */
+.kpi{background:linear-gradient(180deg,var(--panel2),#221c14);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:relative;transition:transform .15s,border-color .15s,box-shadow .15s}
+.kpi:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.kpi.clickable{cursor:pointer}
+.kpi.clickable::after{content:"view pages";position:absolute;top:12px;right:14px;font-size:10px;color:var(--mut);letter-spacing:.6px;text-transform:uppercase;opacity:0;transition:opacity .15s}
+.kpi.clickable:hover::after{opacity:1}
+.kpi .n{font-size:28px;font-weight:700;line-height:1.1}
+.kpi .l{font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:1px;margin-top:5px}
+
+/* chips + filters */
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:20px;padding:5px 14px;font-size:12px;cursor:pointer;user-select:none;transition:all .12s}
+.chip:hover{border-color:var(--gold);color:var(--ink)}
+.chip.on{background:var(--gold);color:#1b1611;border-color:var(--gold);font-weight:700}
+.chip.x{background:#3d1f1a;border-color:var(--red);color:var(--red);font-weight:700}
+.filterbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(201,161,90,.06);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.filterbar .flabel{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--gold2);font-weight:700}
+select,input[type=text]{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:7px 11px;font-size:13px;font-family:inherit}
+select:focus,input[type=text]:focus{outline:none;border-color:var(--gold)}
+
+/* tables */
 table{width:100%;border-collapse:collapse;font-size:12.5px}
-th,td{padding:7px 9px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--mut);text-transform:uppercase;font-size:10.5px;letter-spacing:.7px;cursor:pointer;white-space:nowrap;position:sticky;top:64px;background:var(--panel)}
-tr:hover td{background:var(--panel2)}
-.badge{display:inline-block;padding:2px 8px;border-radius:12px;font-size:10.5px;font-weight:600;text-transform:capitalize}
-.b-red{background:#3d1f1a;color:var(--red)} .b-amb{background:#3d2f1a;color:var(--amber)} .b-grn{background:#20311c;color:var(--grn)} .b-mut{background:var(--panel2);color:var(--mut)}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);text-transform:uppercase;font-size:10.5px;letter-spacing:.7px;cursor:pointer;white-space:nowrap;user-select:none}
+th:hover{color:var(--gold2)}
+tbody tr{transition:background .1s}
+tbody tr:hover td{background:rgba(201,161,90,.05)}
+.tbl-wrap{max-height:600px;overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+/* sticky header inside the scroll container */
+.tbl-wrap thead th{position:sticky;top:0;z-index:5;background:#241e15;border-bottom:2px solid var(--gold);box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.tbl-wrap::-webkit-scrollbar{width:10px;height:10px}
+.tbl-wrap::-webkit-scrollbar-thumb{background:#4a3d2c;border-radius:6px;border:2px solid var(--panel)}
+.tbl-wrap::-webkit-scrollbar-track{background:transparent}
+
+.badge{display:inline-block;padding:2px 9px;border-radius:12px;font-size:10.5px;font-weight:700;text-transform:capitalize;white-space:nowrap}
+.b-red{background:#3d1f1a;color:var(--red)} .b-amb{background:#3d2f1a;color:var(--amber)} .b-grn{background:#20311c;color:var(--grn)} .b-mut{background:var(--panel2);color:var(--mut);border:1px solid var(--line)}
 .bar{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden;min-width:60px}
 .bar i{display:block;height:100%;border-radius:3px}
-.tbl-wrap{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:10px}
 .mut{color:var(--mut)} .small{font-size:12px}
 .prog{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden;margin-top:8px}
-.prog i{display:block;height:100%;background:var(--gold);transition:width .3s}
-textarea{width:100%;min-height:120px;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:10px;font:12px/1.4 monospace}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .3s}
+textarea{width:100%;min-height:130px;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:11px;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace}
+textarea:focus{outline:none;border-color:var(--gold)}
 .sev-Critical,.sev-High{color:var(--red)} .sev-Medium{color:var(--amber)} .sev-Low{color:var(--mut)}
-.rbtn{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:6px;padding:5px 12px;font-size:12px;cursor:pointer}
-.rbtn.on{background:var(--gold);color:#1b1611;border-color:var(--gold);font-weight:600}
-svg text{fill:var(--mut);font-size:10px}
+.rbtn{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:7px;padding:5px 13px;font-size:12px;cursor:pointer;font-weight:600;box-shadow:none}
+.rbtn:hover{color:var(--ink);border-color:var(--gold)}
+.rbtn.on{background:var(--gold);color:#1b1611;border-color:var(--gold)}
+svg text{fill:var(--mut);font-size:10px;font-family:Calibri,"Carlito",sans-serif}
 .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px}
-.toast{position:fixed;bottom:20px;right:20px;background:var(--panel2);border:1px solid var(--gold);color:var(--ink);padding:12px 18px;border-radius:8px;z-index:99;max-width:380px;display:none}
-.legend{display:flex;gap:14px;font-size:12px;color:var(--mut);flex-wrap:wrap}
+.toast{position:fixed;bottom:22px;right:22px;background:var(--panel2);border:1px solid var(--gold);color:var(--ink);padding:13px 20px;border-radius:10px;z-index:99;max-width:420px;display:none;box-shadow:0 8px 26px rgba(0,0,0,.55);font-size:13px}
+.legend{display:flex;gap:16px;font-size:12px;color:var(--mut);flex-wrap:wrap}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+.count-pill{font-size:11px;color:var(--mut);background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:2px 10px}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand">Evas <em>Designs</em> <span class="mut small">SEO Audit Dashboard</span></div>
+  <div class="brand">Evas <em>Designs</em><span class="tag">SEO Audit Dashboard</span></div>
   <div><div class="score-big" id="hScore">-</div><div class="score-lbl">Site health</div></div>
   <div><div class="score-big mut" id="hPages" style="font-size:20px">-</div><div class="score-lbl">Pages</div></div>
   <div><div class="score-big mut" id="hDate" style="font-size:15px">-</div><div class="score-lbl">Last audit</div></div>
@@ -80,21 +123,23 @@ svg text{fill:var(--mut);font-size:10px}
 <div id="tab-overview">
   <div class="grid g4" id="kpis"></div>
   <div class="panel">
-    <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+    <div class="panel-head">
       <b>Health trend</b>
+      <span class="count-pill" id="trendCount"></span>
       <span class="spacer"></span>
       <span class="legend" id="trendLegend"></span>
       <button class="rbtn" data-range="7D">7 days</button>
       <button class="rbtn on" data-range="28D">28 days</button>
       <button class="rbtn" data-range="30M">30 months</button>
+      <button class="mini ghost" id="dlOverview">Download dump</button>
     </div>
     <div id="trendChart"></div>
   </div>
   <div class="grid g2">
-    <div class="panel"><b>By page type</b><div id="byType"></div></div>
-    <div class="panel"><b>By area cluster</b><div id="byCluster"></div></div>
+    <div class="panel"><div class="panel-head"><b>By page type</b></div><div id="byType"></div></div>
+    <div class="panel"><div class="panel-head"><b>By area cluster</b></div><div id="byCluster"></div></div>
   </div>
-  <div class="panel"><b>Issues found (current snapshot)</b><div id="issueList" class="small mut">Run an audit to populate.</div></div>
+  <div class="panel"><div class="panel-head"><b>Issues found (current snapshot)</b><span class="count-pill" id="issueCount"></span></div><div id="issueList" class="small mut">Run an audit to populate.</div></div>
 </div>
 
 <div id="tab-pages" style="display:none">
@@ -103,9 +148,17 @@ svg text{fill:var(--mut);font-size:10px}
       <span class="mut small">TYPE</span><span id="fType"></span>
       <span class="mut small">INTENT</span><span id="fIntent"></span>
       <span class="mut small">AREA</span><select id="fCluster"><option value="">All clusters</option></select>
-      <input type="text" id="fSearch" placeholder="Search URL / title..." style="min-width:200px">
+      <input type="text" id="fSearch" placeholder="Search URL / title..." style="min-width:220px">
       <span class="chip" id="fIssuesOnly">Issues only</span>
+      <span class="spacer"></span>
+      <button class="mini ghost" id="dlPages">Download dump</button>
     </div>
+  </div>
+  <div class="filterbar" id="issueBar" style="display:none">
+    <span class="flabel">Issue filter</span>
+    <span class="chip on" id="issueChip"></span>
+    <span class="chip x" id="issueClear">Clear</span>
+    <span class="mut small" id="issueHint"></span>
   </div>
   <div class="tbl-wrap"><table id="pageTable">
     <thead><tr>
@@ -115,25 +168,28 @@ svg text{fill:var(--mut);font-size:10px}
     </tr></thead>
     <tbody id="pageRows"></tbody>
   </table></div>
+  <p class="mut small" id="pageCount" style="margin-top:8px"></p>
 </div>
 
 <div id="tab-rankings" style="display:none">
   <div class="grid g2">
     <div class="panel">
       <b>Import GSC export</b>
-      <p class="mut small" style="margin:6px 0">In Search Console: Performance &rarr; set date range &rarr; Export (CSV). Paste the file contents below. Repeat monthly to build history (30-month view needs ~30 imports). GSC exports are capped at 1000 rows.</p>
+      <p class="mut small" style="margin:6px 0 10px">In Search Console: Performance &rarr; set date range &rarr; Export (CSV). Paste the file contents below. Repeat monthly to build history (30-month view needs ~30 imports). GSC exports are capped at 1000 rows.</p>
       <textarea id="gscPaste" placeholder="Date,Query,Page,Clicks,Impressions,CTR,Position&#10;2026-12-01,interior designer gurgaon,https://evasdesigns.in/,3,120,2.5%,18.4&#10;..."></textarea>
-      <div style="margin-top:8px;display:flex;gap:8px;align-items:center">
+      <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
         <button id="btnGscImport">Import</button><span class="mut small" id="gscMsg"></span>
       </div>
     </div>
     <div class="panel">
-      <b>Imported files</b><div id="gscFiles" class="small" style="margin-top:6px">None yet.</div>
+      <div class="panel-head"><b>Imported files</b><span class="spacer"></span><button class="mini ghost" id="dlRanks">Download dump</button></div>
+      <div id="gscFiles" class="small" style="margin-top:6px">None yet.</div>
     </div>
   </div>
   <div class="panel">
-    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-      <b>Position</b><span class="spacer"></span>
+    <div class="panel-head">
+      <b>Position</b>
+      <span class="spacer"></span>
       <select id="rkMode"><option value="page">By page</option><option value="query">By keyword</option></select>
       <select id="rkTarget" style="min-width:280px"><option value="">Select page / keyword</option></select>
       <button class="rbtn on" data-rk="7D">7 days</button>
@@ -146,9 +202,9 @@ svg text{fill:var(--mut);font-size:10px}
 </div>
 
 <div id="tab-snapshots" style="display:none">
-  <div class="panel"><b>Saved audits</b> <span class="mut small">one per re-run; history powers the trend graphs</span>
-    <table style="margin-top:10px"><thead><tr><th>Date</th><th>Pages</th><th>Avg score</th><th>HTTP errors</th><th>Broken links</th><th>Thin</th><th></th></tr></thead>
-    <tbody id="snapRows"></tbody></table>
+  <div class="panel"><div class="panel-head"><b>Saved audits</b> <span class="mut small">one per re-run; history powers the trend graphs</span><span class="spacer"></span><button class="mini ghost" id="dlSnaps">Download dump</button></div>
+    <div class="tbl-wrap" style="max-height:none"><table><thead><tr><th>Date</th><th>Pages</th><th>Avg score</th><th>HTTP errors</th><th>Broken links</th><th>Thin</th><th></th></tr></thead>
+    <tbody id="snapRows"></tbody></table></div>
   </div>
 </div>
 </div>
@@ -158,7 +214,17 @@ svg text{fill:var(--mut);font-size:10px}
 const API='api.php';
 let TOKEN=localStorage.getItem('evas_audit_token')||'';
 let SNAP=null,INDEX=[],RANGE='28D',RKRANGE='7D',SORTK='score',SORTD=1;
-const FILT={type:new Set(),intent:new Set(),cluster:'',q:'',issuesOnly:false};
+const FILT={type:new Set(),intent:new Set(),cluster:'',q:'',issuesOnly:false,issue:null};
+const ISSUE_PREDS={
+  score:{label:'low score (<75)',fn:p=>p.score<75},
+  http:{label:'HTTP errors',fn:p=>p.status!==200},
+  title:{label:'titles over 65 chars',fn:p=>p.title_len>65},
+  desc:{label:'descriptions over 160 chars',fn:p=>p.desc_len>160},
+  thin:{label:'thin pages (<800 words)',fn:p=>p.words<800},
+  schema:{label:'pages with no schema',fn:p=>!(p.schema_types&&p.schema_types.length)},
+  alt:{label:'images missing alt',fn:p=>p.img_missing_alt>0},
+};
+const ISSUE_HINTS={score:'sorted worst first',http:'sorted worst first',title:'click Title column to sort by length',desc:'click Desc column to sort by length',thin:'click Words column to sort',schema:'',alt:''};
 
 function toast(m,ok=true){const t=document.getElementById('toast');t.textContent=m;t.style.borderColor=ok?'var(--gold)':'var(--red)';t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',5000)}
 async function api(params,opts={}){const u=API+'?'+new URLSearchParams(params);const r=await fetch(u,{...opts,headers:{'X-Audit-Token':TOKEN}});const d=await r.json();if(!d.ok)throw new Error(d.error||('HTTP '+r.status));return d}
@@ -167,13 +233,23 @@ function fmtDate(t){return new Date(t*1000).toLocaleDateString('en-IN',{day:'2-d
 function sevBadge(s){const c=s>=90?'b-grn':s>=75?'b-amb':'b-red';return `<span class="badge ${c}">${s}</span>`}
 function scoreColor(s){return s>=90?'var(--grn)':s>=75?'var(--amber)':'var(--red)'}
 
+/* ---------- CSV download ---------- */
+function downloadCSV(name,header,rows){
+  const cell=v=>{v=String(v==null?'':v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  const csv=[header.map(cell).join(',')].concat(rows.map(r=>r.map(cell).join(','))).join('\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
+  a.download=name;a.click();URL.revokeObjectURL(a.href);
+  toast('Downloaded '+name);
+}
+
 /* ---------- SVG charts ---------- */
 function lineChart(el,series,{h=260,ymin=0,ymax=null,ylabel=''}={}){
   const W=el.clientWidth||900,H=h,P={l:46,r:14,t:14,b:26};
   let xs=[],ys=[];series.forEach(s=>s.pts.forEach(p=>{xs.push(p.x);ys.push(p.y)}));
-  if(!xs.length){el.innerHTML='<p class="mut small">No data yet.</p>';return}
+  if(!xs.length){el.innerHTML='<p class="mut small">No data yet. Re-run the audit monthly to build history.</p>';return}
   const xMin=Math.min(...xs),xMax=Math.max(...xs);
-  const yMax=(ymax??(Math.max(...ys)*1.15||1)),yMin=ymin;
+  const yMax=(ymax!==null&&ymax!==undefined)?ymax:(Math.max(...ys)*1.15||1),yMin=ymin;
   const X=x=>P.l+(xMax===xMin?0.5:(x-xMin)/(xMax-xMin))*(W-P.l-P.r);
   const Y=y=>H-P.b-(y-yMin)/(yMax-yMin||1)*(H-P.t-P.b);
   let g=`<svg viewBox="0 0 ${W} ${H}" style="width:100%">`;
@@ -191,7 +267,7 @@ function lineChart(el,series,{h=260,ymin=0,ymax=null,ylabel=''}={}){
 function barChart(el,rows,{h=200}={}){
   const W=el.clientWidth||900,H=h,P={l:46,r:14,t:14,b:52};
   if(!rows.length){el.innerHTML='<p class="mut small">No data yet.</p>';return}
-  const yMax=Math.max(...rows.map(r=>r.v))*1.15||1;
+  const yMax=(Math.max(...rows.map(r=>r.v))*1.15)||1;
   const X=i=>P.l+i*(W-P.l-P.r)/rows.length;
   const bw=(W-P.l-P.r)/rows.length*0.6;
   let g=`<svg viewBox="0 0 ${W} ${H}" style="width:100%">`;
@@ -222,15 +298,28 @@ function renderAll(){
   document.getElementById('hScore').style.color=scoreColor(a.avg_score);
   document.getElementById('hPages').textContent=a.pages;
   document.getElementById('hDate').textContent=fmtDate(SNAP.t);
-  const K=[['Avg page score',a.avg_score],['HTTP errors',a.http_errors],['Titles >65',a.title_over],['Desc >160',a.desc_over],['Thin <800w',a.thin],['No schema',a.no_schema],['Imgs w/o alt',a.missing_alt],['Broken links',a.broken_links.length]];
-  document.getElementById('kpis').innerHTML=K.map(([l,v])=>`<div class="kpi"><div class="n" style="color:${typeof v==='number'&&v>0&&['HTTP errors','Broken links'].includes(l)?'var(--red)':'inherit'}">${v}</div><div class="l">${l}</div></div>`).join('');
+  const K=[
+    {k:'score',l:'Pages below 75 score',v:a.pages_below_75!=null?a.pages_below_75:SNAP.pages.filter(p=>p.score<75).length},
+    {k:'http',l:'HTTP errors',v:a.http_errors},
+    {k:'title',l:'Titles >65 chars',v:a.title_over},
+    {k:'desc',l:'Descriptions >160',v:a.desc_over},
+    {k:'thin',l:'Thin pages <800w',v:a.thin},
+    {k:'schema',l:'No schema',v:a.no_schema},
+    {k:'alt',l:'Imgs missing alt',v:a.missing_alt},
+    {k:'broken',l:'Broken links',v:a.broken_links.length},
+  ];
+  document.getElementById('kpis').innerHTML=K.map(({k,l,v})=>{
+    const bad=typeof v==='number'&&v>0&&['http','broken'].includes(k);
+    return `<div class="kpi clickable" data-issue="${k}"><div class="n" style="color:${bad?'var(--red)':k==='score'&&v>0?'var(--amber)':'inherit'}">${v}</div><div class="l">${l}</div></div>`;
+  }).join('');
   renderIssueList();renderChips();renderTable();renderBars();renderTrend();
 }
 function renderIssueList(){
   const bad=SNAP.pages.filter(p=>p.issues.length||p.status!==200);
-  if(!bad.length){document.getElementById('issueList').innerHTML='<span class="b-grn badge">No issues found</span>';return}
-  document.getElementById('issueList').innerHTML='<table><thead><tr><th>Page</th><th>Issues</th></tr></thead><tbody>'+
-    bad.sort((a,b)=>a.score-b.score).slice(0,100).map(p=>`<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url.replace('https://evasdesigns.in','')||'/')}</a></td><td class="mut">${esc(p.issues.join('; '))||'HTTP '+p.status}</td></tr>`).join('')+'</tbody></table>'+(bad.length>100?`<p class="mut small">…and ${bad.length-100} more</p>`:'');
+  document.getElementById('issueCount').textContent=bad.length+' pages';
+  if(!bad.length){document.getElementById('issueList').innerHTML='<span class="badge b-grn">No issues found</span>';return}
+  document.getElementById('issueList').innerHTML='<div class="tbl-wrap" style="max-height:380px"><table><thead><tr><th>Page</th><th>Issues</th></tr></thead><tbody>'+
+    bad.sort((a,b)=>a.score-b.score).slice(0,100).map(p=>`<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url.replace('https://evasdesigns.in','')||'/')}</a></td><td class="mut">${esc(p.issues.join('; '))||'HTTP '+p.status}</td></tr>`).join('')+'</tbody></table></div>'+(bad.length>100?`<p class="mut small" style="margin-top:6px">...and ${bad.length-100} more</p>`:'');
 }
 function renderBars(){
   const mk=(obj)=>Object.entries(obj||{}).map(([k,v])=>({label:k,v:v.avg,color:scoreColor(v.avg)}));
@@ -241,14 +330,45 @@ function renderTrend(){
   const pts=INDEX.map(s=>({x:s.t,y:s.avg_score}));
   const broken=INDEX.map(s=>({x:s.t,y:s.broken}));
   document.getElementById('trendLegend').innerHTML=`<span><i style="background:var(--gold2)"></i>Avg score</span><span><i style="background:var(--red)"></i>Broken links</span>`;
-  // range filter
+  document.getElementById('trendCount').textContent=INDEX.length+' snapshots';
   const now=Date.now()/1000,span=RANGE==='7D'?7*86400:RANGE==='28D'?28*86400:30*30.4*86400;
-  const cut=RANGE==='30M'?now-span:now-span;
+  const cut=now-span;
   const f=pts.filter(p=>p.x>=cut),fb=broken.filter(p=>p.x>=cut);
   lineChart(document.getElementById('trendChart'),[
     {pts:f,color:'var(--gold2)'},{pts:fb,color:'var(--red)'}
   ],{ymax:110,ylabel:'score / broken'});
 }
+
+/* ---------- KPI card clicks ---------- */
+document.getElementById('kpis').addEventListener('click',e=>{
+  const k=e.target.closest('.kpi');if(!k||!SNAP)return;
+  const key=k.dataset.issue;
+  if(key==='broken'){
+    const bl=SNAP.aggregates.broken_links;
+    document.getElementById('issueList').innerHTML=bl.length
+      ?'<table><thead><tr><th>Broken URL</th></tr></thead><tbody>'+bl.map(u=>`<tr><td><a href="${esc(u)}" target="_blank" rel="noopener" class="mono" style="color:var(--red)">${esc(u.replace('https://evasdesigns.in',''))}</a></td></tr>`).join('')+'</tbody></table>'
+      :'<span class="badge b-grn">No broken links</span>';
+    document.getElementById('issueList').scrollIntoView({behavior:'smooth',block:'center'});
+    return;
+  }
+  applyIssueFilter(key);
+});
+function applyIssueFilter(key){
+  FILT.issue=key;
+  document.getElementById('issueBar').style.display='flex';
+  document.getElementById('issueChip').textContent=ISSUE_PREDS[key].label;
+  document.getElementById('issueHint').textContent=ISSUE_HINTS[key]||'';
+  document.querySelector('[data-tab="pages"]').click();
+  if(key==='score'||key==='http'){SORTK='score';SORTD=1}else if(key==='title'){SORTK='title_len';SORTD=-1}else if(key==='desc'){SORTK='desc_len';SORTD=-1}else if(key==='thin'){SORTK='words';SORTD=1}
+  renderTable();
+}
+function clearIssueFilter(){
+  FILT.issue=null;
+  document.getElementById('issueBar').style.display='none';
+  renderTable();
+}
+document.getElementById('issueClear').addEventListener('click',clearIssueFilter);
+document.getElementById('issueChip').addEventListener('click',clearIssueFilter);
 
 /* ---------- pages tab ---------- */
 const TYPES=['architecture','interior','construction','renovation','other'];
@@ -266,9 +386,11 @@ function filtered(){
     (!FILT.intent.size||FILT.intent.has(p.intent))&&
     (!FILT.cluster||p.cluster===FILT.cluster)&&
     (!FILT.issuesOnly||p.issues.length||p.status!==200)&&
+    (!FILT.issue||ISSUE_PREDS[FILT.issue].fn(p))&&
     (!FILT.q||p.url.includes(FILT.q)||(p.title||'').toLowerCase().includes(FILT.q.toLowerCase())));
 }
 function renderTable(){
+  if(!SNAP)return;
   const rows=filtered().sort((a,b)=>{const x=a[SORTK],y=b[SORTK];return(x<y?-1:x>y?1:0)*SORTD});
   document.getElementById('pageRows').innerHTML=rows.map(p=>`<tr>
     <td><a href="${esc(p.url)}" target="_blank" rel="noopener" class="mono">${esc(p.url.replace('https://evasdesigns.in','')||'/')}</a><div class="mut small">${esc(p.title||'')}</div></td>
@@ -280,7 +402,35 @@ function renderTable(){
     <td class="${p.h1_count!==1?'sev-High':''}">${p.h1_count}</td>
     <td class="${p.img_missing_alt?'sev-Medium':''}">${p.img_missing_alt||''}</td>
     <td class="small mut">${esc(p.issues.join('; '))}</td></tr>`).join('');
+  document.getElementById('pageCount').textContent=rows.length+' of '+SNAP.pages.length+' pages';
 }
+
+/* ---------- downloads ---------- */
+document.getElementById('dlOverview').addEventListener('click',()=>{
+  if(!SNAP){toast('Run an audit first',false);return}
+  const a=SNAP.aggregates;
+  const rows=[
+    ['snapshot id',SNAP.id],['date',fmtDate(SNAP.t)],['pages',a.pages],['avg score',a.avg_score],
+    ['http errors',a.http_errors],['titles over 65',a.title_over],['descs over 160',a.desc_over],
+    ['thin pages',a.thin],['no schema',a.no_schema],['imgs missing alt',a.missing_alt],
+    ['broken links',a.broken_links.length],...a.broken_links.map(u=>['broken url',u]),
+  ];
+  downloadCSV('evas-audit-'+SNAP.id+'-summary.csv',['metric','value'],rows);
+});
+document.getElementById('dlPages').addEventListener('click',()=>{
+  if(!SNAP){toast('Run an audit first',false);return}
+  const rows=filtered().map(p=>[p.url,p.type,p.intent,p.cluster,p.score,p.words,p.title_len,p.desc_len,p.h1_count,p.img_missing_alt,(p.issues||[]).join('; ')]);
+  downloadCSV('evas-audit-'+SNAP.id+'-pages.csv',['url','type','intent','cluster','score','words','title_len','desc_len','h1_count','img_missing_alt','issues'],rows);
+});
+document.getElementById('dlSnaps').addEventListener('click',()=>{
+  const rows=INDEX.map(s=>[s.id,fmtDate(s.t),s.pages,s.avg_score,s.http_errors,s.broken,s.thin]);
+  downloadCSV('evas-audit-snapshots.csv',['id','date','pages','avg_score','http_errors','broken_links','thin'],rows);
+});
+document.getElementById('dlRanks').addEventListener('click',()=>{
+  const all=Object.entries(GSC).flatMap(([name,f])=>(f.rows||[]).map(r=>[name,r.date,r.query,r.page,r.clicks,r.impressions,r.ctr,r.position]));
+  if(!all.length){toast('No GSC data imported yet',false);return}
+  downloadCSV('evas-audit-gsc-rankings.csv',['file','date','query','page','clicks','impressions','ctr','position'],all);
+});
 
 /* ---------- rankings tab ---------- */
 let GSC={};
@@ -300,10 +450,9 @@ function fillRkTargets(){
 function renderRk(){
   const mode=document.getElementById('rkMode').value,target=document.getElementById('rkTarget').value;
   const box=document.getElementById('rkChart');
-  if(!target){box.innerHTML='<p class="mut small">Import GSC data and select a page or keyword.</p>';return}
+  if(!target){box.innerHTML='<p class="mut small">Import GSC data and select a page or keyword.</p>';document.getElementById('rkBars').innerHTML='';return}
   const rows=Object.values(GSC).flatMap(f=>f.rows||[]).filter(r=>(mode==='page'?r.page:r.query)===target);
   if(!rows.length){box.innerHTML='<p class="mut small">No rows for this target.</p>';return}
-  // bucket by range
   const now=Date.now()/1000;
   let buckets;
   if(RKRANGE==='30M'){
@@ -319,13 +468,12 @@ function renderRk(){
   buckets=buckets.filter(b=>b.y>0);
   lineChart(box,[{pts:buckets,color:'var(--gold2)'}],{ymin:0,ymax:Math.max(10,...buckets.map(b=>b.y))*1.1,ylabel:'avg position (lower=better)'});
   barChart(document.getElementById('rkBars'),buckets.map(b=>({label:b.label,v:b.impr,color:'#5a4a35'})),{h:120});
-  document.getElementById('rkBars').insertAdjacentHTML('beforebegin','');
 }
 
 /* ---------- snapshots tab ---------- */
 function renderSnapList(){
   document.getElementById('snapRows').innerHTML=INDEX.slice().reverse().map(s=>`<tr>
-    <td>${fmtDate(s.t)}</td><td>${s.pages}</td><td>${sevBadge(s.avg_score)}</td><td>${s.http_errors}</td><td class="${s.broken?'sev-High':''}">${s.broken}</td><td>${s.thin}</td>
+    <td>${fmtDate(s.t)} <span class="mut small">${s.id}</span></td><td>${s.pages}</td><td>${sevBadge(s.avg_score)}</td><td>${s.http_errors}</td><td class="${s.broken?'sev-High':''}">${s.broken}</td><td>${s.thin}</td>
     <td><button class="ghost" onclick="loadSnap('${s.id}')">Load</button> <button class="danger" onclick="delSnap('${s.id}')">Delete</button></td></tr>`).join('')||'<tr><td colspan="7" class="mut">No snapshots yet. Click Re-run audit.</td></tr>';
 }
 window.loadSnap=async(id)=>{await loadSnapshotById(id);toast('Snapshot '+id+' loaded');document.querySelector('[data-tab="overview"]').click()};
@@ -338,7 +486,7 @@ async function runAudit(){
   try{
     let offset=0,guard=0;
     while(guard++<20){
-      btn.textContent='Auditing… ('+offset+' pages)';
+      btn.textContent='Auditing... ('+offset+' pages)';
       const d=await api({action:'run',offset,token:TOKEN},{method:'POST'});
       if(d.done){
         btn.textContent='Re-run audit';
@@ -362,7 +510,7 @@ document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',
   if(b.dataset.tab==='overview')renderTrend();
 }));
 document.body.addEventListener('click',e=>{
-  const c=e.target.closest('.chip');if(!c)return;
+  const c=e.target.closest('.chip');if(!c||c.id==='fIssuesOnly'||c.id==='issueChip'||c.id==='issueClear')return;
   const set=c.dataset.k==='type'?FILT.type:FILT.intent;
   set.has(c.dataset.v)?set.delete(c.dataset.v):set.add(c.dataset.v);
   c.classList.toggle('on');renderTable();
