@@ -1,5 +1,9 @@
 RewriteEngine On
 
+# Canonical host: www -> apex (301) so both hosts never get indexed separately.
+RewriteCond %{HTTP_HOST} ^www\.evasdesigns\.in$ [NC]
+RewriteRule ^(.*)$ https://evasdesigns.in/$1 [R=301,L]
+
 ErrorDocument 404 /404.html
 
 # ---------- Agent discovery (RFC 8288 Link headers, RFC 9727 api-catalog,
