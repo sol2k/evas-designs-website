@@ -173,7 +173,7 @@ function lineChart(el,series,{h=260,ymin=0,ymax=null,ylabel=''}={}){
   let xs=[],ys=[];series.forEach(s=>s.pts.forEach(p=>{xs.push(p.x);ys.push(p.y)}));
   if(!xs.length){el.innerHTML='<p class="mut small">No data yet.</p>';return}
   const xMin=Math.min(...xs),xMax=Math.max(...xs);
-  const yMax=ymax??Math.max(...ys)*1.15||1,yMin=ymin;
+  const yMax=(ymax??(Math.max(...ys)*1.15||1)),yMin=ymin;
   const X=x=>P.l+(xMax===xMin?0.5:(x-xMin)/(xMax-xMin))*(W-P.l-P.r);
   const Y=y=>H-P.b-(y-yMin)/(yMax-yMin||1)*(H-P.t-P.b);
   let g=`<svg viewBox="0 0 ${W} ${H}" style="width:100%">`;
