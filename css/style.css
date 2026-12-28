@@ -2271,8 +2271,8 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
 
 .cz-hero {
   position: relative;
-  height: 100vh;
-  min-height: 620px;
+  height: calc(100vh - 134px); /* topbar 45 + header 89 stay in flow */
+  min-height: 560px;
   overflow: hidden;
   background: #000;
   color: #fff;
@@ -2929,6 +2929,7 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
 }
 
 @media (max-width: 760px) {
+  .cz-hero { height: calc(100vh - 114px); min-height: 520px; }
   .cz-hero-thumbs { display: none; }
   .cz-hero-overlay { padding-bottom: 60px; }
   .cz-hero h1 { font-size: 27px; overflow-wrap: break-word; }
