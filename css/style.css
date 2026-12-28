@@ -2489,45 +2489,8 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
   transition: color var(--speed);
 }
 
-/* ---------- 3. Manifesto curtain wipe ---------- */
 
-.cz-manifesto { position: relative; height: 100vh; min-height: 560px; overflow: hidden; }
 
-.cz-manifesto-layer {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  padding: 0 6vw;
-}
-
-.cz-manifesto-layer.black { background: #000; color: #fff; }
-.cz-manifesto-layer.white { background: #FCF9F3; color: #14100C; clip-path: inset(100% 0 0 0); }
-
-.cz-manifesto-text {
-  font-size: clamp(28px, 3.4vw, 52px);
-  font-weight: 400;
-  line-height: 1.25;
-  max-width: 1000px;
-  margin: 0;
-  letter-spacing: -0.01em;
-}
-
-.cz-manifesto-text em { font-style: italic; color: var(--gold); }
-.cz-manifesto-layer.white .cz-manifesto-text em { color: var(--gold-deep); }
-
-.cz-manifesto-logo {
-  position: absolute;
-  bottom: 34px;
-  left: 0;
-  right: 0;
-  margin: 0 auto;
-  width: 120px;
-  opacity: 0.9;
-}
-
-.cz-manifesto-layer.black .cz-manifesto-logo { filter: brightness(0) invert(1); }
 
 /* ---------- 4. Services photo cards ---------- */
 
@@ -2632,6 +2595,7 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
   position: relative;
   flex: 0 0 100vw;
   height: 100%;
+  margin: 0;
   overflow: hidden;
 }
 
@@ -2986,17 +2950,33 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
   .cz-reviews { padding: 90px 0; }
   .cz-cta { padding: 110px 0 120px; }
 
-  /* Manifesto: compact on mobile */
-  .cz-manifesto { height: 62vh; min-height: 360px; }
-  .cz-manifesto-text { font-size: clamp(23px, 6.4vw, 32px); line-height: 1.3; }
-  .cz-manifesto-logo { width: 84px; height: auto; }
-
-  /* Selected work: vertical stack instead of horizontal strip */
-  .cz-showcase-track { flex-direction: column; height: auto; min-height: 0; }
-  .cz-panel { flex: none; width: 100%; height: 78vh; min-height: 480px; }
+  /* Selected work: stacked cards instead of full-bleed panels */
+  .cz-showcase { padding-bottom: 40px; }
+  .cz-showcase-track { flex-direction: column; height: auto; min-height: 0; gap: 28px; padding: 0 5vw; }
+  .cz-panel {
+    flex: none;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    border-radius: 18px;
+    background: #14100C;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .cz-panel img { position: static; width: 100%; height: 230px; object-fit: cover; }
+  .cz-panel::after { display: none; }
+  .cz-panel-caption {
+    position: static;
+    max-width: none;
+    padding: 22px 22px 26px;
+  }
+  .cz-panel-caption .cz-panel-cat { margin-bottom: 10px; }
+  .cz-panel-caption h3 { font-size: 24px; margin-bottom: 12px; }
+  .cz-panel-caption p { font-size: 15px; margin-bottom: 20px; max-width: none; }
   .cz-showcase-counter { display: none; }
-  .cz-panel-caption { left: 6vw; right: 6vw; bottom: 8vh; }
-  .cz-panel-caption h3 { font-size: 30px; }
+  .cz-showcase-hint {
+    position: static;
+    padding: 56px 5vw 26px;
+  }
 
   /* Process accordion text aligns under the step name */
   .cz-process { padding: 72px 0; }

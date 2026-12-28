@@ -116,25 +116,9 @@
     procImg.style.transition = "opacity 0.35s ease";
   }
 
-  /* ---------- GSAP: curtain manifesto + pinned showcase + parallax ---------- */
+  /* ---------- GSAP: pinned showcase + parallax ---------- */
   if (!reduceMotion && typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
     gsap.registerPlugin(ScrollTrigger);
-
-    /* Curtain wipe: white layer slides up over black */
-    var whiteLayer = document.querySelector(".cz-manifesto-layer.white");
-    if (whiteLayer) {
-      gsap.to(whiteLayer, {
-        clipPath: "inset(0% 0 0 0)",
-        ease: "none",
-        scrollTrigger: {
-          trigger: ".cz-manifesto",
-          start: "top top",
-          end: window.innerWidth > 760 ? "+=120%" : "+=55%",
-          scrub: true,
-          pin: true
-        }
-      });
-    }
 
     /* Pinned horizontal showcase */
     var track = document.querySelector(".cz-showcase-track");
