@@ -91,14 +91,18 @@
     counters.forEach(function (c) { cio.observe(c); });
   }
 
-  /* ---------- Process tabs ---------- */
+  /* ---------- Process: exclusive accordion ---------- */
   var procImg = document.getElementById("cz-process-img");
   var steps = Array.prototype.slice.call(document.querySelectorAll(".cz-step"));
+  var stepTexts = Array.prototype.slice.call(document.querySelectorAll(".cz-step-text"));
   if (procImg && steps.length) {
     steps.forEach(function (btn) {
-      function activate() {
+      btn.addEventListener("click", function () {
         steps.forEach(function (b) { b.classList.remove("is-active"); });
+        stepTexts.forEach(function (t) { t.classList.remove("open"); });
         btn.classList.add("is-active");
+        var panel = btn.nextElementSibling;
+        if (panel && panel.classList.contains("cz-step-text")) panel.classList.add("open");
         var src = btn.getAttribute("data-img");
         if (src && procImg.getAttribute("src") !== src) {
           procImg.style.opacity = "0";
@@ -107,9 +111,7 @@
             procImg.onload = function () { procImg.style.opacity = "1"; };
           }, 180);
         }
-      }
-      btn.addEventListener("click", activate);
-      btn.addEventListener("mouseenter", activate);
+      });
     });
     procImg.style.transition = "opacity 0.35s ease";
   }
@@ -127,7 +129,7 @@
         scrollTrigger: {
           trigger: ".cz-manifesto",
           start: "top top",
-          end: "+=120%",
+          end: window.innerWidth > 760 ? "+=120%" : "+=55%",
           scrub: true,
           pin: true
         }
@@ -167,11 +169,7 @@
           });
         }
       });
-    } else if (track) {
-      /* mobile fallback: horizontal snap scroll */
-      track.style.overflowX = "auto";
-      track.style.scrollSnapType = "x mandatory";
-      panels.forEach(function (pn) { pn.style.scrollSnapAlign = "start"; });
     }
+    /* On small screens the panels stack vertically via CSS (no JS needed). */
   }
 })();
