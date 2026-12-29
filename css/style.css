@@ -1890,9 +1890,42 @@ section { padding: 104px 0; }
 
 @media (max-width: 720px) {
   .compare-block { padding: 58px 0; }
-  .compare-table { min-width: 720px; }
+
+  /* Tables become stacked cards; every td/th needs data-label for the eyebrow */
+  .compare-table-wrap { overflow-x: visible; background: transparent; border: none; }
+  .compare-table,
+  .compare-table thead,
+  .compare-table tbody,
+  .compare-table tr,
   .compare-table th,
-  .compare-table td { padding: 16px 18px; }
+  .compare-table td { display: block; min-width: 0; width: 100%; }
+  .compare-table thead { position: absolute; left: -9999px; width: 1px; overflow: hidden; }
+  .compare-table tbody tr {
+    border: 1px solid var(--line);
+    background: var(--champagne);
+    border-radius: 12px;
+    margin-bottom: 14px;
+    overflow: hidden;
+  }
+  .compare-table tbody th {
+    padding: 14px 16px 10px;
+    background: var(--ivory);
+    font-size: 1.05rem;
+  }
+  .compare-table th,
+  .compare-table td { border-bottom: 1px solid var(--line); padding: 12px 16px; }
+  .compare-table tbody tr > *:last-child { border-bottom: none; }
+  .compare-table td::before,
+  .compare-table tbody th[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    margin-bottom: 4px;
+  }
   .verdict-card { padding: 24px 22px; }
 }
 
@@ -3011,4 +3044,25 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
   .cz-hero-slide, .cz-hero-slide img { transition: none; animation: none !important; }
   .cz-hero-thumb.is-active .cz-prog { animation: none; stroke-dashoffset: 0; }
   .cz-reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ---------- Editorial illustration figures ---------- */
+
+.costs-illustration { margin: 34px 0 0; }
+.costs-illustration img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--champagne);
+}
+.costs-illustration figcaption {
+  text-align: center;
+  color: var(--espresso-soft);
+  font-size: 0.92rem;
+  margin-top: 12px;
+}
+
+@media (max-width: 720px) {
+  .costs-illustration { margin-top: 26px; }
 }
