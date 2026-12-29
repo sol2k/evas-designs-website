@@ -69,10 +69,12 @@ schema unless the user explicitly asks.
   illustration over photos: warm cream/ivory/terracotta/rust/chocolate
   palette, rounded ascending podium or step shapes, one simple object per
   step, soft organic background blobs, subtle paper-grain texture, no text,
-  no watermark, 3:2 landscape (1536x1024). Example file:
-  `/images/renovation-cost-ladder-gurgaon.jpg`. Wrap in
-  `<figure class="costs-illustration reveal">` with a one-line `<figcaption>`.
-  Reserve photos for real rooms, sites and materials.
+  no watermark, 3:2 landscape (1536x1024). Wrap in a `<figure class="reveal">`
+  with `img { width: 100%; height: auto; }` scoped to the figure (the base
+  `img` CSS has no `height: auto` - without it explicit width/height
+  attributes distort the image) plus a one-line `<figcaption>`. Use only when
+  the user asks for an illustration; reserve photos for real rooms, sites and
+  materials.
 - **Tables on mobile:** all `table.compare-table` cells must carry
   `data-label` matching their column header (first tbody column may be a
   `<th>` without it - it renders as the card title). The global stylesheet
