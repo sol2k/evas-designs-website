@@ -3058,3 +3058,36 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
   .cz-hero-thumb.is-active .cz-prog { animation: none; stroke-dashoffset: 0; }
   .cz-reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Services: mobile horizontal scroll with dotted pagination */
+.cz-service-dots { display: none; }
+@media (max-width: 760px) {
+  .cz-service-grid {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin: 0 -20px;
+    padding: 4px 20px 10px;
+  }
+  .cz-service-grid::-webkit-scrollbar { display: none; }
+  .cz-service-card { flex: 0 0 74%; scroll-snap-align: center; }
+  .cz-service-dots { display: flex; justify-content: center; gap: 8px; margin: 6px 0 0; }
+  .cz-service-dots button {
+    width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0;
+    background: rgba(27,22,17,0.22); cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
+  }
+  .cz-service-dots button.is-active { background: #B08D57; transform: scale(1.25); }
+}
+/* Reviews note under heading */
+.cz-reviews-note {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(27,22,17,0.5);
+  max-width: 460px;
+  margin: 6px 0 26px;
+}

@@ -156,4 +156,34 @@
     }
     /* On small screens the panels stack vertically via CSS (no JS needed). */
   }
+  /* ---------- Services carousel: dotted pagination ---------- */
+  var svcGrid = document.querySelector(".cz-service-grid");
+  var svcDots = Array.prototype.slice.call(document.querySelectorAll(".cz-service-dots button"));
+  if (svcGrid && svcDots.length) {
+    var svcCards = Array.prototype.slice.call(svcGrid.querySelectorAll(".cz-service-card"));
+    function syncDots() {
+      var center = svcGrid.scrollLeft + svcGrid.clientWidth / 2;
+      var best = 0, bestDist = Infinity;
+      svcCards.forEach(function (c, i) {
+        var cCenter = c.offsetLeft + c.offsetWidth / 2;
+        var d = Math.abs(cCenter - center);
+        if (d < bestDist) { bestDist = d; best = i; }
+      });
+      svcDots.forEach(function (d, i) { d.classList.toggle("is-active", i === best); });
+    }
+    var svcTick = false;
+    svcGrid.addEventListener("scroll", function () {
+      if (svcTick) return;
+      svcTick = true;
+      requestAnimationFrame(function () { syncDots(); svcTick = false; });
+    }, { passive: true });
+    svcDots.forEach(function (d, i) {
+      d.addEventListener("click", function () {
+        var c = svcCards[i];
+        if (c) svcGrid.scrollTo({ left: c.offsetLeft - (svcGrid.clientWidth - c.offsetWidth) / 2, behavior: "smooth" });
+      });
+    });
+    syncDots();
+  }
+
 })();
