@@ -156,8 +156,9 @@
     }
     /* On small screens the panels stack vertically via CSS (no JS needed). */
   }
-  /* ---------- Services carousel: dotted pagination ---------- */
-  var svcGrid = document.querySelector(".cz-service-grid");
+  /* ---------- Horizontal strips: dotted pagination (services + guides) ---------- */
+  function bindStrip(gridSel, dotsSel, cardSel) {
+  var svcGrid = document.querySelector(gridSel);
   var svcDots = Array.prototype.slice.call(document.querySelectorAll(".cz-service-dots button"));
   if (svcGrid && svcDots.length) {
     var svcCards = Array.prototype.slice.call(svcGrid.querySelectorAll(".cz-service-card"));
@@ -185,5 +186,7 @@
     });
     syncDots();
   }
-
+  }
+  bindStrip(".cz-service-grid", ".cz-service-dots", ".cz-service-card");
+  bindStrip(".cz-insight-row", ".cz-insight-dots", ".cz-insight");
 })();

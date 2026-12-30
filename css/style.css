@@ -2806,14 +2806,20 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
   isolation: isolate;
 }
 
-.cz-reviews > img {
+.cz-reviews > img,
+.cz-reviews > picture {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
+  z-index: -1;
+}
+.cz-reviews > img,
+.cz-reviews > picture img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   opacity: 0.30;
-  z-index: -1;
 }
 
 .cz-reviews .cz-section-title { color: #fff; }
@@ -3059,28 +3065,41 @@ body.home main > section.bg-home-faq { background: var(--ivory); }
   .cz-reveal { opacity: 1; transform: none; transition: none; }
 }
 
-/* Services: mobile horizontal scroll with dotted pagination */
-.cz-service-dots { display: none; }
+/* Horizontal card strips (services + guides) on mobile: snap scroll, dotted pagination, no reveal jitter */
+.cz-service-dots,
+.cz-insight-dots { display: none; }
 @media (max-width: 760px) {
-  .cz-service-grid {
+  .cz-service-grid,
+  .cz-insight-row {
     display: flex;
     gap: 14px;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
-    margin: 0 -20px;
+    margin: 40px -20px 0;
     padding: 4px 20px 10px;
   }
-  .cz-service-grid::-webkit-scrollbar { display: none; }
+  .cz-service-grid::-webkit-scrollbar,
+  .cz-insight-row::-webkit-scrollbar { display: none; }
   .cz-service-card { flex: 0 0 74%; scroll-snap-align: center; }
-  .cz-service-dots { display: flex; justify-content: center; gap: 8px; margin: 6px 0 0; }
-  .cz-service-dots button {
+  .cz-insight { flex: 0 0 80%; scroll-snap-align: center; }
+  /* cards in the strips must be static: no reveal transforms while scrolling */
+  .cz-service-grid .cz-service-card,
+  .cz-insight-row .cz-insight { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .cz-service-dots,
+  .cz-insight-dots {
+    display: flex; justify-content: center; gap: 8px; margin: 6px 0 0;
+  }
+  .cz-service-dots button,
+  .cz-insight-dots button {
     width: 8px; height: 8px; border-radius: 50%; border: 0; padding: 0;
     background: rgba(27,22,17,0.22); cursor: pointer;
     transition: background 0.25s ease, transform 0.25s ease;
   }
-  .cz-service-dots button.is-active { background: #B08D57; transform: scale(1.25); }
+  .cz-insight-dots button { background: rgba(255,255,255,0.25); }
+  .cz-service-dots button.is-active,
+  .cz-insight-dots button.is-active { background: #B08D57; transform: scale(1.25); }
 }
 /* Reviews note under heading */
 .cz-reviews-note {
