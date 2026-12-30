@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="/images/favicon.png" type="image/png">
 <style>
-:root{--bg:#12100d;--panel:#1c1813;--panel2:#262017;--ink:#efe8dc;--mut:#a29484;--gold:#c9a15a;--gold2:#e6c98a;--red:#e06c5b;--amber:#e0a95b;--grn:#93c583;--line:#3d332a;--shadow:0 2px 10px rgba(0,0,0,.35)}
+:root{--bg:#12100d;--panel:#1c1813;--panel2:#262017;--ink:#efe8dc;--mut:#a29484;--gold:#c9a15a;--gold2:#e6c98a;--red:#e06c5b;--amber:#e0a95b;--grn:#93c583;--line:#3d332a;--shadow:0 2px 10px rgba(0,0,0.35)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:radial-gradient(1200px 500px at 70% -10%,#221b12 0%,var(--bg) 55%) fixed;color:var(--ink);font:14px/1.55 Calibri,"Carlito","Segoe UI",Arial,sans-serif;padding:0 0 70px;-webkit-font-smoothing:antialiased}
@@ -16,17 +16,17 @@ a:hover{text-decoration:underline}
 .wrap{max-width:1320px;margin:0 auto;padding:0 22px}
 
 /* header */
-header.top{border-bottom:1px solid var(--line);background:rgba(28,24,19,.92);backdrop-filter:blur(8px);position:sticky;top:0;z-index:60;box-shadow:0 2px 14px rgba(0,0,0,.3)}
-header.top .wrap{display:flex;align-items:center;gap:20px;padding:12px 22px;flex-wrap:wrap}
+header.top{border-bottom:1px solid var(--line);background:rgba(28,24,19.92);backdrop-filter:blur(8px);position:sticky;top:0;z-index:60;box-shadow:0 2px 14px rgba(0,0,0.3)}
+header.top.wrap{display:flex;align-items:center;gap:20px;padding:12px 22px;flex-wrap:wrap}
 .brand{font-size:19px;font-weight:700;letter-spacing:.4px}
 .brand em{color:var(--gold);font-style:normal}
-.brand .tag{display:block;font-size:11px;font-weight:400;color:var(--mut);letter-spacing:1.2px;text-transform:uppercase;margin-top:1px}
+.brand.tag{display:block;font-size:11px;font-weight:400;color:var(--mut);letter-spacing:1.2px;text-transform:uppercase;margin-top:1px}
 .score-big{font-size:30px;font-weight:700;color:var(--gold2);line-height:1.1}
 .score-lbl{font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:1.1px;margin-top:2px}
 .spacer{flex:1}
 
 /* buttons */
-button{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1b1611;border:0;border-radius:7px;padding:9px 18px;font-weight:700;cursor:pointer;font-size:13px;font-family:inherit;box-shadow:0 1px 4px rgba(0,0,0,.4);transition:filter .15s,transform .1s}
+button{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1b1611;border:0;border-radius:7px;padding:9px 18px;font-weight:700;cursor:pointer;font-size:13px;font-family:inherit;box-shadow:0 1px 4px rgba(0,0,0.4);transition:filter.15s,transform.1s}
 button:hover{filter:brightness(1.08)}
 button:active{transform:translateY(1px)}
 button:disabled{opacity:.55;cursor:wait}
@@ -37,34 +37,34 @@ button.mini{padding:5px 12px;font-size:12px;border-radius:6px;font-weight:600}
 /* tabs */
 .tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin:20px 0 18px;flex-wrap:wrap}
 .tabs button{background:transparent;color:var(--mut);border:0;border-bottom:2px solid transparent;border-radius:7px 7px 0 0;padding:10px 18px;font-weight:600;font-size:13.5px;box-shadow:none}
-.tabs button:hover{color:var(--ink);background:rgba(201,161,90,.07)}
-.tabs button.on{color:var(--gold2);border-bottom-color:var(--gold);background:linear-gradient(180deg,transparent,rgba(201,161,90,.08))}
+.tabs button:hover{color:var(--ink);background:rgba(201,161,90.07)}
+.tabs button.on{color:var(--gold2);border-bottom-color:var(--gold);background:linear-gradient(180deg,transparent,rgba(201,161,90.08))}
 
 /* panels */
 .panel{background:linear-gradient(180deg,var(--panel),#1a1610);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:18px;box-shadow:var(--shadow)}
 .panel-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
 .panel-head b{font-size:15px}
 .grid{display:grid;gap:14px}
-.g4{grid-template-columns:repeat(4,1fr)} .g3{grid-template-columns:repeat(3,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
 @media(max-width:980px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
 
 /* KPI cards */
-.kpi{background:linear-gradient(180deg,var(--panel2),#221c14);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:relative;transition:transform .15s,border-color .15s,box-shadow .15s}
-.kpi:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.kpi{background:linear-gradient(180deg,var(--panel2),#221c14);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:relative;transition:transform.15s,border-color.15s,box-shadow.15s}
+.kpi:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 6px 18px rgba(0,0,0.45)}
 .kpi.clickable{cursor:pointer}
-.kpi.clickable::after{content:"view pages";position:absolute;top:12px;right:14px;font-size:10px;color:var(--mut);letter-spacing:.6px;text-transform:uppercase;opacity:0;transition:opacity .15s}
+.kpi.clickable::after{content:"view pages";position:absolute;top:12px;right:14px;font-size:10px;color:var(--mut);letter-spacing:.6px;text-transform:uppercase;opacity:0;transition:opacity.15s}
 .kpi.clickable:hover::after{opacity:1}
-.kpi .n{font-size:28px;font-weight:700;line-height:1.1}
-.kpi .l{font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:1px;margin-top:5px}
+.kpi.n{font-size:28px;font-weight:700;line-height:1.1}
+.kpi.l{font-size:10.5px;color:var(--mut);text-transform:uppercase;letter-spacing:1px;margin-top:5px}
 
 /* chips + filters */
 .chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.chip{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:20px;padding:5px 14px;font-size:12px;cursor:pointer;user-select:none;transition:all .12s}
+.chip{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:20px;padding:5px 14px;font-size:12px;cursor:pointer;user-select:none;transition:all.12s}
 .chip:hover{border-color:var(--gold);color:var(--ink)}
 .chip.on{background:var(--gold);color:#1b1611;border-color:var(--gold);font-weight:700}
 .chip.x{background:#3d1f1a;border-color:var(--red);color:var(--red);font-weight:700}
-.filterbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(201,161,90,.06);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px}
-.filterbar .flabel{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--gold2);font-weight:700}
+.filterbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:rgba(201,161,90.06);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.filterbar.flabel{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--gold2);font-weight:700}
 select,input[type=text]{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:7px;padding:7px 11px;font-size:13px;font-family:inherit}
 select:focus,input[type=text]:focus{outline:none;border-color:var(--gold)}
 
@@ -73,31 +73,31 @@ table{width:100%;border-collapse:separate;border-spacing:0;font-size:12.5px}
 th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
 th{color:var(--mut);text-transform:uppercase;font-size:10.5px;letter-spacing:.7px;cursor:pointer;white-space:nowrap;user-select:none}
 th:hover{color:var(--gold2)}
-tbody tr{transition:background .1s}
-tbody tr:hover td{background:rgba(201,161,90,.05)}
+tbody tr{transition:background.1s}
+tbody tr:hover td{background:rgba(201,161,90.05)}
 .tbl-wrap{max-height:600px;overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
 /* sticky header inside the scroll container */
-.tbl-wrap thead th{position:sticky;top:0;z-index:5;background:#241e15;border-bottom:2px solid var(--gold);box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.tbl-wrap thead th{position:sticky;top:0;z-index:5;background:#241e15;border-bottom:2px solid var(--gold);box-shadow:0 2px 6px rgba(0,0,0.4)}
 .tbl-wrap::-webkit-scrollbar{width:10px;height:10px}
 .tbl-wrap::-webkit-scrollbar-thumb{background:#4a3d2c;border-radius:6px;border:2px solid var(--panel)}
 .tbl-wrap::-webkit-scrollbar-track{background:transparent}
 
 .badge{display:inline-block;padding:2px 9px;border-radius:12px;font-size:10.5px;font-weight:700;text-transform:capitalize;white-space:nowrap}
-.b-red{background:#3d1f1a;color:var(--red)} .b-amb{background:#3d2f1a;color:var(--amber)} .b-grn{background:#20311c;color:var(--grn)} .b-mut{background:var(--panel2);color:var(--mut);border:1px solid var(--line)}
+.b-red{background:#3d1f1a;color:var(--red)}.b-amb{background:#3d2f1a;color:var(--amber)}.b-grn{background:#20311c;color:var(--grn)}.b-mut{background:var(--panel2);color:var(--mut);border:1px solid var(--line)}
 .bar{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden;min-width:60px}
 .bar i{display:block;height:100%;border-radius:3px}
-.mut{color:var(--mut)} .small{font-size:12px}
+.mut{color:var(--mut)}.small{font-size:12px}
 .prog{height:8px;background:var(--panel2);border-radius:4px;overflow:hidden;margin-top:8px}
-.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .3s}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width.3s}
 textarea{width:100%;min-height:130px;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:11px;font:12px/1.45 ui-monospace,Menlo,Consolas,monospace}
 textarea:focus{outline:none;border-color:var(--gold)}
-.sev-Critical,.sev-High{color:var(--red)} .sev-Medium{color:var(--amber)} .sev-Low{color:var(--mut)}
+.sev-Critical.sev-High{color:var(--red)}.sev-Medium{color:var(--amber)}.sev-Low{color:var(--mut)}
 .rbtn{background:var(--panel2);border:1px solid var(--line);color:var(--mut);border-radius:7px;padding:5px 13px;font-size:12px;cursor:pointer;font-weight:600;box-shadow:none}
 .rbtn:hover{color:var(--ink);border-color:var(--gold)}
 .rbtn.on{background:var(--gold);color:#1b1611;border-color:var(--gold)}
 svg text{fill:var(--mut);font-size:10px;font-family:Calibri,"Carlito",sans-serif}
 .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11.5px}
-.toast{position:fixed;bottom:22px;right:22px;background:var(--panel2);border:1px solid var(--gold);color:var(--ink);padding:13px 20px;border-radius:10px;z-index:99;max-width:420px;display:none;box-shadow:0 8px 26px rgba(0,0,0,.55);font-size:13px}
+.toast{position:fixed;bottom:22px;right:22px;background:var(--panel2);border:1px solid var(--gold);color:var(--ink);padding:13px 20px;border-radius:10px;z-index:99;max-width:420px;display:none;box-shadow:0 8px 26px rgba(0,0,0.55);font-size:13px}
 .legend{display:flex;gap:16px;font-size:12px;color:var(--mut);flex-wrap:wrap}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
 .count-pill{font-size:11px;color:var(--mut);background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:2px 10px}
@@ -105,107 +105,107 @@ svg text{fill:var(--mut);font-size:10px;font-family:Calibri,"Carlito",sans-serif
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <div class="brand">Evas <em>Designs</em><span class="tag">SEO Audit Dashboard</span></div>
-  <div><div class="score-big" id="hScore">-</div><div class="score-lbl">Site health</div></div>
-  <div><div class="score-big mut" id="hPages" style="font-size:20px">-</div><div class="score-lbl">Pages</div></div>
-  <div><div class="score-big mut" id="hDate" style="font-size:15px">-</div><div class="score-lbl">Last audit</div></div>
-  <div class="spacer"></div>
-  <button id="btnRun">Re-run audit</button>
+ <div class="brand">Evas <em>Designs</em><span class="tag">SEO Audit Dashboard</span></div>
+ <div><div class="score-big" id="hScore">-</div><div class="score-lbl">Site health</div></div>
+ <div><div class="score-big mut" id="hPages" style="font-size:20px">-</div><div class="score-lbl">Pages</div></div>
+ <div><div class="score-big mut" id="hDate" style="font-size:15px">-</div><div class="score-lbl">Last audit</div></div>
+ <div class="spacer"></div>
+ <button id="btnRun">Re-run audit</button>
 </div></header>
 <div class="wrap">
 <div class="tabs">
-  <button class="on" data-tab="overview">Overview</button>
-  <button data-tab="pages">Pages</button>
-  <button data-tab="rankings">Rankings (GSC)</button>
-  <button data-tab="snapshots">Snapshots</button>
+ <button class="on" data-tab="overview">Overview</button>
+ <button data-tab="pages">Pages</button>
+ <button data-tab="rankings">Rankings (GSC)</button>
+ <button data-tab="snapshots">Snapshots</button>
 </div>
 
 <div id="tab-overview">
-  <div class="grid g4" id="kpis"></div>
-  <div class="panel">
-    <div class="panel-head">
-      <b>Health trend</b>
-      <span class="count-pill" id="trendCount"></span>
-      <span class="spacer"></span>
-      <span class="legend" id="trendLegend"></span>
-      <button class="rbtn" data-range="7D">7 days</button>
-      <button class="rbtn on" data-range="28D">28 days</button>
-      <button class="rbtn" data-range="30M">30 months</button>
-      <button class="mini ghost" id="dlOverview">Download dump</button>
-    </div>
-    <div id="trendChart"></div>
-  </div>
-  <div class="grid g2">
-    <div class="panel"><div class="panel-head"><b>By page type</b></div><div id="byType"></div></div>
-    <div class="panel"><div class="panel-head"><b>By area cluster</b></div><div id="byCluster"></div></div>
-  </div>
-  <div class="panel"><div class="panel-head"><b>Issues found (current snapshot)</b><span class="count-pill" id="issueCount"></span></div><div id="issueList" class="small mut">Run an audit to populate.</div></div>
+ <div class="grid g4" id="kpis"></div>
+ <div class="panel">
+ <div class="panel-head">
+ <b>Health trend</b>
+ <span class="count-pill" id="trendCount"></span>
+ <span class="spacer"></span>
+ <span class="legend" id="trendLegend"></span>
+ <button class="rbtn" data-range="7D">7 days</button>
+ <button class="rbtn on" data-range="28D">28 days</button>
+ <button class="rbtn" data-range="30M">30 months</button>
+ <button class="mini ghost" id="dlOverview">Download dump</button>
+ </div>
+ <div id="trendChart"></div>
+ </div>
+ <div class="grid g2">
+ <div class="panel"><div class="panel-head"><b>By page type</b></div><div id="byType"></div></div>
+ <div class="panel"><div class="panel-head"><b>By area cluster</b></div><div id="byCluster"></div></div>
+ </div>
+ <div class="panel"><div class="panel-head"><b>Issues found (current snapshot)</b><span class="count-pill" id="issueCount"></span></div><div id="issueList" class="small mut">Run an audit to populate.</div></div>
 </div>
 
 <div id="tab-pages" style="display:none">
-  <div class="panel">
-    <div class="chips" style="gap:14px">
-      <span class="mut small">TYPE</span><span id="fType"></span>
-      <span class="mut small">INTENT</span><span id="fIntent"></span>
-      <span class="mut small">AREA</span><select id="fCluster"><option value="">All clusters</option></select>
-      <input type="text" id="fSearch" placeholder="Search URL / title..." style="min-width:220px">
-      <span class="chip" id="fIssuesOnly">Issues only</span>
-      <span class="spacer"></span>
-      <button class="mini ghost" id="dlPages">Download dump</button>
-    </div>
-  </div>
-  <div class="filterbar" id="issueBar" style="display:none">
-    <span class="flabel">Issue filter</span>
-    <span class="chip on" id="issueChip"></span>
-    <span class="chip x" id="issueClear">Clear</span>
-    <span class="mut small" id="issueHint"></span>
-  </div>
-  <div class="tbl-wrap"><table id="pageTable">
-    <thead><tr>
-      <th data-k="url">Page</th><th data-k="type">Type</th><th data-k="intent">Intent</th><th data-k="cluster">Area</th>
-      <th data-k="score">Score</th><th data-k="words">Words</th><th data-k="title_len">Title</th><th data-k="desc_len">Desc</th>
-      <th data-k="h1_count">H1</th><th data-k="img_missing_alt">Alt</th><th>Issues</th>
-    </tr></thead>
-    <tbody id="pageRows"></tbody>
-  </table></div>
-  <p class="mut small" id="pageCount" style="margin-top:8px"></p>
+ <div class="panel">
+ <div class="chips" style="gap:14px">
+ <span class="mut small">TYPE</span><span id="fType"></span>
+ <span class="mut small">INTENT</span><span id="fIntent"></span>
+ <span class="mut small">AREA</span><select id="fCluster"><option value="">All clusters</option></select>
+ <input type="text" id="fSearch" placeholder="Search URL / title." style="min-width:220px">
+ <span class="chip" id="fIssuesOnly">Issues only</span>
+ <span class="spacer"></span>
+ <button class="mini ghost" id="dlPages">Download dump</button>
+ </div>
+ </div>
+ <div class="filterbar" id="issueBar" style="display:none">
+ <span class="flabel">Issue filter</span>
+ <span class="chip on" id="issueChip"></span>
+ <span class="chip x" id="issueClear">Clear</span>
+ <span class="mut small" id="issueHint"></span>
+ </div>
+ <div class="tbl-wrap"><table id="pageTable">
+ <thead><tr>
+ <th data-k="url">Page</th><th data-k="type">Type</th><th data-k="intent">Intent</th><th data-k="cluster">Area</th>
+ <th data-k="score">Score</th><th data-k="words">Words</th><th data-k="title_len">Title</th><th data-k="desc_len">Desc</th>
+ <th data-k="h1_count">H1</th><th data-k="img_missing_alt">Alt</th><th>Issues</th>
+ </tr></thead>
+ <tbody id="pageRows"></tbody>
+ </table></div>
+ <p class="mut small" id="pageCount" style="margin-top:8px"></p>
 </div>
 
 <div id="tab-rankings" style="display:none">
-  <div class="grid g2">
-    <div class="panel">
-      <b>Import GSC export</b>
-      <p class="mut small" style="margin:6px 0 10px">In Search Console: Performance &rarr; set date range &rarr; Export (CSV). Paste the file contents below. Repeat monthly to build history (30-month view needs ~30 imports). GSC exports are capped at 1000 rows.</p>
-      <textarea id="gscPaste" placeholder="Date,Query,Page,Clicks,Impressions,CTR,Position&#10;2026-12-01,interior designer gurgaon,https://evasdesigns.in/,3,120,2.5%,18.4&#10;..."></textarea>
-      <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
-        <button id="btnGscImport">Import</button><span class="mut small" id="gscMsg"></span>
-      </div>
-    </div>
-    <div class="panel">
-      <div class="panel-head"><b>Imported files</b><span class="spacer"></span><button class="mini ghost" id="dlRanks">Download dump</button></div>
-      <div id="gscFiles" class="small" style="margin-top:6px">None yet.</div>
-    </div>
-  </div>
-  <div class="panel">
-    <div class="panel-head">
-      <b>Position</b>
-      <span class="spacer"></span>
-      <select id="rkMode"><option value="page">By page</option><option value="query">By keyword</option></select>
-      <select id="rkTarget" style="min-width:280px"><option value="">Select page / keyword</option></select>
-      <button class="rbtn on" data-rk="7D">7 days</button>
-      <button class="rbtn" data-rk="28D">28 days</button>
-      <button class="rbtn" data-rk="30M">30 months</button>
-    </div>
-    <div id="rkChart"></div>
-    <div id="rkBars"></div>
-  </div>
+ <div class="grid g2">
+ <div class="panel">
+ <b>Import GSC export</b>
+ <p class="mut small" style="margin:6px 0 10px">In Search Console: Performance &rarr; set date range &rarr; Export (CSV). Paste the file contents below. Repeat monthly to build history (30-month view needs ~30 imports). GSC exports are capped at 1000 rows.</p>
+ <textarea id="gscPaste" placeholder="Date,Query,Page,Clicks,Impressions,CTR,Position&#10;2026-12-01,interior designer gurgaon,https://evasdesigns.in/,3,120,2.5%,18.4&#10;."></textarea>
+ <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
+ <button id="btnGscImport">Import</button><span class="mut small" id="gscMsg"></span>
+ </div>
+ </div>
+ <div class="panel">
+ <div class="panel-head"><b>Imported files</b><span class="spacer"></span><button class="mini ghost" id="dlRanks">Download dump</button></div>
+ <div id="gscFiles" class="small" style="margin-top:6px">None yet.</div>
+ </div>
+ </div>
+ <div class="panel">
+ <div class="panel-head">
+ <b>Position</b>
+ <span class="spacer"></span>
+ <select id="rkMode"><option value="page">By page</option><option value="query">By keyword</option></select>
+ <select id="rkTarget" style="min-width:280px"><option value="">Select page / keyword</option></select>
+ <button class="rbtn on" data-rk="7D">7 days</button>
+ <button class="rbtn" data-rk="28D">28 days</button>
+ <button class="rbtn" data-rk="30M">30 months</button>
+ </div>
+ <div id="rkChart"></div>
+ <div id="rkBars"></div>
+ </div>
 </div>
 
 <div id="tab-snapshots" style="display:none">
-  <div class="panel"><div class="panel-head"><b>Saved audits</b> <span class="mut small">one per re-run; history powers the trend graphs</span><span class="spacer"></span><button class="mini ghost" id="dlSnaps">Download dump</button></div>
-    <div class="tbl-wrap" style="max-height:none"><table><thead><tr><th>Date</th><th>Pages</th><th>Avg score</th><th>HTTP errors</th><th>Broken links</th><th>Thin</th><th></th></tr></thead>
-    <tbody id="snapRows"></tbody></table></div>
-  </div>
+ <div class="panel"><div class="panel-head"><b>Saved audits</b> <span class="mut small">one per re-run; history powers the trend graphs</span><span class="spacer"></span><button class="mini ghost" id="dlSnaps">Download dump</button></div>
+ <div class="tbl-wrap" style="max-height:none"><table><thead><tr><th>Date</th><th>Pages</th><th>Avg score</th><th>HTTP errors</th><th>Broken links</th><th>Thin</th><th></th></tr></thead>
+ <tbody id="snapRows"></tbody></table></div>
+ </div>
 </div>
 </div>
 <div class="toast" id="toast"></div>
@@ -216,18 +216,18 @@ let TOKEN=localStorage.getItem('evas_audit_token')||'';
 let SNAP=null,INDEX=[],RANGE='28D',RKRANGE='7D',SORTK='score',SORTD=1;
 const FILT={type:new Set(),intent:new Set(),cluster:'',q:'',issuesOnly:false,issue:null};
 const ISSUE_PREDS={
-  score:{label:'low score (<75)',fn:p=>p.score<75},
-  http:{label:'HTTP errors',fn:p=>p.status!==200},
-  title:{label:'titles over 65 chars',fn:p=>p.title_len>65},
-  desc:{label:'descriptions over 160 chars',fn:p=>p.desc_len>160},
-  thin:{label:'thin pages (<800 words)',fn:p=>p.words<800},
-  schema:{label:'pages with no schema',fn:p=>!(p.schema_types&&p.schema_types.length)},
-  alt:{label:'images missing alt',fn:p=>p.img_missing_alt>0},
+ score:{label:'low score (<75)',fn:p=>p.score<75},
+ http:{label:'HTTP errors',fn:p=>p.status!==200},
+ title:{label:'titles over 65 chars',fn:p=>p.title_len>65},
+ desc:{label:'descriptions over 160 chars',fn:p=>p.desc_len>160},
+ thin:{label:'thin pages (<800 words)',fn:p=>p.words<800},
+ schema:{label:'pages with no schema',fn:p=>!(p.schema_types&&p.schema_types.length)},
+ alt:{label:'images missing alt',fn:p=>p.img_missing_alt>0},
 };
 const ISSUE_HINTS={score:'sorted worst first',http:'sorted worst first',title:'click Title column to sort by length',desc:'click Desc column to sort by length',thin:'click Words column to sort',schema:'',alt:''};
 
 function toast(m,ok=true){const t=document.getElementById('toast');t.textContent=m;t.style.borderColor=ok?'var(--gold)':'var(--red)';t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',5000)}
-async function api(params,opts={}){const u=API+'?'+new URLSearchParams(params);const r=await fetch(u,{...opts,headers:{'X-Audit-Token':TOKEN}});const d=await r.json();if(!d.ok)throw new Error(d.error||('HTTP '+r.status));return d}
+async function api(params,opts={}){const u=API+'?'+new URLSearchParams(params);const r=await fetch(u,{.opts,headers:{'X-Audit-Token':TOKEN}});const d=await r.json();if(!d.ok)throw new Error(d.error||('HTTP '+r.status));return d}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function fmtDate(t){return new Date(t*1000).toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'})}
 function sevBadge(s){const c=s>=90?'b-grn':s>=75?'b-amb':'b-red';return `<span class="badge ${c}">${s}</span>`}
@@ -235,137 +235,137 @@ function scoreColor(s){return s>=90?'var(--grn)':s>=75?'var(--amber)':'var(--red
 
 /* ---------- CSV download ---------- */
 function downloadCSV(name,header,rows){
-  const cell=v=>{v=String(v==null?'':v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
-  const csv=[header.map(cell).join(',')].concat(rows.map(r=>r.map(cell).join(','))).join('\n');
-  const a=document.createElement('a');
-  a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
-  a.download=name;a.click();URL.revokeObjectURL(a.href);
-  toast('Downloaded '+name);
+ const cell=v=>{v=String(v==null?'':v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+ const csv=[header.map(cell).join(',')].concat(rows.map(r=>r.map(cell).join(','))).join('\n');
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
+ a.download=name;a.click();URL.revokeObjectURL(a.href);
+ toast('Downloaded '+name);
 }
 
 /* ---------- SVG charts ---------- */
 function lineChart(el,series,{h=260,ymin=0,ymax=null,ylabel=''}={}){
-  const W=el.clientWidth||900,H=h,P={l:46,r:14,t:14,b:26};
-  let xs=[],ys=[];series.forEach(s=>s.pts.forEach(p=>{xs.push(p.x);ys.push(p.y)}));
-  if(!xs.length){el.innerHTML='<p class="mut small">No data yet. Re-run the audit monthly to build history.</p>';return}
-  const xMin=Math.min(...xs),xMax=Math.max(...xs);
-  const yMax=(ymax!==null&&ymax!==undefined)?ymax:(Math.max(...ys)*1.15||1),yMin=ymin;
-  const X=x=>P.l+(xMax===xMin?0.5:(x-xMin)/(xMax-xMin))*(W-P.l-P.r);
-  const Y=y=>H-P.b-(y-yMin)/(yMax-yMin||1)*(H-P.t-P.b);
-  let g=`<svg viewBox="0 0 ${W} ${H}" style="width:100%">`;
-  for(let i=0;i<=4;i++){const yv=yMin+(yMax-yMin)*i/4;const yy=Y(yv);g+=`<line x1="${P.l}" y1="${yy}" x2="${W-P.r}" y2="${yy}" stroke="var(--line)" stroke-width="1"/><text x="${P.l-6}" y="${yy+3}" text-anchor="end">${Math.round(yv*10)/10}</text>`}
-  g+=`<text x="8" y="12" class="mut">${esc(ylabel)}</text>`;
-  const ticks=5;for(let i=0;i<=ticks;i++){const xv=xMin+(xMax-xMin)*i/ticks;g+=`<text x="${X(xv)}" y="${H-8}" text-anchor="middle">${new Date(xv*1000).toLocaleDateString('en-IN',{day:'2-digit',month:'short'})}</text>`}
-  series.forEach(s=>{
-    if(!s.pts.length)return;
-    const path=s.pts.map((p,i)=>(i?'L':'M')+X(p.x).toFixed(1)+','+Y(p.y).toFixed(1)).join(' ');
-    g+=`<path d="${path}" fill="none" stroke="${s.color}" stroke-width="2"/>`;
-    s.pts.forEach(p=>{g+=`<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="2.5" fill="${s.color}"/>`});
-  });
-  el.innerHTML=g+'</svg>';
+ const W=el.clientWidth||900,H=h,P={l:46,r:14,t:14,b:26};
+ let xs=[],ys=[];series.forEach(s=>s.pts.forEach(p=>{xs.push(p.x);ys.push(p.y)}));
+ if(!xs.length){el.innerHTML='<p class="mut small">No data yet. Re-run the audit monthly to build history.</p>';return}
+ const xMin=Math.min(.xs),xMax=Math.max(.xs);
+ const yMax=(ymax!==null&&ymax!==undefined)?ymax:(Math.max(.ys)*1.15||1),yMin=ymin;
+ const X=x=>P.l+(xMax===xMin?0.5:(x-xMin)/(xMax-xMin))*(W-P.l-P.r);
+ const Y=y=>H-P.b-(y-yMin)/(yMax-yMin||1)*(H-P.t-P.b);
+ let g=`<svg viewBox="0 0 ${W} ${H}" style="width:100%">`;
+ for(let i=0;i<=4;i++){const yv=yMin+(yMax-yMin)*i/4;const yy=Y(yv);g+=`<line x1="${P.l}" y1="${yy}" x2="${W-P.r}" y2="${yy}" stroke="var(--line)" stroke-width="1"/><text x="${P.l-6}" y="${yy+3}" text-anchor="end">${Math.round(yv*10)/10}</text>`}
+ g+=`<text x="8" y="12" class="mut">${esc(ylabel)}</text>`;
+ const ticks=5;for(let i=0;i<=ticks;i++){const xv=xMin+(xMax-xMin)*i/ticks;g+=`<text x="${X(xv)}" y="${H-8}" text-anchor="middle">${new Date(xv*1000).toLocaleDateString('en-IN',{day:'2-digit',month:'short'})}</text>`}
+ series.forEach(s=>{
+ if(!s.pts.length)return;
+ const path=s.pts.map((p,i)=>(i?'L':'M')+X(p.x).toFixed(1)+','+Y(p.y).toFixed(1)).join(' ');
+ g+=`<path d="${path}" fill="none" stroke="${s.color}" stroke-width="2"/>`;
+ s.pts.forEach(p=>{g+=`<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="2.5" fill="${s.color}"/>`});
+ });
+ el.innerHTML=g+'</svg>';
 }
 function barChart(el,rows,{h=200}={}){
-  const W=el.clientWidth||900,H=h,P={l:46,r:14,t:14,b:52};
-  if(!rows.length){el.innerHTML='<p class="mut small">No data yet.</p>';return}
-  const yMax=(Math.max(...rows.map(r=>r.v))*1.15)||1;
-  const X=i=>P.l+i*(W-P.l-P.r)/rows.length;
-  const bw=(W-P.l-P.r)/rows.length*0.6;
-  let g=`<svg viewBox="0 0 ${W} ${H}" style="width:100%">`;
-  rows.forEach((r,i)=>{const bh=(r.v/yMax)*(H-P.t-P.b);const y=H-P.b-bh;
-    g+=`<rect x="${X(i)}" y="${y}" width="${bw}" height="${bh}" fill="${r.color||'var(--gold)'}"><title>${esc(r.label)}: ${r.v}</title></rect>`;
-    g+=`<text x="${X(i)+bw/2}" y="${H-38}" text-anchor="end" transform="rotate(-38 ${X(i)+bw/2} ${H-38})">${esc(r.label.length>22?r.label.slice(0,21)+'…':r.label)}</text>`;
-    g+=`<text x="${X(i)+bw/2}" y="${y-4}" text-anchor="middle">${r.v}</text>`});
-  el.innerHTML=g+'</svg>';
+ const W=el.clientWidth||900,H=h,P={l:46,r:14,t:14,b:52};
+ if(!rows.length){el.innerHTML='<p class="mut small">No data yet.</p>';return}
+ const yMax=(Math.max(.rows.map(r=>r.v))*1.15)||1;
+ const X=i=>P.l+i*(W-P.l-P.r)/rows.length;
+ const bw=(W-P.l-P.r)/rows.length*0.6;
+ let g=`<svg viewBox="0 0 ${W} ${H}" style="width:100%">`;
+ rows.forEach((r,i)=>{const bh=(r.v/yMax)*(H-P.t-P.b);const y=H-P.b-bh;
+ g+=`<rect x="${X(i)}" y="${y}" width="${bw}" height="${bh}" fill="${r.color||'var(--gold)'}"><title>${esc(r.label)}: ${r.v}</title></rect>`;
+ g+=`<text x="${X(i)+bw/2}" y="${H-38}" text-anchor="end" transform="rotate(-38 ${X(i)+bw/2} ${H-38})">${esc(r.label.length>22?r.label.slice(0,21)+'…':r.label)}</text>`;
+ g+=`<text x="${X(i)+bw/2}" y="${y-4}" text-anchor="middle">${r.v}</text>`});
+ el.innerHTML=g+'</svg>';
 }
 
 /* ---------- data load ---------- */
 async function boot(){
-  const s=await api({action:'status'});INDEX=s.snapshots||[];
-  renderSnapList();
-  const lastId=s.last?s.last.id:null;
-  if(lastId){await loadSnapshotById(lastId)}else{
-    document.getElementById('hScore').textContent='-';
-  }
-  await loadGscList();
+ const s=await api({action:'status'});INDEX=s.snapshots||[];
+ renderSnapList();
+ const lastId=s.last?s.last.id:null;
+ if(lastId){await loadSnapshotById(lastId)}else{
+ document.getElementById('hScore').textContent='-';
+ }
+ await loadGscList();
 }
 async function loadSnapshotById(id){
-  const d=await api({action:'get',id});SNAP=d.snapshot;
-  renderAll();
+ const d=await api({action:'get',id});SNAP=d.snapshot;
+ renderAll();
 }
 function renderAll(){
-  const a=SNAP.aggregates;
-  document.getElementById('hScore').textContent=a.avg_score;
-  document.getElementById('hScore').style.color=scoreColor(a.avg_score);
-  document.getElementById('hPages').textContent=a.pages;
-  document.getElementById('hDate').textContent=fmtDate(SNAP.t);
-  const K=[
-    {k:'score',l:'Pages below 75 score',v:a.pages_below_75!=null?a.pages_below_75:SNAP.pages.filter(p=>p.score<75).length},
-    {k:'http',l:'HTTP errors',v:a.http_errors},
-    {k:'title',l:'Titles >65 chars',v:a.title_over},
-    {k:'desc',l:'Descriptions >160',v:a.desc_over},
-    {k:'thin',l:'Thin pages <800w',v:a.thin},
-    {k:'schema',l:'No schema',v:a.no_schema},
-    {k:'alt',l:'Imgs missing alt',v:a.missing_alt},
-    {k:'broken',l:'Broken links',v:a.broken_links.length},
-  ];
-  document.getElementById('kpis').innerHTML=K.map(({k,l,v})=>{
-    const bad=typeof v==='number'&&v>0&&['http','broken'].includes(k);
-    return `<div class="kpi clickable" data-issue="${k}"><div class="n" style="color:${bad?'var(--red)':k==='score'&&v>0?'var(--amber)':'inherit'}">${v}</div><div class="l">${l}</div></div>`;
-  }).join('');
-  renderIssueList();renderChips();renderTable();renderBars();renderTrend();
+ const a=SNAP.aggregates;
+ document.getElementById('hScore').textContent=a.avg_score;
+ document.getElementById('hScore').style.color=scoreColor(a.avg_score);
+ document.getElementById('hPages').textContent=a.pages;
+ document.getElementById('hDate').textContent=fmtDate(SNAP.t);
+ const K=[
+ {k:'score',l:'Pages below 75 score',v:a.pages_below_75!=null?a.pages_below_75:SNAP.pages.filter(p=>p.score<75).length},
+ {k:'http',l:'HTTP errors',v:a.http_errors},
+ {k:'title',l:'Titles >65 chars',v:a.title_over},
+ {k:'desc',l:'Descriptions >160',v:a.desc_over},
+ {k:'thin',l:'Thin pages <800w',v:a.thin},
+ {k:'schema',l:'No schema',v:a.no_schema},
+ {k:'alt',l:'Imgs missing alt',v:a.missing_alt},
+ {k:'broken',l:'Broken links',v:a.broken_links.length},
+ ];
+ document.getElementById('kpis').innerHTML=K.map(({k,l,v})=>{
+ const bad=typeof v==='number'&&v>0&&['http','broken'].includes(k);
+ return `<div class="kpi clickable" data-issue="${k}"><div class="n" style="color:${bad?'var(--red)':k==='score'&&v>0?'var(--amber)':'inherit'}">${v}</div><div class="l">${l}</div></div>`;
+ }).join('');
+ renderIssueList();renderChips();renderTable();renderBars();renderTrend();
 }
 function renderIssueList(){
-  const bad=SNAP.pages.filter(p=>p.issues.length||p.status!==200);
-  document.getElementById('issueCount').textContent=bad.length+' pages';
-  if(!bad.length){document.getElementById('issueList').innerHTML='<span class="badge b-grn">No issues found</span>';return}
-  document.getElementById('issueList').innerHTML='<div class="tbl-wrap" style="max-height:380px"><table><thead><tr><th>Page</th><th>Issues</th></tr></thead><tbody>'+
-    bad.sort((a,b)=>a.score-b.score).slice(0,100).map(p=>`<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url.replace('https://evasdesigns.in','')||'/')}</a></td><td class="mut">${esc(p.issues.join('; '))||'HTTP '+p.status}</td></tr>`).join('')+'</tbody></table></div>'+(bad.length>100?`<p class="mut small" style="margin-top:6px">...and ${bad.length-100} more</p>`:'');
+ const bad=SNAP.pages.filter(p=>p.issues.length||p.status!==200);
+ document.getElementById('issueCount').textContent=bad.length+' pages';
+ if(!bad.length){document.getElementById('issueList').innerHTML='<span class="badge b-grn">No issues found</span>';return}
+ document.getElementById('issueList').innerHTML='<div class="tbl-wrap" style="max-height:380px"><table><thead><tr><th>Page</th><th>Issues</th></tr></thead><tbody>'+
+ bad.sort((a,b)=>a.score-b.score).slice(0,100).map(p=>`<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url.replace('https://evasdesigns.in','')||'/')}</a></td><td class="mut">${esc(p.issues.join('; '))||'HTTP '+p.status}</td></tr>`).join('')+'</tbody></table></div>'+(bad.length>100?`<p class="mut small" style="margin-top:6px">.and ${bad.length-100} more</p>`:'');
 }
 function renderBars(){
-  const mk=(obj)=>Object.entries(obj||{}).map(([k,v])=>({label:k,v:v.avg,color:scoreColor(v.avg)}));
-  barChart(document.getElementById('byType'),mk(SNAP.aggregates.by_type));
-  barChart(document.getElementById('byCluster'),mk(SNAP.aggregates.by_cluster));
+ const mk=(obj)=>Object.entries(obj||{}).map(([k,v])=>({label:k,v:v.avg,color:scoreColor(v.avg)}));
+ barChart(document.getElementById('byType'),mk(SNAP.aggregates.by_type));
+ barChart(document.getElementById('byCluster'),mk(SNAP.aggregates.by_cluster));
 }
 function renderTrend(){
-  const pts=INDEX.map(s=>({x:s.t,y:s.avg_score}));
-  const broken=INDEX.map(s=>({x:s.t,y:s.broken}));
-  document.getElementById('trendLegend').innerHTML=`<span><i style="background:var(--gold2)"></i>Avg score</span><span><i style="background:var(--red)"></i>Broken links</span>`;
-  document.getElementById('trendCount').textContent=INDEX.length+' snapshots';
-  const now=Date.now()/1000,span=RANGE==='7D'?7*86400:RANGE==='28D'?28*86400:30*30.4*86400;
-  const cut=now-span;
-  const f=pts.filter(p=>p.x>=cut),fb=broken.filter(p=>p.x>=cut);
-  lineChart(document.getElementById('trendChart'),[
-    {pts:f,color:'var(--gold2)'},{pts:fb,color:'var(--red)'}
-  ],{ymax:110,ylabel:'score / broken'});
+ const pts=INDEX.map(s=>({x:s.t,y:s.avg_score}));
+ const broken=INDEX.map(s=>({x:s.t,y:s.broken}));
+ document.getElementById('trendLegend').innerHTML=`<span><i style="background:var(--gold2)"></i>Avg score</span><span><i style="background:var(--red)"></i>Broken links</span>`;
+ document.getElementById('trendCount').textContent=INDEX.length+' snapshots';
+ const now=Date.now()/1000,span=RANGE==='7D'?7*86400:RANGE==='28D'?28*86400:30*30.4*86400;
+ const cut=now-span;
+ const f=pts.filter(p=>p.x>=cut),fb=broken.filter(p=>p.x>=cut);
+ lineChart(document.getElementById('trendChart'),[
+ {pts:f,color:'var(--gold2)'},{pts:fb,color:'var(--red)'}
+ ],{ymax:110,ylabel:'score / broken'});
 }
 
 /* ---------- KPI card clicks ---------- */
 document.getElementById('kpis').addEventListener('click',e=>{
-  const k=e.target.closest('.kpi');if(!k||!SNAP)return;
-  const key=k.dataset.issue;
-  if(key==='broken'){
-    const bl=SNAP.aggregates.broken_links;
-    document.getElementById('issueList').innerHTML=bl.length
-      ?'<table><thead><tr><th>Broken URL</th></tr></thead><tbody>'+bl.map(u=>`<tr><td><a href="${esc(u)}" target="_blank" rel="noopener" class="mono" style="color:var(--red)">${esc(u.replace('https://evasdesigns.in',''))}</a></td></tr>`).join('')+'</tbody></table>'
-      :'<span class="badge b-grn">No broken links</span>';
-    document.getElementById('issueList').scrollIntoView({behavior:'smooth',block:'center'});
-    return;
-  }
-  applyIssueFilter(key);
+ const k=e.target.closest('.kpi');if(!k||!SNAP)return;
+ const key=k.dataset.issue;
+ if(key==='broken'){
+ const bl=SNAP.aggregates.broken_links;
+ document.getElementById('issueList').innerHTML=bl.length
+ ?'<table><thead><tr><th>Broken URL</th></tr></thead><tbody>'+bl.map(u=>`<tr><td><a href="${esc(u)}" target="_blank" rel="noopener" class="mono" style="color:var(--red)">${esc(u.replace('https://evasdesigns.in',''))}</a></td></tr>`).join('')+'</tbody></table>'
+ :'<span class="badge b-grn">No broken links</span>';
+ document.getElementById('issueList').scrollIntoView({behavior:'smooth',block:'center'});
+ return;
+ }
+ applyIssueFilter(key);
 });
 function applyIssueFilter(key){
-  FILT.issue=key;
-  document.getElementById('issueBar').style.display='flex';
-  document.getElementById('issueChip').textContent=ISSUE_PREDS[key].label;
-  document.getElementById('issueHint').textContent=ISSUE_HINTS[key]||'';
-  document.querySelector('[data-tab="pages"]').click();
-  if(key==='score'||key==='http'){SORTK='score';SORTD=1}else if(key==='title'){SORTK='title_len';SORTD=-1}else if(key==='desc'){SORTK='desc_len';SORTD=-1}else if(key==='thin'){SORTK='words';SORTD=1}
-  renderTable();
+ FILT.issue=key;
+ document.getElementById('issueBar').style.display='flex';
+ document.getElementById('issueChip').textContent=ISSUE_PREDS[key].label;
+ document.getElementById('issueHint').textContent=ISSUE_HINTS[key]||'';
+ document.querySelector('[data-tab="pages"]').click();
+ if(key==='score'||key==='http'){SORTK='score';SORTD=1}else if(key==='title'){SORTK='title_len';SORTD=-1}else if(key==='desc'){SORTK='desc_len';SORTD=-1}else if(key==='thin'){SORTK='words';SORTD=1}
+ renderTable();
 }
 function clearIssueFilter(){
-  FILT.issue=null;
-  document.getElementById('issueBar').style.display='none';
-  renderTable();
+ FILT.issue=null;
+ document.getElementById('issueBar').style.display='none';
+ renderTable();
 }
 document.getElementById('issueClear').addEventListener('click',clearIssueFilter);
 document.getElementById('issueChip').addEventListener('click',clearIssueFilter);
@@ -374,171 +374,171 @@ document.getElementById('issueChip').addEventListener('click',clearIssueFilter);
 const TYPES=['architecture','interior','construction','renovation','other'];
 const INTENTS=['transactional','commercial','informational','utility'];
 function renderChips(){
-  const mk=(list,el,set,key)=>{document.getElementById(el).innerHTML=list.map(v=>`<span class="chip${set.has(v)?' on':''}" data-k="${key}" data-v="${v}">${v}</span>`).join('')};
-  mk(TYPES,'fType',FILT.type,'type');mk(INTENTS,'fIntent',FILT.intent,'intent');
-  const clusters=[...new Set(SNAP.pages.map(p=>p.cluster))].sort();
-  const sel=document.getElementById('fCluster');
-  sel.innerHTML='<option value="">All clusters</option>'+clusters.map(c=>`<option ${FILT.cluster===c?'selected':''}>${c}</option>`).join('');
+ const mk=(list,el,set,key)=>{document.getElementById(el).innerHTML=list.map(v=>`<span class="chip${set.has(v)?' on':''}" data-k="${key}" data-v="${v}">${v}</span>`).join('')};
+ mk(TYPES,'fType',FILT.type,'type');mk(INTENTS,'fIntent',FILT.intent,'intent');
+ const clusters=[.new Set(SNAP.pages.map(p=>p.cluster))].sort();
+ const sel=document.getElementById('fCluster');
+ sel.innerHTML='<option value="">All clusters</option>'+clusters.map(c=>`<option ${FILT.cluster===c?'selected':''}>${c}</option>`).join('');
 }
 function filtered(){
-  return SNAP.pages.filter(p=>
-    (!FILT.type.size||FILT.type.has(p.type))&&
-    (!FILT.intent.size||FILT.intent.has(p.intent))&&
-    (!FILT.cluster||p.cluster===FILT.cluster)&&
-    (!FILT.issuesOnly||p.issues.length||p.status!==200)&&
-    (!FILT.issue||ISSUE_PREDS[FILT.issue].fn(p))&&
-    (!FILT.q||p.url.includes(FILT.q)||(p.title||'').toLowerCase().includes(FILT.q.toLowerCase())));
+ return SNAP.pages.filter(p=>
+ (!FILT.type.size||FILT.type.has(p.type))&&
+ (!FILT.intent.size||FILT.intent.has(p.intent))&&
+ (!FILT.cluster||p.cluster===FILT.cluster)&&
+ (!FILT.issuesOnly||p.issues.length||p.status!==200)&&
+ (!FILT.issue||ISSUE_PREDS[FILT.issue].fn(p))&&
+ (!FILT.q||p.url.includes(FILT.q)||(p.title||'').toLowerCase().includes(FILT.q.toLowerCase())));
 }
 function renderTable(){
-  if(!SNAP)return;
-  const rows=filtered().sort((a,b)=>{const x=a[SORTK],y=b[SORTK];return(x<y?-1:x>y?1:0)*SORTD});
-  document.getElementById('pageRows').innerHTML=rows.map(p=>`<tr>
-    <td><a href="${esc(p.url)}" target="_blank" rel="noopener" class="mono">${esc(p.url.replace('https://evasdesigns.in','')||'/')}</a><div class="mut small">${esc(p.title||'')}</div></td>
-    <td><span class="badge b-mut">${p.type}</span></td><td><span class="badge ${p.intent==='transactional'?'b-grn':p.intent==='commercial'?'b-amb':'b-mut'}">${p.intent}</span></td>
-    <td class="small mut">${p.cluster}</td><td>${sevBadge(p.score)}</td>
-    <td class="${p.words<800?'sev-Medium':''}">${p.words}</td>
-    <td class="${p.title_len>65?'sev-Medium':''}">${p.title_len||'-'}</td>
-    <td class="${p.desc_len>160?'sev-Low':''}">${p.desc_len||'-'}</td>
-    <td class="${p.h1_count!==1?'sev-High':''}">${p.h1_count}</td>
-    <td class="${p.img_missing_alt?'sev-Medium':''}">${p.img_missing_alt||''}</td>
-    <td class="small mut">${esc(p.issues.join('; '))}</td></tr>`).join('');
-  document.getElementById('pageCount').textContent=rows.length+' of '+SNAP.pages.length+' pages';
+ if(!SNAP)return;
+ const rows=filtered().sort((a,b)=>{const x=a[SORTK],y=b[SORTK];return(x<y?-1:x>y?1:0)*SORTD});
+ document.getElementById('pageRows').innerHTML=rows.map(p=>`<tr>
+ <td><a href="${esc(p.url)}" target="_blank" rel="noopener" class="mono">${esc(p.url.replace('https://evasdesigns.in','')||'/')}</a><div class="mut small">${esc(p.title||'')}</div></td>
+ <td><span class="badge b-mut">${p.type}</span></td><td><span class="badge ${p.intent==='transactional'?'b-grn':p.intent==='commercial'?'b-amb':'b-mut'}">${p.intent}</span></td>
+ <td class="small mut">${p.cluster}</td><td>${sevBadge(p.score)}</td>
+ <td class="${p.words<800?'sev-Medium':''}">${p.words}</td>
+ <td class="${p.title_len>65?'sev-Medium':''}">${p.title_len||'-'}</td>
+ <td class="${p.desc_len>160?'sev-Low':''}">${p.desc_len||'-'}</td>
+ <td class="${p.h1_count!==1?'sev-High':''}">${p.h1_count}</td>
+ <td class="${p.img_missing_alt?'sev-Medium':''}">${p.img_missing_alt||''}</td>
+ <td class="small mut">${esc(p.issues.join('; '))}</td></tr>`).join('');
+ document.getElementById('pageCount').textContent=rows.length+' of '+SNAP.pages.length+' pages';
 }
 
 /* ---------- downloads ---------- */
 document.getElementById('dlOverview').addEventListener('click',()=>{
-  if(!SNAP){toast('Run an audit first',false);return}
-  const a=SNAP.aggregates;
-  const rows=[
-    ['snapshot id',SNAP.id],['date',fmtDate(SNAP.t)],['pages',a.pages],['avg score',a.avg_score],
-    ['http errors',a.http_errors],['titles over 65',a.title_over],['descs over 160',a.desc_over],
-    ['thin pages',a.thin],['no schema',a.no_schema],['imgs missing alt',a.missing_alt],
-    ['broken links',a.broken_links.length],...a.broken_links.map(u=>['broken url',u]),
-  ];
-  downloadCSV('evas-audit-'+SNAP.id+'-summary.csv',['metric','value'],rows);
+ if(!SNAP){toast('Run an audit first',false);return}
+ const a=SNAP.aggregates;
+ const rows=[
+ ['snapshot id',SNAP.id],['date',fmtDate(SNAP.t)],['pages',a.pages],['avg score',a.avg_score],
+ ['http errors',a.http_errors],['titles over 65',a.title_over],['descs over 160',a.desc_over],
+ ['thin pages',a.thin],['no schema',a.no_schema],['imgs missing alt',a.missing_alt],
+ ['broken links',a.broken_links.length].a.broken_links.map(u=>['broken url',u]),
+ ];
+ downloadCSV('evas-audit-'+SNAP.id+'-summary.csv',['metric','value'],rows);
 });
 document.getElementById('dlPages').addEventListener('click',()=>{
-  if(!SNAP){toast('Run an audit first',false);return}
-  const rows=filtered().map(p=>[p.url,p.type,p.intent,p.cluster,p.score,p.words,p.title_len,p.desc_len,p.h1_count,p.img_missing_alt,(p.issues||[]).join('; ')]);
-  downloadCSV('evas-audit-'+SNAP.id+'-pages.csv',['url','type','intent','cluster','score','words','title_len','desc_len','h1_count','img_missing_alt','issues'],rows);
+ if(!SNAP){toast('Run an audit first',false);return}
+ const rows=filtered().map(p=>[p.url,p.type,p.intent,p.cluster,p.score,p.words,p.title_len,p.desc_len,p.h1_count,p.img_missing_alt,(p.issues||[]).join('; ')]);
+ downloadCSV('evas-audit-'+SNAP.id+'-pages.csv',['url','type','intent','cluster','score','words','title_len','desc_len','h1_count','img_missing_alt','issues'],rows);
 });
 document.getElementById('dlSnaps').addEventListener('click',()=>{
-  const rows=INDEX.map(s=>[s.id,fmtDate(s.t),s.pages,s.avg_score,s.http_errors,s.broken,s.thin]);
-  downloadCSV('evas-audit-snapshots.csv',['id','date','pages','avg_score','http_errors','broken_links','thin'],rows);
+ const rows=INDEX.map(s=>[s.id,fmtDate(s.t),s.pages,s.avg_score,s.http_errors,s.broken,s.thin]);
+ downloadCSV('evas-audit-snapshots.csv',['id','date','pages','avg_score','http_errors','broken_links','thin'],rows);
 });
 document.getElementById('dlRanks').addEventListener('click',()=>{
-  const all=Object.entries(GSC).flatMap(([name,f])=>(f.rows||[]).map(r=>[name,r.date,r.query,r.page,r.clicks,r.impressions,r.ctr,r.position]));
-  if(!all.length){toast('No GSC data imported yet',false);return}
-  downloadCSV('evas-audit-gsc-rankings.csv',['file','date','query','page','clicks','impressions','ctr','position'],all);
+ const all=Object.entries(GSC).flatMap(([name,f])=>(f.rows||[]).map(r=>[name,r.date,r.query,r.page,r.clicks,r.impressions,r.ctr,r.position]));
+ if(!all.length){toast('No GSC data imported yet',false);return}
+ downloadCSV('evas-audit-gsc-rankings.csv',['file','date','query','page','clicks','impressions','ctr','position'],all);
 });
 
 /* ---------- rankings tab ---------- */
 let GSC={};
 async function loadGscList(){
-  const d=await api({action:'gsc_list'});
-  document.getElementById('gscFiles').innerHTML=d.files.length?d.files.map(f=>`<div>${esc(f)}</div>`).join(''):'None yet.';
+ const d=await api({action:'gsc_list'});
+ document.getElementById('gscFiles').innerHTML=d.files.length?d.files.map(f=>`<div>${esc(f)}</div>`).join(''):'None yet.';
 }
 async function loadGsc(name){
-  const d=await api({action:'gsc_get',name});GSC[name]=d.data;fillRkTargets();
+ const d=await api({action:'gsc_get',name});GSC[name]=d.data;fillRkTargets();
 }
 function fillRkTargets(){
-  const all=Object.values(GSC).flatMap(f=>f.rows||[]);
-  const mode=document.getElementById('rkMode').value;
-  const vals=[...new Set(all.map(r=>mode==='page'?r.page:r.query).filter(Boolean))].sort();
-  document.getElementById('rkTarget').innerHTML='<option value="">Select '+(mode==='page'?'page':'keyword')+'</option>'+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');
+ const all=Object.values(GSC).flatMap(f=>f.rows||[]);
+ const mode=document.getElementById('rkMode').value;
+ const vals=[.new Set(all.map(r=>mode==='page'?r.page:r.query).filter(Boolean))].sort();
+ document.getElementById('rkTarget').innerHTML='<option value="">Select '+(mode==='page'?'page':'keyword')+'</option>'+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');
 }
 function renderRk(){
-  const mode=document.getElementById('rkMode').value,target=document.getElementById('rkTarget').value;
-  const box=document.getElementById('rkChart');
-  if(!target){box.innerHTML='<p class="mut small">Import GSC data and select a page or keyword.</p>';document.getElementById('rkBars').innerHTML='';return}
-  const rows=Object.values(GSC).flatMap(f=>f.rows||[]).filter(r=>(mode==='page'?r.page:r.query)===target);
-  if(!rows.length){box.innerHTML='<p class="mut small">No rows for this target.</p>';return}
-  const now=Date.now()/1000;
-  let buckets;
-  if(RKRANGE==='30M'){
-    const m={};
-    rows.forEach(r=>{const d=new Date(r.date+'T00:00:00');const key=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');(m[key]=m[key]||[]).push(r)});
-    buckets=Object.keys(m).sort().map(k=>{const rs=m[k];return{x:new Date(k+'-15T00:00:00').getTime()/1000,y:rs.reduce((a,r)=>a+r.position,0)/rs.length,label:k,clicks:rs.reduce((a,r)=>a+r.clicks,0),impr:rs.reduce((a,r)=>a+r.impressions,0)}});
-  }else{
-    const span=RKRANGE==='7D'?7*86400:28*86400;
-    const byDate={};
-    rows.forEach(r=>{const t=new Date(r.date+'T00:00:00').getTime()/1000;if(t>=now-span)(byDate[r.date]=byDate[r.date]||[]).push(r)});
-    buckets=Object.keys(byDate).sort().map(d=>{const rs=byDate[d];return{x:new Date(d+'T00:00:00').getTime()/1000,y:rs.reduce((a,r)=>a+r.position,0)/rs.length,label:d,clicks:rs.reduce((a,r)=>a+r.clicks,0),impr:rs.reduce((a,r)=>a+r.impressions,0)}});
-  }
-  buckets=buckets.filter(b=>b.y>0);
-  lineChart(box,[{pts:buckets,color:'var(--gold2)'}],{ymin:0,ymax:Math.max(10,...buckets.map(b=>b.y))*1.1,ylabel:'avg position (lower=better)'});
-  barChart(document.getElementById('rkBars'),buckets.map(b=>({label:b.label,v:b.impr,color:'#5a4a35'})),{h:120});
+ const mode=document.getElementById('rkMode').value,target=document.getElementById('rkTarget').value;
+ const box=document.getElementById('rkChart');
+ if(!target){box.innerHTML='<p class="mut small">Import GSC data and select a page or keyword.</p>';document.getElementById('rkBars').innerHTML='';return}
+ const rows=Object.values(GSC).flatMap(f=>f.rows||[]).filter(r=>(mode==='page'?r.page:r.query)===target);
+ if(!rows.length){box.innerHTML='<p class="mut small">No rows for this target.</p>';return}
+ const now=Date.now()/1000;
+ let buckets;
+ if(RKRANGE==='30M'){
+ const m={};
+ rows.forEach(r=>{const d=new Date(r.date+'T00:00:00');const key=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');(m[key]=m[key]||[]).push(r)});
+ buckets=Object.keys(m).sort().map(k=>{const rs=m[k];return{x:new Date(k+'-15T00:00:00').getTime()/1000,y:rs.reduce((a,r)=>a+r.position,0)/rs.length,label:k,clicks:rs.reduce((a,r)=>a+r.clicks,0),impr:rs.reduce((a,r)=>a+r.impressions,0)}});
+ }else{
+ const span=RKRANGE==='7D'?7*86400:28*86400;
+ const byDate={};
+ rows.forEach(r=>{const t=new Date(r.date+'T00:00:00').getTime()/1000;if(t>=now-span)(byDate[r.date]=byDate[r.date]||[]).push(r)});
+ buckets=Object.keys(byDate).sort().map(d=>{const rs=byDate[d];return{x:new Date(d+'T00:00:00').getTime()/1000,y:rs.reduce((a,r)=>a+r.position,0)/rs.length,label:d,clicks:rs.reduce((a,r)=>a+r.clicks,0),impr:rs.reduce((a,r)=>a+r.impressions,0)}});
+ }
+ buckets=buckets.filter(b=>b.y>0);
+ lineChart(box,[{pts:buckets,color:'var(--gold2)'}],{ymin:0,ymax:Math.max(10.buckets.map(b=>b.y))*1.1,ylabel:'avg position (lower=better)'});
+ barChart(document.getElementById('rkBars'),buckets.map(b=>({label:b.label,v:b.impr,color:'#5a4a35'})),{h:120});
 }
 
 /* ---------- snapshots tab ---------- */
 function renderSnapList(){
-  document.getElementById('snapRows').innerHTML=INDEX.slice().reverse().map(s=>`<tr>
-    <td>${fmtDate(s.t)} <span class="mut small">${s.id}</span></td><td>${s.pages}</td><td>${sevBadge(s.avg_score)}</td><td>${s.http_errors}</td><td class="${s.broken?'sev-High':''}">${s.broken}</td><td>${s.thin}</td>
-    <td><button class="ghost" onclick="loadSnap('${s.id}')">Load</button> <button class="danger" onclick="delSnap('${s.id}')">Delete</button></td></tr>`).join('')||'<tr><td colspan="7" class="mut">No snapshots yet. Click Re-run audit.</td></tr>';
+ document.getElementById('snapRows').innerHTML=INDEX.slice().reverse().map(s=>`<tr>
+ <td>${fmtDate(s.t)} <span class="mut small">${s.id}</span></td><td>${s.pages}</td><td>${sevBadge(s.avg_score)}</td><td>${s.http_errors}</td><td class="${s.broken?'sev-High':''}">${s.broken}</td><td>${s.thin}</td>
+ <td><button class="ghost" onclick="loadSnap('${s.id}')">Load</button> <button class="danger" onclick="delSnap('${s.id}')">Delete</button></td></tr>`).join('')||'<tr><td colspan="7" class="mut">No snapshots yet. Click Re-run audit.</td></tr>';
 }
 window.loadSnap=async(id)=>{await loadSnapshotById(id);toast('Snapshot '+id+' loaded');document.querySelector('[data-tab="overview"]').click()};
 window.delSnap=async(id)=>{if(!confirm('Delete snapshot '+id+'?'))return;await api({action:'delete',id,token:TOKEN});const s=await api({action:'snapshots'});INDEX=s.snapshots;renderSnapList();renderTrend();toast('Deleted')};
 
 /* ---------- run audit (chunked) ---------- */
 async function runAudit(){
-  if(!TOKEN){TOKEN=prompt('Enter dashboard token (ask your admin):')||'';if(!TOKEN)return;localStorage.setItem('evas_audit_token',TOKEN)}
-  const btn=document.getElementById('btnRun');btn.disabled=true;
-  try{
-    let offset=0,guard=0;
-    while(guard++<20){
-      btn.textContent='Auditing... ('+offset+' pages)';
-      const d=await api({action:'run',offset,token:TOKEN},{method:'POST'});
-      if(d.done){
-        btn.textContent='Re-run audit';
-        const s=await api({action:'snapshots'});INDEX=s.snapshots;renderSnapList();
-        await loadSnapshotById(d.snapshot.id);
-        toast('Audit complete: '+d.snapshot.pages+' pages, score '+d.snapshot.avg_score+', '+d.snapshot.broken+' broken links');
-        return;
-      }
-      offset=d.processed;
-    }
-    toast('Audit did not finish after 20 chunks',false);
-  }catch(e){toast(e.message,false)}
-  finally{btn.disabled=false;btn.textContent='Re-run audit'}
+ if(!TOKEN){TOKEN=prompt('Enter dashboard token (ask your admin):')||'';if(!TOKEN)return;localStorage.setItem('evas_audit_token',TOKEN)}
+ const btn=document.getElementById('btnRun');btn.disabled=true;
+ try{
+ let offset=0,guard=0;
+ while(guard++<20){
+ btn.textContent='Auditing. ('+offset+' pages)';
+ const d=await api({action:'run',offset,token:TOKEN},{method:'POST'});
+ if(d.done){
+ btn.textContent='Re-run audit';
+ const s=await api({action:'snapshots'});INDEX=s.snapshots;renderSnapList();
+ await loadSnapshotById(d.snapshot.id);
+ toast('Audit complete: '+d.snapshot.pages+' pages, score '+d.snapshot.avg_score+', '+d.snapshot.broken+' broken links');
+ return;
+ }
+ offset=d.processed;
+ }
+ toast('Audit did not finish after 20 chunks',false);
+ }catch(e){toast(e.message,false)}
+ finally{btn.disabled=false;btn.textContent='Re-run audit'}
 }
 document.getElementById('btnRun').addEventListener('click',runAudit);
 
 /* ---------- wiring ---------- */
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
-  ['overview','pages','rankings','snapshots'].forEach(t=>document.getElementById('tab-'+t).style.display=t===b.dataset.tab?'block':'none');
-  if(b.dataset.tab==='overview')renderTrend();
+ document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ ['overview','pages','rankings','snapshots'].forEach(t=>document.getElementById('tab-'+t).style.display=t===b.dataset.tab?'block':'none');
+ if(b.dataset.tab==='overview')renderTrend();
 }));
 document.body.addEventListener('click',e=>{
-  const c=e.target.closest('.chip');if(!c||c.id==='fIssuesOnly'||c.id==='issueChip'||c.id==='issueClear')return;
-  const set=c.dataset.k==='type'?FILT.type:FILT.intent;
-  set.has(c.dataset.v)?set.delete(c.dataset.v):set.add(c.dataset.v);
-  c.classList.toggle('on');renderTable();
+ const c=e.target.closest('.chip');if(!c||c.id==='fIssuesOnly'||c.id==='issueChip'||c.id==='issueClear')return;
+ const set=c.dataset.k==='type'?FILT.type:FILT.intent;
+ set.has(c.dataset.v)?set.delete(c.dataset.v):set.add(c.dataset.v);
+ c.classList.toggle('on');renderTable();
 });
 document.getElementById('fCluster').addEventListener('change',e=>{FILT.cluster=e.target.value;renderTable()});
 document.getElementById('fSearch').addEventListener('input',e=>{FILT.q=e.target.value;renderTable()});
 document.getElementById('fIssuesOnly').addEventListener('click',e=>{FILT.issuesOnly=!FILT.issuesOnly;e.target.classList.toggle('on');renderTable()});
 document.querySelectorAll('#tab-overview [data-range]').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('#tab-overview [data-range]').forEach(x=>x.classList.remove('on'));b.classList.add('on');RANGE=b.dataset.range;renderTrend();
+ document.querySelectorAll('#tab-overview [data-range]').forEach(x=>x.classList.remove('on'));b.classList.add('on');RANGE=b.dataset.range;renderTrend();
 }));
 document.querySelectorAll('#tab-rankings [data-rk]').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('#tab-rankings [data-rk]').forEach(x=>x.classList.remove('on'));b.classList.add('on');RKRANGE=b.dataset.rk;renderRk();
+ document.querySelectorAll('#tab-rankings [data-rk]').forEach(x=>x.classList.remove('on'));b.classList.add('on');RKRANGE=b.dataset.rk;renderRk();
 }));
 document.querySelectorAll('#pageTable th[data-k]').forEach(th=>th.addEventListener('click',()=>{
-  const k=th.dataset.k;if(SORTK===k)SORTD*=-1;else{SORTK=k;SORTD=1}renderTable();
+ const k=th.dataset.k;if(SORTK===k)SORTD*=-1;else{SORTK=k;SORTD=1}renderTable();
 }));
 document.getElementById('btnGscImport').addEventListener('click',async()=>{
-  if(!TOKEN){TOKEN=prompt('Enter dashboard token:')||'';if(!TOKEN)return;localStorage.setItem('evas_audit_token',TOKEN)}
-  const raw=document.getElementById('gscPaste').value;
-  if(!raw.trim()){toast('Paste CSV first',false);return}
-  try{
-    const d=await api({action:'import_gsc',name:'gsc',token:TOKEN},{method:'POST',body:raw});
-    document.getElementById('gscMsg').textContent=d.file+' ('+d.rows+' rows)';
-    document.getElementById('gscPaste').value='';
-    await loadGscList();await loadGsc(d.file);
-    document.querySelector('[data-tab="rankings"]').click();
-    toast('Imported '+d.rows+' rows');
-  }catch(e){toast(e.message,false)}
+ if(!TOKEN){TOKEN=prompt('Enter dashboard token:')||'';if(!TOKEN)return;localStorage.setItem('evas_audit_token',TOKEN)}
+ const raw=document.getElementById('gscPaste').value;
+ if(!raw.trim()){toast('Paste CSV first',false);return}
+ try{
+ const d=await api({action:'import_gsc',name:'gsc',token:TOKEN},{method:'POST',body:raw});
+ document.getElementById('gscMsg').textContent=d.file+' ('+d.rows+' rows)';
+ document.getElementById('gscPaste').value='';
+ await loadGscList();await loadGsc(d.file);
+ document.querySelector('[data-tab="rankings"]').click();
+ toast('Imported '+d.rows+' rows');
+ }catch(e){toast(e.message,false)}
 });
 document.getElementById('rkMode').addEventListener('change',fillRkTargets);
 document.getElementById('rkTarget').addEventListener('change',renderRk);
