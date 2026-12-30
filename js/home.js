@@ -159,9 +159,9 @@
   /* ---------- Horizontal strips: dotted pagination (services + guides) ---------- */
   function bindStrip(gridSel, dotsSel, cardSel) {
   var svcGrid = document.querySelector(gridSel);
-  var svcDots = Array.prototype.slice.call(document.querySelectorAll(".cz-service-dots button"));
+  var svcDots = Array.prototype.slice.call(document.querySelectorAll(dotsSel + " button"));
   if (svcGrid && svcDots.length) {
-    var svcCards = Array.prototype.slice.call(svcGrid.querySelectorAll(".cz-service-card"));
+    var svcCards = Array.prototype.slice.call(svcGrid.querySelectorAll(cardSel));
     function syncDots() {
       var center = svcGrid.scrollLeft + svcGrid.clientWidth / 2;
       var best = 0, bestDist = Infinity;
