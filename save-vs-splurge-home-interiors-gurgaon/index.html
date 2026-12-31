@@ -227,6 +227,25 @@
   ]
 }
 </script>
+<style>
+  /* Article page layout fixes: stacked section heads, bordered tables, responsive lead grid */
+  .article-shell .section-head { grid-template-columns: 1fr; gap: 16px; margin-bottom: 40px; }
+  .article-shell .section-head .head-left { max-width: none; }
+  .article-shell .section-head .desc { max-width: 60ch; font-size: 1.05rem; line-height: 1.7; }
+  .article-shell .services-grid { grid-template-columns: 1fr; }
+  .article-shell .service-card { padding: 30px 28px; }
+  .article-shell .testimonial-grid { grid-template-columns: 1fr; gap: 44px; }
+  .lead-wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: start; }
+  .lead-wrap > div:last-child .contact-detail { line-height: 1.7; }
+  @media (max-width: 900px) {
+    .lead-wrap { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .article-shell .section-head h2 { font-size: 1.65rem; }
+    .lead-card { padding: 22px 18px; border-radius: 18px; }
+    .article-shell .related-grid { grid-template-columns: 1fr; }
+  }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -286,7 +305,7 @@
         <p>Splurge where your hand or your eye touches the surface every single day. Save where the surface works quietly in the background. A hinge is touched fifteen times a day; a corridor ceiling is noticed never. That asymmetry is the entire philosophy, and it prices out below.</p>
 
         <h2>Splurge: <em>the daily-contact list</em></h2>
-        <div class="article-table-wrap">
+        <div class="compare-table-wrap">
           <table class="compare-table">
             <thead><tr><th scope="col">Item</th><th scope="col">Why it earns the premium</th><th scope="col">What the premium costs in 2027</th></tr></thead>
             <tbody>
@@ -300,7 +319,7 @@
         </div>
 
         <h2>Save: <em>the background list</em></h2>
-        <div class="article-table-wrap">
+        <div class="compare-table-wrap">
           <table class="compare-table">
             <thead><tr><th scope="col">Item</th><th scope="col">Why sensible is enough</th><th scope="col">What sensible saves in 2027</th></tr></thead>
             <tbody>
@@ -418,7 +437,7 @@
         </div>
         <p class="desc reveal">Send the form and we will reply on WhatsApp, or visit the DLF Phase 3 studio. Consultations are free and carry no obligation.</p>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;" class="lead-wrap">
+      <div class="lead-wrap">
         <div class="lead-card reveal">
           <form id="lead-form" onsubmit="return evasLead(event)">
             <label for="lf-name">Your name</label>

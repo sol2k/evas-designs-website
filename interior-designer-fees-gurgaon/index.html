@@ -227,6 +227,25 @@
   ]
 }
 </script>
+<style>
+  /* Article page layout fixes: stacked section heads, bordered tables, responsive lead grid */
+  .article-shell .section-head { grid-template-columns: 1fr; gap: 16px; margin-bottom: 40px; }
+  .article-shell .section-head .head-left { max-width: none; }
+  .article-shell .section-head .desc { max-width: 60ch; font-size: 1.05rem; line-height: 1.7; }
+  .article-shell .services-grid { grid-template-columns: 1fr; }
+  .article-shell .service-card { padding: 30px 28px; }
+  .article-shell .testimonial-grid { grid-template-columns: 1fr; gap: 44px; }
+  .lead-wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: start; }
+  .lead-wrap > div:last-child .contact-detail { line-height: 1.7; }
+  @media (max-width: 900px) {
+    .lead-wrap { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .article-shell .section-head h2 { font-size: 1.65rem; }
+    .lead-card { padding: 22px 18px; border-radius: 18px; }
+    .article-shell .related-grid { grid-template-columns: 1fr; }
+  }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -287,7 +306,7 @@
         <p><strong>Flat fee:</strong> a fixed sum for the full design scope, common on compact 2BHK and single-room projects. <strong>Per square foot:</strong> a rate multiplied by carpet area, the most common model for full-home design in NCR. <strong>Percentage:</strong> a share of the total execution value, usually 6 to 10 percent, traditionally used on luxury projects.</p>
 
         <h2>What designers charge in Gurgaon in 2027</h2>
-        <div class="article-table-wrap">
+        <div class="compare-table-wrap">
           <table class="compare-table">
             <thead><tr><th scope="col">Model</th><th scope="col">2027 range</th><th scope="col">Best suited to</th><th scope="col">Watch out for</th></tr></thead>
             <tbody>
@@ -417,7 +436,7 @@
         </div>
         <p class="desc reveal">Send the form and we will reply on WhatsApp, or visit the DLF Phase 3 studio. Consultations are free and carry no obligation.</p>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;" class="lead-wrap">
+      <div class="lead-wrap">
         <div class="lead-card reveal">
           <form id="lead-form" onsubmit="return evasLead(event)">
             <label for="lf-name">Your name</label>
